@@ -1,0 +1,170 @@
+[
+  {
+    "order": 2,
+    "section_id": "cleansers",
+    "label": "غسول الوجه",
+    "product_count": 6
+  },
+  {
+    "order": 3,
+    "section_id": "serums",
+    "label": "سيرمات بشرة",
+    "product_count": 4
+  },
+  {
+    "order": 4,
+    "section_id": "tonics",
+    "label": "تونكات",
+    "product_count": 2
+  },
+  {
+    "order": 6,
+    "section_id": "sunscreen",
+    "label": "صن بلوك",
+    "product_count": 1
+  },
+  {
+    "order": 7,
+    "section_id": "hairoils",
+    "label": "زيوت الشعر",
+    "product_count": 14
+  },
+  {
+    "order": 8,
+    "section_id": "hairserums",
+    "label": "سيرومات الشعر",
+    "product_count": 2
+  },
+  {
+    "order": 9,
+    "section_id": "hairmasks",
+    "label": "ماسكات الشعر",
+    "product_count": 1
+  },
+  {
+    "order": 10,
+    "section_id": "hairdyes",
+    "label": "صبغات الشعر",
+    "product_count": 4
+  },
+  {
+    "order": 11,
+    "section_id": "hairstyling",
+    "label": "أدوات تصفيف الشعر",
+    "product_count": 1
+  },
+  {
+    "order": 12,
+    "section_id": "skincreams",
+    "label": "كريمات البشرة",
+    "product_count": 16
+  },
+  {
+    "order": 13,
+    "section_id": "handcreams",
+    "label": "مرطب اليدين",
+    "product_count": 9
+  },
+  {
+    "order": 14,
+    "section_id": "footcreams",
+    "label": "مرطب للقدم",
+    "product_count": 4
+  },
+  {
+    "order": 15,
+    "section_id": "footmasks",
+    "label": "ماسك تقشير للقدم",
+    "product_count": 1
+  },
+  {
+    "order": 16,
+    "section_id": "foottools",
+    "label": "أدوات العناية بالقدم",
+    "product_count": 1
+  },
+  {
+    "order": 17,
+    "section_id": "bodycreams",
+    "label": "كريمات الجسم",
+    "product_count": 4
+  },
+  {
+    "order": 18,
+    "section_id": "bodyoils",
+    "label": "زيوت الجسم",
+    "product_count": 1
+  },
+  {
+    "order": 19,
+    "section_id": "bodyscrubs",
+    "label": "مقشرات الجسم",
+    "product_count": 1
+  },
+  {
+    "order": 20,
+    "section_id": "deodorant",
+    "label": "ديودرينت",
+    "product_count": 9
+  },
+  {
+    "order": 21,
+    "section_id": "shampoos",
+    "label": "شامبو وبلسم",
+    "product_count": 8
+  },
+  {
+    "order": 22,
+    "section_id": "perfumes",
+    "label": "عطور",
+    "product_count": 1
+  },
+  {
+    "order": 23,
+    "section_id": "masks",
+    "label": "ماسكات",
+    "product_count": 11
+  },
+  {
+    "order": 25,
+    "section_id": "supplements",
+    "label": "مكملات غذائية",
+    "product_count": 4
+  },
+  {
+    "order": 26,
+    "section_id": "makeup",
+    "label": "ميك أب",
+    "product_count": 13
+  },
+  {
+    "order": 27,
+    "section_id": "socks",
+    "label": "شرابات",
+    "product_count": 1
+  },
+  {
+    "order": 28,
+    "section_id": "oralcare",
+    "label": "العناية بالفم",
+    "product_count": 1
+  },
+  {
+    "order": 29,
+    "section_id": "health",
+    "label": "العناية الصحية",
+    "product_count": 1
+  },
+  {
+    "order": 30,
+    "section_id": "shaving",
+    "label": "أدوات الحلاقة",
+    "product_count": 1
+  },
+  {
+    "order": 31,
+    "section_id": "beverages",
+    "label": "مشروبات",
+    "product_count": 1
+  }
+]
