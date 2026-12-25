@@ -41,10 +41,10 @@ header,main,footer{position:relative;z-index:1}
 <footer>شحن مجاني للطلبات من 1500 ج.م 🚚</footer>
 <div id="drawer" class="drawer"><div class="panel"><h2>سلة الطلب</h2><div id="lines"></div><h3 id="total"></h3><label>الاسم<input id="custName"></label><label>العنوان<textarea id="custAddress"></textarea></label><label>رقم الهاتف<input id="custPhone" inputmode="tel"></label><label>طريقة الدفع<select id="pay"><option>كاش عند الاستلام</option><option>تحويل بنكي</option></select></label><label>ملحوظة<textarea id="note"></textarea></label><button style="width:100%" onclick="order()">اطلب على واتساب</button></div></div>
 <div id="modal" class="modal"><div class="sheet" id="sheet"></div></div>
-<script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script><script>
+<script>
 const WA='201212279357';let products=[],sections=[],cart=JSON.parse(localStorage.getItem('kutilaCart')||'{}'),filter='all',query='';
 const money=n=>Number(n).toLocaleString('en-US')+' ج.م';
-async function load(){const d=await(await fetch('products.json')).json();products=d.products||d;sections=await(await fetch('sections.json')).json();if(!Array.isArray(sections))sections=sections.sections||[];renderChips();render();updateCount();try{const z=await JSZip.loadAsync(await(await fetch('kutila-store-site.zip')).arrayBuffer());for(const p of products){const f=z.file(p.image);if(f)p.image=URL.createObjectURL(await f.async('blob'))}const logo=z.file('kutila-mark.png');if(logo)document.querySelector('.logo').src=URL.createObjectURL(await logo.async('blob'));render()}catch(e){}}
+async function load(){const d=await(await fetch('products.json')).json();products=d.products||d;sections=await(await fetch('sections.json')).json();if(!Array.isArray(sections))sections=sections.sections||[];renderChips();render();updateCount();}
 function renderChips(){const c=document.getElementById('chips');c.innerHTML=`<button class="chip ${filter==='all'?'active':''}" onclick="setFilter('all')">كل المنتجات</button>`+sections.map(s=>`<button class="chip ${filter===s.section_id?'active':''}" onclick="setFilter('${s.section_id}')">${s.label} (${s.product_count||''})</button>`).join('')}
 function setFilter(id){filter=id;renderChips();render()}
 document.getElementById('search').addEventListener('input',e=>{query=e.target.value.trim().toLowerCase();render()});
