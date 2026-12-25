@@ -11,12 +11,12 @@ header{box-shadow:0 8px 30px #7a5c3e18;animation:drop .55s ease both}
 .card:hover{transform:translateY(-5px);box-shadow:0 18px 38px #7a5c3e26}
 .card img{transition:transform .45s ease}.card:hover img{transform:scale(1.045)}
 @keyframes rise{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
-.add{transition:transform .18s ease,background .18s ease}.add:hover{transform:scale(1.12) rotate(90deg);background:var(--gold)}.add:active{transform:scale(.92)}
+.add{transition:transform .18s ease,background .18s ease}.add:hover{transform:scale(1.12);background:var(--gold)}.add:active{transform:scale(.92)}
 button{transition:transform .18s ease,box-shadow .18s ease}button:active{transform:scale(.97)}
 input,select,textarea{transition:border-color .2s ease,box-shadow .2s ease}input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px #b07d4f22}
 .modal,.drawer{animation:pop .28s ease both}@keyframes pop{from{transform:translateY(16px) scale(.985);opacity:0}to{transform:none;opacity:1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-</style></head><body>
+</style><style>.modal{position:relative}.xclose{position:absolute;top:12px;inset-inline-end:12px;width:42px;height:42px;border-radius:50%;background:#241d18;color:#fff;font-size:28px;line-height:1;z-index:3;box-shadow:0 8px 20px #0003}.xclose:hover{background:var(--gold);transform:scale(1.08)}</style></head><body>
 <header><img class="logo" src="kutila-mark.png" alt="Kutila"><div><h1>Kutila</h1><div class="tag">Care that shows.</div><div class="quote">البشرة بتفتكر الأيام اللي كنت لطيف معاها فيها.</div></div><div class="spacer"></div><button class="ghost" onclick="document.getElementById('search').focus()">بحث</button><button onclick="openCart()">السلة (<span id="count">0</span>)</button></header>
 <main class="wrap"><input id="search" class="search" placeholder="دوّر على منتج أو مكوّن..."><div id="chips" class="chips"></div><div id="app"></div>
 <section><h2>الدفع والشحن</h2><p>الدفع كاش عند الاستلام، أو تحويل بنكي. مفيش دفع بالكارت على الصفحة دي، ومفيش أي بيانات كارت بتتطلب هنا.</p><p>الشحن 100 ج.م لكل الطلبات، ما عدا مناطق محددة قد يكون الشحن فيها أقل. التوصيل من يومين إلى ثلاثة أيام، عدا أيام العطل التي تتوقف فيها شركات الشحن. التغطية: جميع المحافظات.</p><p>لا يمكن إرجاع المنتجات بعد فتحها، لأنها مستحضرات عناية بالبشرة لا يمكن إعادة بيعها بعد الفتح. لأي سؤال قبل الطلب، تواصل معنا على واتساب.</p></section></main>
