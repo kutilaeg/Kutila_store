@@ -26,9 +26,9 @@ body{background:linear-gradient(180deg,#fff3e4 0,#fdf0ec 320px,#f7f3ea 700px,#ee
 .chip{background:#fff}
 .wa-float{background:linear-gradient(135deg,#25d366,#128c7e)!important;z-index:60!important}
 </style><style>
-body::before{content:"K";position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font-size:min(72vw,560px);font-weight:800;color:#b07d4f;opacity:.07;pointer-events:none;z-index:0;font-family:Georgia,serif}
+body::before{content:"";position:fixed;inset:0;background:url(kutila-mark.png) center/min(78vw,560px) no-repeat;opacity:.08;pointer-events:none;z-index:0}
 header,main,footer{position:relative;z-index:1}
-.card{position:relative;overflow:hidden}.card::after{content:"K";position:absolute;inset-inline-end:8px;bottom:-18px;font-size:86px;font-weight:800;color:#b07d4f;opacity:.08;pointer-events:none;font-family:Georgia,serif}
+.card{position:relative;overflow:hidden}.card::after{content:"";position:absolute;inset-inline-end:6px;bottom:6px;width:74px;height:74px;background:url(kutila-mark.png) center/contain no-repeat;opacity:.10;pointer-events:none}
 </style></head><body>
 <header><img class="logo" src="kutila-mark.png" alt="Kutila"><div><h1>Kutila</h1><div class="tag">Care that shows.</div><div class="quote">البشرة بتفتكر الأيام اللي كنت لطيف معاها فيها.</div></div><div class="spacer"></div><button class="ghost" onclick="document.getElementById('search').focus()">بحث</button><button onclick="openCart()">السلة (<span id="count">0</span>)</button></header>
 <main class="wrap"><input id="search" class="search" placeholder="دوّر على منتج أو مكوّن..."><div id="chips" class="chips"></div><div id="app"></div>
