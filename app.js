@@ -122,6 +122,7 @@
       .replace(/'/g, '&#39;');
   }
 
+  const SYN={'ارغان':'argan','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صن بلوك':'sunscreen','واقي شمس':'sunscreen','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne','تصبغات':'bright','قشره':'dandruff','تساقط':'fall'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
   function normalizeText(text) {
     return String(text ?? '')
       .toLowerCase()
@@ -329,7 +330,7 @@
 
   function getFilteredProducts() {
     const f = state.filters;
-    const normQuery = normalizeText(f.query);
+    const normQuery = expandQ(normalizeText(f.query));
     const queryTerms = normQuery ? normQuery.split(/\s+/).filter(Boolean) : [];
     const concernRule = f.concern ? CONCERN_RULES[f.concern] : null;
     const groupRule = f.quickGroup ? QUICK_GROUPS[f.quickGroup] : null;
@@ -351,7 +352,7 @@
       }
 
       if (queryTerms.length) {
-        const matchedAll = queryTerms.every(term => p._haystack.includes(term));
+        const matchedAll = queryTerms.some(term => p._haystack.includes(term));
         if (!matchedAll) return false;
       }
 
@@ -434,7 +435,7 @@
     return `
       <article class="card" data-product-id="${escapeHtml(p.id)}">
         <div class="card-media" data-action="open-product" data-id="${escapeHtml(p.id)}">
-          ${p.savings > 0 ? `<span class="discount-badge">وفّر ${formatMoney(p.savings)}</span>` : ''}
+          
           <button type="button" class="wish-btn ${isSaved ? 'saved' : ''}" data-action="toggle-wish" data-id="${escapeHtml(p.id)}" aria-label="${isSaved ? 'إزالة من المفضلة' : 'حفظ في المفضلة'}" aria-pressed="${isSaved}">
             <svg viewBox="0 0 24 24" fill="${isSaved ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.3l7.8-7.8 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path>
@@ -891,7 +892,7 @@
           <div class="product-badges">
             <span class="pill-badge">${escapeHtml(p.section)}</span>
             ${p.size ? `<span class="pill-badge">${escapeHtml(p.size)}</span>` : ''}
-            ${p.savings > 0 ? `<span class="pill-badge save">وفّر ${formatMoney(p.savings)}</span>` : ''}
+            
           </div>
 
           <h2>${escapeHtml(p.name)}</h2>
