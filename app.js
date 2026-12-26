@@ -122,7 +122,7 @@
       .replace(/'/g, '&#39;');
   }
 
-  const SYN={'ارغان':'argan','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صن بلوك':'sunscreen','واقي شمس':'sunscreen','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne','تصبغات':'bright','قشره':'dandruff','تساقط':'fall'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
+  const SYN={'ارغان':'argan أرجان','ارجان':'argan أرجان','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صن بلوك':'sunscreen','واقي شمس':'sunscreen','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne','تصبغات':'bright','قشره':'dandruff','تساقط':'fall'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
   function normalizeText(text) {
     return String(text ?? '')
       .toLowerCase()
