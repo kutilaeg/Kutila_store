@@ -330,7 +330,7 @@
 
   function getFilteredProducts() {
     const f = state.filters;
-    const normQuery = normalizeText(expandQ(normalizeText(f.query)));
+    const normQuery = expandQ(normalizeText(f.query));
     const queryTerms = normQuery ? normQuery.split(/\s+/).filter(Boolean) : [];
     const concernRule = f.concern ? CONCERN_RULES[f.concern] : null;
     const groupRule = f.quickGroup ? QUICK_GROUPS[f.quickGroup] : null;
@@ -363,6 +363,8 @@
       list.sort((a, b) => a.price - b.price || a._index - b._index);
     } else if (f.sort === 'price_desc') {
       list.sort((a, b) => b.price - a.price || a._index - b._index);
+    } else if (f.sort === 'savings_desc') {
+      list.sort((a, b) => b.savings - a.savings || b.discountPct - a.discountPct || a._index - b._index);
     }
 
     return list;
@@ -406,6 +408,7 @@
     if (f.query) tags.push(`بحث: "${f.query}"`);
     if (f.sort === 'price_asc') tags.push('الأقل سعراً');
     if (f.sort === 'price_desc') tags.push('الأعلى سعراً');
+    if (f.sort === 'savings_desc') tags.push('الأكثر توفيراً');
 
     dom.activeFiltersInfo.innerHTML = `
       <span>النتائج: <strong>${resultCount}</strong> منتج</span>
@@ -432,6 +435,7 @@
     return `
       <article class="card" data-product-id="${escapeHtml(p.id)}">
         <div class="card-media" data-action="open-product" data-id="${escapeHtml(p.id)}">
+          
           <button type="button" class="wish-btn ${isSaved ? 'saved' : ''}" data-action="toggle-wish" data-id="${escapeHtml(p.id)}" aria-label="${isSaved ? 'إزالة من المفضلة' : 'حفظ في المفضلة'}" aria-pressed="${isSaved}">
             <svg viewBox="0 0 24 24" fill="${isSaved ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.3l7.8-7.8 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path>
@@ -448,6 +452,7 @@
           <h3 class="card-title" data-action="open-product" data-id="${escapeHtml(p.id)}">${escapeHtml(p.name)}</h3>
           <div class="price-row">
             <span class="price">${escapeHtml(p.price_text)}</span>
+            ${p.before_price_text ? `<span class="before-price">${escapeHtml(p.before_price_text)}</span>` : ''}
           </div>
           <div class="card-action">${actionHtml}</div>
         </div>
@@ -654,6 +659,7 @@
     }
 
     const subtotal = items.reduce((sum, x) => sum + x.product.price * x.qty, 0);
+    const totalSavings = items.reduce((sum, x) => sum + x.product.savings * x.qty, 0);
     const isFreeShipping = subtotal >= CONFIG.freeShippingThreshold;
     const shipping = isFreeShipping ? 0 : CONFIG.shippingFee;
     const remaining = Math.max(0, CONFIG.freeShippingThreshold - subtotal);
@@ -687,6 +693,12 @@
           <span>الإجمالي قبل الشحن</span>
           <strong>${formatMoney(subtotal)}</strong>
         </div>
+        ${totalSavings > 0 ? `
+          <div class="summary-row savings">
+            <span>إجمالي التوفير</span>
+            <span>− ${formatMoney(totalSavings)}</span>
+          </div>
+        ` : ''}
         <div class="summary-row">
           <span>الشحن (جميع المحافظات)</span>
           <strong>${isFreeShipping ? 'مجاني' : formatMoney(shipping)}</strong>
@@ -880,12 +892,14 @@
           <div class="product-badges">
             <span class="pill-badge">${escapeHtml(p.section)}</span>
             ${p.size ? `<span class="pill-badge">${escapeHtml(p.size)}</span>` : ''}
+            
           </div>
 
           <h2>${escapeHtml(p.name)}</h2>
 
           <div class="product-detail-price">
             <span class="price">${escapeHtml(p.price_text)}</span>
+            ${p.before_price_text ? `<span class="before-price">${escapeHtml(p.before_price_text)}</span>` : ''}
           </div>
 
           <p class="product-desc">${escapeHtml(p.description)}</p>
@@ -956,7 +970,7 @@
       { label: 'الخطوة 1 · التنظيف', sections: ['cleansers'] },
       { label: 'الخطوة 2 · العلاج والسيروم', sections: ['serums'] },
       { label: 'الخطوة 3 · الترطيب والتقوية', sections: ['skincreams'] },
-      { label: 'الخطوة 4 · عناية إضافية / حماية', sections: ['sunscreen', 'masks'] }
+      { label: 'الخطوة 4 · عناية إضافية / حماية', sections: ['sunscreen'] }
     ];
 
     const scoreProduct = p => {
@@ -975,7 +989,7 @@
 
     for (const step of stepsSpec) {
       const candidates = state.products
-        .filter(p => step.sections.includes(p.section_id))
+        .filter(p => step.sections.includes(p.section_id) && !(skinType==='حساسة' && /lemon|calamansi|retinal|retinol/.test(p._haystack)))
         .map(p => ({ p, score: scoreProduct(p) }))
         .sort((a, b) => b.score - a.score || a.p.price - b.p.price);
 
@@ -1023,7 +1037,7 @@
 
     for (const step of stepsSpec) {
       const candidates = state.products
-        .filter(p => step.sections.includes(p.section_id))
+        .filter(p => step.sections.includes(p.section_id) && !(step.sections.includes('shampoos') && /leave-in|leave in/.test(p._haystack)) && !(step.sections.includes('tonics') && /cica cooling/.test(p._haystack)))
         .map(p => ({ p, score: scoreProduct(p) }))
         .sort((a, b) => b.score - a.score || a.p.price - b.p.price);
 
