@@ -237,18 +237,11 @@
 
       state.products = rawProducts.map((p, index) => {
         const price = Number(p.price) || 0;
-        const beforePrice = Number(p.before_price) || 0;
-        const savings = beforePrice > price ? Math.round(beforePrice - price) : 0;
-        const discountPct = beforePrice > price ? Math.round((savings / beforePrice) * 100) : 0;
 
         const enriched = {
           ...p,
           price,
-          before_price: beforePrice,
           price_text: formatMoney(price),
-          before_price_text: beforePrice > price ? formatMoney(beforePrice) : '',
-          savings,
-          discountPct,
           _index: index,
           _haystack: normalizeText(`${p.name} ${p.description} ${p.section} ${p.size || ''}`)
         };
@@ -330,7 +323,7 @@
 
   function getFilteredProducts() {
     const f = state.filters;
-    const normQuery = expandQ(normalizeText(f.query));
+    const normQuery = normalizeText(expandQ(normalizeText(f.query)));
     const queryTerms = normQuery ? normQuery.split(/\s+/).filter(Boolean) : [];
     const concernRule = f.concern ? CONCERN_RULES[f.concern] : null;
     const groupRule = f.quickGroup ? QUICK_GROUPS[f.quickGroup] : null;
@@ -363,8 +356,6 @@
       list.sort((a, b) => a.price - b.price || a._index - b._index);
     } else if (f.sort === 'price_desc') {
       list.sort((a, b) => b.price - a.price || a._index - b._index);
-    } else if (f.sort === 'savings_desc') {
-      list.sort((a, b) => b.savings - a.savings || b.discountPct - a.discountPct || a._index - b._index);
     }
 
     return list;
@@ -408,7 +399,6 @@
     if (f.query) tags.push(`بحث: "${f.query}"`);
     if (f.sort === 'price_asc') tags.push('الأقل سعراً');
     if (f.sort === 'price_desc') tags.push('الأعلى سعراً');
-    if (f.sort === 'savings_desc') tags.push('الأكثر توفيراً');
 
     dom.activeFiltersInfo.innerHTML = `
       <span>النتائج: <strong>${resultCount}</strong> منتج</span>
@@ -659,7 +649,6 @@
     }
 
     const subtotal = items.reduce((sum, x) => sum + x.product.price * x.qty, 0);
-    const totalSavings = items.reduce((sum, x) => sum + x.product.savings * x.qty, 0);
     const isFreeShipping = subtotal >= CONFIG.freeShippingThreshold;
     const shipping = isFreeShipping ? 0 : CONFIG.shippingFee;
     const remaining = Math.max(0, CONFIG.freeShippingThreshold - subtotal);
@@ -693,12 +682,6 @@
           <span>الإجمالي قبل الشحن</span>
           <strong>${formatMoney(subtotal)}</strong>
         </div>
-        ${totalSavings > 0 ? `
-          <div class="summary-row savings">
-            <span>إجمالي التوفير</span>
-            <span>− ${formatMoney(totalSavings)}</span>
-          </div>
-        ` : ''}
         <div class="summary-row">
           <span>الشحن (جميع المحافظات)</span>
           <strong>${isFreeShipping ? 'مجاني' : formatMoney(shipping)}</strong>
