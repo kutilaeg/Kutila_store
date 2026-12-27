@@ -452,7 +452,7 @@
           <h3 class="card-title" data-action="open-product" data-id="${escapeHtml(p.id)}">${escapeHtml(p.name)}</h3>
           <div class="price-row">
             <span class="price">${escapeHtml(p.price_text)}</span>
-            ${p.before_price_text ? `<span class="before-price">${escapeHtml(p.before_price_text)}</span>` : ''}
+            
           </div>
           <div class="card-action">${actionHtml}</div>
         </div>
@@ -899,7 +899,7 @@
 
           <div class="product-detail-price">
             <span class="price">${escapeHtml(p.price_text)}</span>
-            ${p.before_price_text ? `<span class="before-price">${escapeHtml(p.before_price_text)}</span>` : ''}
+            
           </div>
 
           <p class="product-desc">${escapeHtml(p.description)}</p>
