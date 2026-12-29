@@ -1,6 +1,6 @@
 {
   "exported_at": "2026-12-29",
-  "product_count": 134,
+  "product_count": 135,
   "section_count": 28,
   "products": [
     {
@@ -449,6 +449,20 @@
       "order_stored": 9,
       "order_display": 14,
       "before_price_text": "210 ج.م"
+    },
+    {
+      "id": "bee-beauty-keratin-hair-oil",
+      "name": "Bee Beauty Keratin Hair Care Oil، زيت الكيراتين التركي للعناية بالشعر",
+      "price": 300.0,
+      "price_text": "300 ج.م",
+      "section": "زيوت الشعر",
+      "section_id": "hairoils",
+      "size": "",
+      "description": "زيت الكيراتين التركي الأصلي من بي بيوتي (Bee Beauty — Canlandırıcı) المخصص لترميم وإحياء الشعر الجاف والهايش والتالف من الصبغات والحرارة.\n• غني بالكيراتين لتغذية خصلات الشعر بعمق وإصلاح التلف واستعادة حيوية الشعر الباهت والمجهد.\n• يمنح الشعر لمعاناً صحياً طبيعياً من أول استخدام ويقلل الهيشان والتقصف والكهرباء الساكنة ليسهّل التصفيف.\n• قوام خفيف وسريع الامتصاص لا يترك أي أثر دهني مزعج على الشعر.",
+      "usage": "ضعي بضع قطرات من الزيت على كفّي يديكِ ووزّعيها بالتساوي على شعر رطب أو جاف مع التركيز على الأطراف. لا يحتاج للغسل بعد الاستخدام.",
+      "image": "images/bee-beauty-keratin-hair-oil.jpg",
+      "order_stored": 15,
+      "order_display": 15
     },
     {
       "id": "balea-keratin-overnight-fluid",
