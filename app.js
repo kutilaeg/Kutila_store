@@ -57,8 +57,8 @@
     },
     dryhair: {
       label: 'جفاف وهيشان الشعر',
-      sections: ['hairoils', 'hairserums', 'hairmasks', 'shampoos'],
-      keywords: ['mask', 'argan', 'keratin', 'oil', 'repair', 'hydra', 'frizz', 'leave-in', 'spulung', 'conditioner', 'aloe', 'coconut', 'ماسك', 'ارجان', 'كيراتين', 'زيت', 'بلسم', 'ترطيب', 'جاف', 'هيشان', 'تلف', 'جوز هند', 'صبار']
+      sections: ['hairoils', 'hairserums', 'hairmasks', 'shampoos', 'hairstyling'],
+      keywords: ['mask', 'argan', 'keratin', 'oil', 'repair', 'hydra', 'frizz', 'leave-in', 'spulung', 'conditioner', 'aloe', 'coconut', 'wax', 'sleek', 'ماسك', 'ارجان', 'كيراتين', 'زيت', 'بلسم', 'ترطيب', 'جاف', 'هيشان', 'بيبي هير', 'تلف', 'جوز هند', 'صبار']
     },
     hair: {
       label: 'كل منتجات الشعر',
@@ -122,7 +122,7 @@
       .replace(/'/g, '&#39;');
   }
 
-  const SYN={'ارغان':'argan أرجان','ارجان':'argan أرجان','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صن بلوك':'sunscreen','واقي شمس':'sunscreen','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne zink','بثور':'acne zink','زنك':'zinc zink','بانثينول':'panthenol','باليا':'balea','احمرار':'redness zink panthenol','حلاقه':'shave shaving rasier razor','شيفنج':'shave shaving rasier razor','رغوه':'schaum foam','افوكادو':'avocado','مقشر':'peeling scrub','سكراب':'peeling scrub','تقشير':'peeling exfoliating','خوخ':'peach','تصبغات':'bright','قشره':'dandruff','تساقط':'fall'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
+  const SYN={'ارغان':'argan أرجان','ارجان':'argan أرجان','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صن بلوك':'sunscreen','واقي شمس':'sunscreen','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne zink','بثور':'acne zink','زنك':'zinc zink','بانثينول':'panthenol','باليا':'balea','احمرار':'redness zink panthenol','حلاقه':'shave shaving rasier razor','شيفنج':'shave shaving rasier razor','رغوه':'schaum foam','افوكادو':'avocado','مقشر':'peeling scrub','سكراب':'peeling scrub','تقشير':'peeling exfoliating','خوخ':'peach','واكس':'wax stick','ستيك':'wax stick','بيبي هير':'wax stick sleek','هيشان':'frizz wax repair','تصفيف':'styling wax kamm','تصبغات':'bright','قشره':'dandruff','تساقط':'fall'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
   function normalizeText(text) {
     return String(text ?? '')
       .toLowerCase()
@@ -857,7 +857,9 @@
         ? ['balea-rasier-schaum-avocado', 'soft-touch-razor']
         : p.section_id === 'bodyscrubs'
           ? ['tenzero-body-cream', 'wkl-papaya-body-oil-200']
-          : [];
+          : p.section_id === 'hairstyling'
+            ? ['livon-serum']
+            : [];
     const companions = companionIds
       .map(cid => state.productMap.get(cid))
       .filter(x => x && x.id !== p.id);

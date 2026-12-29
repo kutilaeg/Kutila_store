@@ -1,6 +1,6 @@
 {
   "exported_at": "2026-12-29",
-  "product_count": 126,
+  "product_count": 127,
   "section_count": 28,
   "products": [
     {
@@ -527,6 +527,20 @@
       "order_stored": 1,
       "order_display": 1,
       "before_price_text": "320 ج.م"
+    },
+    {
+      "id": "balea-wax-styling-stick",
+      "name": "Balea Styling Wax Stick، ستيك واكس لتثبيت الشعر والبيبي هير",
+      "price": 350.0,
+      "price_text": "350 ج.م",
+      "section": "أدوات تصفيف الشعر",
+      "section_id": "hairstyling",
+      "size": "",
+      "description": "ستيك واكس لتصفيف وتثبيت الشعر من باليا (dm) بتركيبة مغذية بزبدة المانجو وزيت الأفوكادو، مثالي للـ Sleek-Look وترويض البيبي هير.\n• تثبيت قوي وطبيعي للشعر حتى 24 ساعة بدون أي تلزيق أو تكتل.\n• يهدّئ الهيشان والكهرباء والبيبي هير ويمنح الشعر لمسة ناعمة ولمعان صحي جذّاب ورائحة لطيفة ثابتة.\n• يغذّي الشعر ولا يضرّه، ومناسب للاستخدام اليومي، للمناسبات والعرايس، وآمن ولطيف للأطفال والمدرسة.",
+      "usage": "مرّري الستيك بلطف مباشرة على الشعر الجاف أو أماكن البيبي هير والهيشان، ثم مشّطيه بفرشاة أو مشط تصفيف للحصول على مظهر أملس وثابت (Sleek-Look).",
+      "image": "images/balea-wax-styling-stick.jpg",
+      "order_stored": 2,
+      "order_display": 2
     },
     {
       "id": "celimax-retinal-shot-cream",
