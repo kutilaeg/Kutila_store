@@ -122,7 +122,7 @@
       .replace(/'/g, '&#39;');
   }
 
-  const SYN={'ارغان':'argan أرجان','ارجان':'argan أرجان','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صن بلوك':'sunscreen','واقي شمس':'sunscreen','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne zink','بثور':'acne zink','زنك':'zinc zink','بانثينول':'panthenol','باليا':'balea','احمرار':'redness zink panthenol','حلاقه':'shave shaving rasier razor','شيفنج':'shave shaving rasier razor','رغوه':'schaum foam','افوكادو':'avocado','مقشر':'peeling scrub','سكراب':'peeling scrub','تقشير':'peeling exfoliating','خوخ':'peach','واكس':'wax stick','ستيك':'wax stick','بيبي هير':'wax stick sleek','هيشان':'frizz wax repair','تصفيف':'styling wax kamm','تجاعيد':'q10 anti-falten retinol retinal collagen','شيخوخه':'q10 retinol collagen','اوميجا':'q10','كيو10':'q10','برايمر':'q10','دوالي':'venen','ساقين':'venen','اورده':'venen','ميفوليس':'mivolis','كستناء':'venen','اوكالبتوس':'venen','تشققات':'panthenol urea heel','اكواع':'panthenol urea','ركب':'panthenol urea','تصبغات':'bright','قشره':'dandruff','تساقط':'fall'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
+  const SYN={'ارغان':'argan أرجان','ارجان':'argan أرجان','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صن بلوك':'sunscreen','واقي شمس':'sunscreen','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne zink','بثور':'acne zink','زنك':'zinc zink','بانثينول':'panthenol','باليا':'balea','احمرار':'redness zink panthenol','حلاقه':'shave shaving rasier razor','شيفنج':'shave shaving rasier razor','رغوه':'schaum foam','افوكادو':'avocado','مقشر':'peeling scrub','سكراب':'peeling scrub','تقشير':'peeling exfoliating','خوخ':'peach','واكس':'wax stick','ستيك':'wax stick','بيبي هير':'wax stick sleek','هيشان':'frizz wax repair','تصفيف':'styling wax kamm','تجاعيد':'q10 anti-falten retinol retinal collagen','شيخوخه':'q10 retinol collagen','اوميجا':'q10','كيو10':'q10','برايمر':'q10','دوالي':'venen','ساقين':'venen','اورده':'venen','ميفوليس':'mivolis','كستناء':'venen','اوكالبتوس':'venen','تشققات':'panthenol urea heel','اكواع':'panthenol urea','ركب':'panthenol urea','سودو':'zinksalbe','صودو':'zinksalbe','تسلخات':'zinksalbe panthenol','حفاضات':'zinksalbe','حكه':'zinksalbe','تصبغات':'bright','قشره':'dandruff','تساقط':'fall'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
   function normalizeText(text) {
     return String(text ?? '')
       .toLowerCase()
@@ -862,8 +862,10 @@
             : p.id === 'mivolis-venen-gel'
               ? ['balea-urea-fusscreme-10', 'bee-beauty-foot-care-cream']
               : p.id === 'mivolis-panthenol-7'
-                ? ['balea-zink-creme', 'balea-urea-handcreme-5', 'balea-urea-fusscreme-10']
-                : [];
+                ? ['mivolis-zinksalbe', 'balea-zink-creme', 'balea-urea-handcreme-5']
+                : p.id === 'mivolis-zinksalbe'
+                  ? ['mivolis-panthenol-7', 'balea-zink-creme', 'somebymi-panthenol-cream']
+                  : [];
     const companions = companionIds
       .map(cid => state.productMap.get(cid))
       .filter(x => x && x.id !== p.id);
