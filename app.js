@@ -755,7 +755,7 @@
     const shipping = isFree ? 0 : CONFIG.shippingFee;
 
     const lines = [
-      'مرحباً كوتيلا، طلب جديد 🛍️',
+      'طلب جديد من متجر Kutila 🛍️',
       '',
       ...items.map(({ product: p, qty }) => `• ${p.name} × ${qty} = ${formatMoney(p.price * qty)}`),
       '',
@@ -976,7 +976,7 @@
     const related = getComplementaryProducts(p);
     const gallery = Array.isArray(p.gallery) && p.gallery.length > 1 ? p.gallery : [p.image];
 
-    const waAskUrl = `https://wa.me/${CONFIG.waPhone}?text=${encodeURIComponent(`مرحباً كوتيلا، عايز أسأل عن: ${p.name}`)}`;
+    const waAskUrl = `https://wa.me/${CONFIG.waPhone}?text=${encodeURIComponent(`أهلاً، عندي استفسار بخصوص منتج من متجر Kutila:\n${p.name}`)}`;
 
     const primaryAction = qty > 0
       ? `<div class="card-stepper" style="flex:1 1 160px;height:44px">
