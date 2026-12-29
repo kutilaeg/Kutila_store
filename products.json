@@ -1,6 +1,6 @@
 {
   "exported_at": "2026-12-29",
-  "product_count": 125,
+  "product_count": 126,
   "section_count": 28,
   "products": [
     {
@@ -1096,6 +1096,20 @@
       "order_stored": 1,
       "order_display": 1,
       "before_price_text": "500 ج.م"
+    },
+    {
+      "id": "balea-sweet-peach-duschpeeling",
+      "name": "Balea Sweet Peach Duschpeeling، مقشر جسم بالخوخ واليوسفي، ٢٠٠ جم",
+      "price": 375.0,
+      "price_text": "375 ج.م",
+      "section": "مقشرات الجسم",
+      "section_id": "bodyscrubs",
+      "size": "٢٠٠ جم",
+      "description": "مقشر استحمام لطيف للجسم من باليا (dm) برائحة فاكهية منعشة من الخوخ واليوسفي (Mandarine & Pfirsich).\n• تقشير لطيف يزيل خلايا الجلد الميتة والشوائب ويترك البشرة ناعمة ومنتعشة.\n• يجمع بين التنظيف والتقشير والانتعاش في خطوة واحدة ضمن روتين الاستحمام.\n• تركيبة نباتية (Vegan) مناسبة للاستخدام المنتظم.\n٢٠٠ جم.",
+      "usage": "يدلّك بلطف بحركات دائرية على بشرة مبللة أثناء الاستحمام مرة إلى مرتين أسبوعياً، ثم يُشطف جيداً بالماء الفاتر ويُفضّل ترطيب الجسم بعدها بكريم أو زيت جسم.",
+      "image": "images/balea-sweet-peach-duschpeeling.jpg",
+      "order_stored": 2,
+      "order_display": 2
     },
     {
       "id": "isana-deocreme-jar",

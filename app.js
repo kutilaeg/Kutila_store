@@ -122,7 +122,7 @@
       .replace(/'/g, '&#39;');
   }
 
-  const SYN={'ارغان':'argan أرجان','ارجان':'argan أرجان','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صن بلوك':'sunscreen','واقي شمس':'sunscreen','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne zink','بثور':'acne zink','زنك':'zinc zink','بانثينول':'panthenol','باليا':'balea','احمرار':'redness zink panthenol','حلاقه':'shave shaving rasier razor','شيفنج':'shave shaving rasier razor','رغوه':'schaum foam','افوكادو':'avocado','تصبغات':'bright','قشره':'dandruff','تساقط':'fall'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
+  const SYN={'ارغان':'argan أرجان','ارجان':'argan أرجان','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صن بلوك':'sunscreen','واقي شمس':'sunscreen','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne zink','بثور':'acne zink','زنك':'zinc zink','بانثينول':'panthenol','باليا':'balea','احمرار':'redness zink panthenol','حلاقه':'shave shaving rasier razor','شيفنج':'shave shaving rasier razor','رغوه':'schaum foam','افوكادو':'avocado','مقشر':'peeling scrub','سكراب':'peeling scrub','تقشير':'peeling exfoliating','خوخ':'peach','تصبغات':'bright','قشره':'dandruff','تساقط':'fall'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
   function normalizeText(text) {
     return String(text ?? '')
       .toLowerCase()
@@ -855,7 +855,9 @@
       ? ['balea-aftershave']
       : p.id === 'balea-aftershave'
         ? ['balea-rasier-schaum-avocado', 'soft-touch-razor']
-        : [];
+        : p.section_id === 'bodyscrubs'
+          ? ['tenzero-body-cream', 'wkl-papaya-body-oil-200']
+          : [];
     const companions = companionIds
       .map(cid => state.productMap.get(cid))
       .filter(x => x && x.id !== p.id);
