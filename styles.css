@@ -2141,6 +2141,7 @@ body.scroll-locked .back-top {
   position: fixed;
   inset: 0;
   background: #ffffff;
+  isolation: isolate;
   z-index: 250;
   display: flex;
   align-items: center;
@@ -2154,12 +2155,16 @@ body.scroll-locked .back-top {
 }
 
 .intro-video {
-  width: min(84vw, 440px);
+  width: min(88vw, 480px);
   max-height: 70vh;
   height: auto;
+  display: block;
   object-fit: contain;
-  -webkit-mask-image: radial-gradient(ellipse 66% 68% at 50% 50%, #000 54%, transparent 96%);
-  mask-image: radial-gradient(ellipse 66% 68% at 50% 50%, #000 54%, transparent 96%);
+  background: transparent;
+  mix-blend-mode: multiply;
+  filter: brightness(1.09) contrast(1.12);
+  -webkit-mask-image: radial-gradient(ellipse 49% 49% at 50% 50%, #000 66%, transparent 100%);
+  mask-image: radial-gradient(ellipse 49% 49% at 50% 50%, #000 66%, transparent 100%);
 }
 
 .intro-skip {
