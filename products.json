@@ -1,6 +1,6 @@
 {
   "exported_at": "2026-12-29",
-  "product_count": 133,
+  "product_count": 134,
   "section_count": 28,
   "products": [
     {
@@ -166,6 +166,20 @@
       "image": "images/balea-q10-anti-falten-serum.jpg",
       "order_stored": 5,
       "order_display": 5
+    },
+    {
+      "id": "isana-night-beauty-repair-serum",
+      "name": "ISANA Night & Beauty Repair Konzentrat، سيرم ليلي مركّز لتجديد البشرة، ٣٠ مل",
+      "price": 400.0,
+      "price_text": "400 ج.م",
+      "section": "سيرمات بشرة",
+      "section_id": "serums",
+      "size": "٣٠ مل",
+      "description": "سيرم ليلي مركّز من إيسانا الألمانية (Rossmann) بقوام زيتي ناعم حريري سريع الامتصاص، صُمم خصيصاً لدعم تجديد البشرة طوال الليل وتنقية نسيج الجلد.\n• مركّب زيوت طبيعية عالية الفعالية: زيت زهرة الربيع المسائية، زيت اللافندر، زيت الكزبرة، زيت إكليل الجبل (الروزماري)، والسكوالان (Squalane).\n• يقوّي حاجز البشرة الواقي ويحبس الرطوبة داخل الجلد ليمنحك بشرة ناعمة، متجانسة، ومنتعشة وممتلئة صباحاً.\n• تجديد مظهر البشرة لدى 93% من المختبرين، ومعتمد من أطباء الجلدية ومناسب لجميع أنواع البشرة.\n٣٠ مل — جودة ألمانية (Rossmann).",
+      "usage": "توضع بضع قطرات مساءً قبل النوم على بشرة وجه ورقبة نظيفة وتُدلّك بلطف حتى الامتصاص الكامل، ويمكن استخدامه بمفرده أو قبل الكريم الليلي.",
+      "image": "images/isana-night-beauty-repair-serum.jpg",
+      "order_stored": 6,
+      "order_display": 6
     },
     {
       "id": "balea-kopfhaut-tonikum",
