@@ -1,6 +1,6 @@
 {
   "exported_at": "2026-12-29",
-  "product_count": 142,
+  "product_count": 143,
   "section_count": 28,
   "products": [
     {
@@ -535,6 +535,20 @@
       "image": "images/balea-feuchtigkeit-haarmilch.jpg",
       "order_stored": 3,
       "order_display": 3
+    },
+    {
+      "id": "bee-beauty-bukle-curl-cream",
+      "name": "Bee Beauty Bukle Curl Cream، كريم تحديد وترطيب الشعر الكيرلي والمموج، ٣٠٠ مل",
+      "price": 470.0,
+      "price_text": "470 ج.م",
+      "section": "سيرومات الشعر",
+      "section_id": "hairserums",
+      "size": "٣٠٠ مل",
+      "description": "كريم عناية وتصفيف بدون شطف (Leave-In) من بي بيوتي (Bee Beauty Bukle — Beauty Curls) مخصص للشعر المموج والكيرلي لإبراز التموجات وتحديدها طوال اليوم.\n• يحدّد التموجات والكيرلز ويحافظ على شكلها المرتب لفترة أطول بدون ثقل.\n• غني بخلاصة العسل مع مكونات مرطّبة تمنح الشعر نعومة ومرونة ولمعاناً وحيوية واضحة.\n• يقلل الهيشان والتطاير ومناسب للاستخدام اليومي (لا يحتاج للشطف — Durulama Gerektirmez).\n٣٠٠ مل — منتج تركي أصلي.",
+      "usage": "توضع كمية مناسبة على شعر رطب بعد الغسيل، وتُوزّع على خصلات الشعر مع تحديد التموجات بأطراف الأصابع (Scrunching) ويُترك ليجف طبيعياً أو باستخدام الدفيوزر. لا يُشطف.",
+      "image": "images/bee-beauty-bukle-curl-cream.jpg",
+      "order_stored": 4,
+      "order_display": 4
     },
     {
       "id": "balea-oil-repair-haarmaske",
