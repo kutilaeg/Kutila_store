@@ -839,6 +839,128 @@
     syncOverlayLock();
   }
 
+  const PAIRING_MAP = {
+    cleansers: ['serums', 'skincreams', 'sunscreen'],
+    serums: ['cleansers', 'skincreams', 'sunscreen'],
+    skincreams: ['cleansers', 'serums', 'sunscreen'],
+    sunscreen: ['cleansers', 'serums', 'skincreams'],
+    masks: ['cleansers', 'serums', 'skincreams'],
+    shampoos: ['hairmasks', 'hairserums', 'hairoils'],
+    hairoils: ['shampoos', 'hairserums', 'tonics'],
+    hairserums: ['shampoos', 'hairmasks', 'hairstyling'],
+    hairmasks: ['shampoos', 'hairserums', 'hairoils'],
+    tonics: ['shampoos', 'hairoils', 'hairserums'],
+    hairdyes: ['hairmasks', 'hairoils', 'hairserums'],
+    hairstyling: ['hairserums', 'shampoos', 'hairoils'],
+    bodyscrubs: ['bodycreams', 'bodyoils', 'deodorant'],
+    bodycreams: ['bodyscrubs', 'bodyoils', 'perfumes'],
+    bodyoils: ['bodyscrubs', 'bodycreams', 'perfumes'],
+    deodorant: ['bodyscrubs', 'bodycreams', 'perfumes'],
+    perfumes: ['bodycreams', 'bodyoils', 'deodorant'],
+    shaving: ['bodycreams', 'bodyscrubs', 'bodyoils'],
+    footcreams: ['footmasks', 'foottools', 'socks'],
+    footmasks: ['footcreams', 'foottools', 'socks'],
+    foottools: ['footcreams', 'footmasks', 'socks'],
+    socks: ['footcreams', 'footmasks', 'foottools'],
+    handcreams: ['footcreams', 'bodycreams', 'skincreams'],
+    makeup: ['cleansers', 'sunscreen', 'serums'],
+    supplements: ['serums', 'skincreams', 'hairserums'],
+    oralcare: ['deodorant', 'perfumes', 'handcreams'],
+    health: ['footcreams', 'skincreams', 'supplements'],
+    beverages: ['supplements', 'handcreams', 'masks']
+  };
+
+  const CURATED_COMPANIONS = {
+    'balea-rasier-schaum-avocado': ['soft-touch-razor', 'balea-aftershave', 'balea-sweet-peach-duschpeeling'],
+    'soft-touch-razor': ['balea-rasier-schaum-avocado', 'balea-aftershave', 'balea-sweet-peach-duschpeeling'],
+    'balea-aftershave': ['balea-rasier-schaum-avocado', 'soft-touch-razor', 'balea-sweet-peach-duschpeeling'],
+    'mivolis-venen-gel': ['balea-urea-fusscreme-10', 'socks-cotton', 'mivolis-panthenol-7'],
+    'isana-night-beauty-repair-serum': ['skin1004-centella-cleansing-oil', 'dralthea-345-relief', 'isana-night-beauty-handcreme'],
+    'isana-tonikum-coffein': ['kesh-king-anti-hairfall-200', 'kesh-king-gold-100', 'balea-feuchtigkeit-haarmilch'],
+    'balea-feuchtigkeit-haarmilch': ['balea-oil-repair-shampoo', 'balea-oil-repair-haarmaske', 'ebelin-stylingkamm'],
+    'balea-wax-styling-stick': ['ebelin-stylingkamm', 'balea-feuchtigkeit-haarmilch', 'livon-serum'],
+    'balea-zink-creme': ['skin1004-centella-cleansing-oil', 'axisy-made-for-me-essence', 'farmstay-uv-defence-sun-cream']
+  };
+
+  const AFFINITY_CLUSTERS = [
+    ['centella', 'cica', 'panthenol', 'zink', 'zinc', 'sebum', 'relief', 'حبوب', 'احمرار', 'مهدئ', 'حساس'],
+    ['vitamin c', 'vita c', 'niacinamide', 'txa', 'glutathione', 'radiat', 'glow', 'فيتامين سي', 'اشراق', 'تفتيح'],
+    ['retinal', 'retinol', 'q10', 'collagen', 'nad', 'spicule', 'تجاعيد', 'شد'],
+    ['hyaluronic', 'ceramide', 'milk', 'snail', 'aloe', 'urea', 'ترطيب', 'جفاف'],
+    ['kesh', 'coffein', 'caffeine', 'anagain', 'onion', 'bhringaraj', 'تساقط', 'انبات'],
+    ['oil repair', 'argan', 'keratin', 'frizz', 'haarmilch', 'leave-in', 'هيشان', 'تلف'],
+    ['ketoconazole', 'dancel', 'قشره', 'فروه']
+  ];
+
+  function getComplementaryProducts(p) {
+    const picked = [];
+    const usedIds = new Set([p.id]);
+
+    const addIfValid = item => {
+      if (item && !usedIds.has(item.id) && picked.length < 3) {
+        picked.push(item);
+        usedIds.add(item.id);
+      }
+    };
+
+    const curated = CURATED_COMPANIONS[p.id];
+    if (curated) {
+      for (const cid of curated) addIfValid(state.productMap.get(cid));
+    }
+
+    if (picked.length >= 3) return picked;
+
+    const targetSections = p.id === 'tenzero-cica-tonic'
+      ? ['cleansers', 'serums', 'skincreams']
+      : (PAIRING_MAP[p.section_id] || ['cleansers', 'serums', 'skincreams']);
+
+    const productBrand = normalizeText(p.name).split(/\s+/)[0] || '';
+    const activeClusters = AFFINITY_CLUSTERS.filter(cluster =>
+      cluster.some(kw => p._haystack.includes(normalizeText(kw)))
+    );
+
+    const scoreCandidate = (cand, targetSec) => {
+      let score = 0;
+      // Avoid cross-contaminating facial tonic into hair routines and vice versa
+      if (targetSec === 'tonics' && cand.id === 'tenzero-cica-tonic') score -= 20;
+      if (targetSec === 'shampoos' && /leave-in|leave in/.test(cand._haystack)) score -= 5;
+      if (targetSec === 'bodycreams' && cand.id === 'balea-aftershave' && p.section_id !== 'shaving') score -= 6;
+      if (p.section_id === 'makeup' && targetSec === 'cleansers' && /cleansing oil|زيت تنظيف|غسول زيتي/.test(cand._haystack)) score += 8;
+      if (p.section_id === 'makeup' && targetSec === 'serums' && /q10|برايمر/.test(cand._haystack)) score += 6;
+      if (p.section_id === 'sunscreen' && targetSec === 'cleansers' && /cleansing oil|زيت تنظيف|غسول زيتي/.test(cand._haystack)) score += 8;
+
+      if (productBrand.length > 2 && normalizeText(cand.name).startsWith(productBrand)) {
+        score += 2;
+      }
+
+      for (const cluster of activeClusters) {
+        if (cluster.some(kw => cand._haystack.includes(normalizeText(kw)))) {
+          score += 3;
+        }
+      }
+
+      // Slight preference for balanced price proximity
+      const priceDiff = Math.abs(cand.price - p.price);
+      if (priceDiff <= 300) score += 1;
+
+      return score;
+    };
+
+    for (const secId of targetSections) {
+      if (picked.length >= 3) break;
+      const candidates = state.products
+        .filter(x => x.section_id === secId && !usedIds.has(x.id))
+        .map(x => ({ x, score: scoreCandidate(x, secId) }))
+        .sort((a, b) => b.score - a.score || a.x._index - b.x._index);
+
+      if (candidates.length) {
+        addIfValid(candidates[0].x);
+      }
+    }
+
+    return picked;
+  }
+
   function openProductModal(productId, { pushUrl = true } = {}) {
     const p = state.productMap.get(productId);
     if (!p) return;
@@ -851,34 +973,7 @@
 
     const qty = state.cart[p.id] || 0;
     const isSaved = state.wishlist.has(p.id);
-    const companionIds = p.section_id === 'shaving'
-      ? ['balea-aftershave']
-      : p.id === 'balea-aftershave'
-        ? ['balea-rasier-schaum-avocado', 'soft-touch-razor']
-        : p.section_id === 'bodyscrubs'
-          ? ['tenzero-body-cream', 'wkl-papaya-body-oil-200']
-          : p.section_id === 'hairstyling'
-            ? ['livon-serum']
-            : p.id === 'mivolis-venen-gel'
-              ? ['balea-urea-fusscreme-10', 'bee-beauty-foot-care-cream']
-              : p.id === 'mivolis-panthenol-7'
-                ? ['mivolis-zinksalbe', 'balea-zink-creme', 'balea-urea-handcreme-5']
-                : p.id === 'mivolis-zinksalbe'
-                  ? ['mivolis-panthenol-7', 'balea-zink-creme', 'somebymi-panthenol-cream']
-                  : p.id === 'isana-tonikum-coffein'
-                    ? ['kesh-king-anti-hairfall-200', 'kesh-king-gold-100', 'balea-kopfhaut-tonikum']
-                    : p.id === 'balea-feuchtigkeit-haarmilch'
-                      ? ['balea-oil-repair-shampoo', 'balea-oil-repair-haarmaske', 'ebelin-stylingkamm']
-                      : p.id === 'isana-night-beauty-repair-serum'
-                        ? ['isana-night-beauty-handcreme', 'balea-q10-anti-falten-serum', 'dralthea-345-relief']
-                        : [];
-    const companions = companionIds
-      .map(cid => state.productMap.get(cid))
-      .filter(x => x && x.id !== p.id);
-    const sameSection = state.products.filter(
-      x => x.section_id === p.section_id && x.id !== p.id && !companionIds.includes(x.id)
-    );
-    const related = [...companions, ...sameSection].slice(0, 3);
+    const related = getComplementaryProducts(p);
     const gallery = Array.isArray(p.gallery) && p.gallery.length > 1 ? p.gallery : [p.image];
 
     const waAskUrl = `https://wa.me/${CONFIG.waPhone}?text=${encodeURIComponent(`مرحباً كوتيلا، عايز أسأل عن: ${p.name}`)}`;
@@ -912,14 +1007,12 @@
           <div class="product-badges">
             <span class="pill-badge">${escapeHtml(p.section)}</span>
             ${p.size ? `<span class="pill-badge">${escapeHtml(p.size)}</span>` : ''}
-            
           </div>
 
           <h2>${escapeHtml(p.name)}</h2>
 
           <div class="product-detail-price">
             <span class="price">${escapeHtml(p.price_text)}</span>
-            
           </div>
 
           <p class="product-desc">${escapeHtml(p.description)}</p>
@@ -947,12 +1040,13 @@
 
       ${related.length ? `
         <div class="related-block">
-          <h3>بيليق معاه</h3>
+          <h3>بيليق معاه (يكمّل روتينك)</h3>
           <div class="related-list">
             ${related.map(x => `
               <div class="related-item">
                 <img src="${escapeHtml(x.image)}" alt="${escapeHtml(x.name)}" data-action="open-product" data-id="${escapeHtml(x.id)}">
                 <div class="related-item-info">
+                  <div class="routine-step-label">${escapeHtml(x.section)}</div>
                   <div class="related-item-name" data-action="open-product" data-id="${escapeHtml(x.id)}">${escapeHtml(x.name)}</div>
                   <div class="related-item-price">${escapeHtml(x.price_text)}</div>
                 </div>
