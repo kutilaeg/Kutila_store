@@ -1,6 +1,6 @@
 {
   "exported_at": "2026-12-29",
-  "product_count": 135,
+  "product_count": 136,
   "section_count": 28,
   "products": [
     {
@@ -2004,6 +2004,20 @@
       "image": "images/balea-rasier-schaum-avocado.jpg",
       "order_stored": 2,
       "order_display": 2
+    },
+    {
+      "id": "biodegradable-dermaplaning-razor",
+      "name": "Biodegradable Dermaplaning Razor، شفرات ديرمابلانينج للوجه، ٦ قطع",
+      "price": 380.0,
+      "price_text": "380 ج.م",
+      "section": "أدوات الحلاقة",
+      "section_id": "shaving",
+      "size": "٦ قطع",
+      "description": "شفرات ديرمابلانينج للوجه صديقة للبيئة مصنوعة من ألياف سنابل القمح، لطيفة جداً ومناسبة لجميع أنواع البشرة وخصوصاً البشرة الحساسة.\n• تجمع بين إزالة شعر الوجه الوبري وتقشير الجلد الميت (ديرمابلانينج) في خطوة واحدة.\n• تمنح البشرة إشراقة ونعومة فورية وتساعد على امتصاص السيرم والكريمات وتثبيت الميك أب بشكل أنعم.\n• ناعمة على البشرة ولا تسبّب خشونة أو زيادة في كثافة الشعر بعد الاستخدام.\nالعبوة تحتوي على ٦ شفرات.",
+      "usage": "تُستخدم على بشرة نظيفة وجافة (أو مع نقطة زيت تنظيف/جل مهدئ لتقليل الاحتكاك) بحركات قصيرة ولطيفة في اتجاه نمو الشعر بزاوية مائلة 45 درجة، ثم يُوضع مرطب مهدئ ويُستخدم صن بلوك نهاراً.",
+      "image": "images/biodegradable-dermaplaning-razor.jpg",
+      "order_stored": 3,
+      "order_display": 3
     },
     {
       "id": "goodday-cappuccino",
