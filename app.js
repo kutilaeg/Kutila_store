@@ -33,7 +33,7 @@
     acne: {
       label: 'حبوب وبثور',
       sections: ['cleansers', 'serums', 'skincreams', 'masks'],
-      keywords: ['acne', 'salicylic', 'tea tree', 'centella', 'cica', 'sebum', 'panthenol', 'charcoal', 'حبوب', 'بثور', 'مسام', 'سنتيلا', 'فحم', 'بانثينول', 'دهني', 'مهدئ', 'شوائب']
+      keywords: ['acne', 'salicylic', 'tea tree', 'centella', 'cica', 'sebum', 'panthenol', 'charcoal', 'zinc', 'zink', 'حبوب', 'بثور', 'مسام', 'سنتيلا', 'فحم', 'بانثينول', 'زنك', 'احمرار', 'متهيج', 'دهني', 'مهدئ', 'شوائب']
     },
     darkface: {
       label: 'تصبغات وإشراقة للوجه',
@@ -122,7 +122,7 @@
       .replace(/'/g, '&#39;');
   }
 
-  const SYN={'ارغان':'argan أرجان','ارجان':'argan أرجان','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صن بلوك':'sunscreen','واقي شمس':'sunscreen','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne','تصبغات':'bright','قشره':'dandruff','تساقط':'fall'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
+  const SYN={'ارغان':'argan أرجان','ارجان':'argan أرجان','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صن بلوك':'sunscreen','واقي شمس':'sunscreen','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne zink','بثور':'acne zink','زنك':'zinc zink','بانثينول':'panthenol','باليا':'balea','احمرار':'redness zink panthenol','تصبغات':'bright','قشره':'dandruff','تساقط':'fall'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
   function normalizeText(text) {
     return String(text ?? '')
       .toLowerCase()
@@ -221,8 +221,8 @@
   async function loadCatalog() {
     try {
       const [prodRes, secRes] = await Promise.all([
-        fetch('products.json'),
-        fetch('sections.json')
+        fetch('products.json', { cache: 'no-cache' }),
+        fetch('sections.json', { cache: 'no-cache' })
       ]);
 
       if (!prodRes.ok || !secRes.ok) {
@@ -889,7 +889,7 @@
 
           <div class="usage-box">
             <strong>طريقة الاستخدام ونصيحة الأمان</strong>
-            اتبع التعليمات المكتوبة على العبوة، وجرّب كمية صغيرة الأول لو بشرتك حساسة. لو حصل تهيج وقف الاستخدام واسألنا على واتساب.
+            ${p.usage ? escapeHtml(p.usage) : 'اتبع التعليمات المكتوبة على العبوة، وجرّب كمية صغيرة الأول لو بشرتك حساسة. لو حصل تهيج وقف الاستخدام واسألنا على واتساب.'}
           </div>
 
           <div class="detail-actions">
