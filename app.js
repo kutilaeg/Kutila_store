@@ -21,7 +21,7 @@
     },
     body: {
       label: 'منتجات الجسم',
-      sections: ['bodycreams', 'bodyoils', 'bodyscrubs', 'deodorant']
+      sections: ['bodycreams', 'bodyoils', 'bodyscrubs', 'deodorant', 'shaving']
     },
     foot: {
       label: 'منتجات القدم واليدين',
@@ -122,7 +122,7 @@
       .replace(/'/g, '&#39;');
   }
 
-  const SYN={'ارغان':'argan أرجان','ارجان':'argan أرجان','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صن بلوك':'sunscreen','واقي شمس':'sunscreen','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne zink','بثور':'acne zink','زنك':'zinc zink','بانثينول':'panthenol','باليا':'balea','احمرار':'redness zink panthenol','تصبغات':'bright','قشره':'dandruff','تساقط':'fall'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
+  const SYN={'ارغان':'argan أرجان','ارجان':'argan أرجان','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صن بلوك':'sunscreen','واقي شمس':'sunscreen','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne zink','بثور':'acne zink','زنك':'zinc zink','بانثينول':'panthenol','باليا':'balea','احمرار':'redness zink panthenol','حلاقه':'shave shaving rasier razor','شيفنج':'shave shaving rasier razor','رغوه':'schaum foam','افوكادو':'avocado','تصبغات':'bright','قشره':'dandruff','تساقط':'fall'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
   function normalizeText(text) {
     return String(text ?? '')
       .toLowerCase()
@@ -851,9 +851,18 @@
 
     const qty = state.cart[p.id] || 0;
     const isSaved = state.wishlist.has(p.id);
-    const related = state.products
-      .filter(x => x.section_id === p.section_id && x.id !== p.id)
-      .slice(0, 3);
+    const companionIds = p.section_id === 'shaving'
+      ? ['balea-aftershave']
+      : p.id === 'balea-aftershave'
+        ? ['balea-rasier-schaum-avocado', 'soft-touch-razor']
+        : [];
+    const companions = companionIds
+      .map(cid => state.productMap.get(cid))
+      .filter(x => x && x.id !== p.id);
+    const sameSection = state.products.filter(
+      x => x.section_id === p.section_id && x.id !== p.id && !companionIds.includes(x.id)
+    );
+    const related = [...companions, ...sameSection].slice(0, 3);
 
     const waAskUrl = `https://wa.me/${CONFIG.waPhone}?text=${encodeURIComponent(`مرحباً كوتيلا، عايز أسأل عن: ${p.name}`)}`;
 
