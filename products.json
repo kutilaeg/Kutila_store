@@ -1,6 +1,6 @@
 {
   "exported_at": "2026-12-29",
-  "product_count": 139,
+  "product_count": 141,
   "section_count": 28,
   "products": [
     {
@@ -1520,6 +1520,34 @@
       "order_stored": 1,
       "order_display": 1,
       "before_price_text": "340 ج.م"
+    },
+    {
+      "id": "bee-beauty-hair-perfume-purple",
+      "name": "Bee Beauty Hair Perfume (النسخة البنفسجية - اللافندر)، عطر وعناية للشعر بـ ProVitamin B5، ٥٠ مل",
+      "price": 190.0,
+      "price_text": "190 ج.م",
+      "section": "عطور",
+      "section_id": "perfumes",
+      "size": "٥٠ مل",
+      "description": "بخاخ عطر وعناية للشعر من بي بيوتي (Bee Beauty — النسخة البنفسجية Intense برائحة اللافندر)، يجمع بين الرائحة الجذابة الثابتة والعناية الفورية للشعر.\n• غني بـ ProVitamin B5 لتغذية الشعر ومنحه نعومة ولمعاناً إضافياً (Ekstra Parlaklık) وحيوية فورية.\n• رائحة منعشة وغنية تدوم طويلاً طوال اليوم ومناسبة لجميع أنواع الشعر.\n• حجم عملي ٥٠ مل مثالي للشنطة والاستخدام في أي وقت.",
+      "usage": "أمسكي البخاخ على مسافة 20–30 سم من شعركِ ورشّي بلطف على الشعر الجاف أو الرطب، واستمتعي بالرائحة واللمعان طوال اليوم.",
+      "image": "images/bee-beauty-hair-perfume-purple.jpg",
+      "order_stored": 2,
+      "order_display": 2
+    },
+    {
+      "id": "bee-beauty-hair-perfume-pink",
+      "name": "Bee Beauty Hair Perfume (النسخة الوردية - الزهور)، عطر وعناية للشعر بـ ProVitamin B5، ٥٠ مل",
+      "price": 190.0,
+      "price_text": "190 ج.م",
+      "section": "عطور",
+      "section_id": "perfumes",
+      "size": "٥٠ مل",
+      "description": "بخاخ عطر وعناية للشعر من بي بيوتي (Bee Beauty — النسخة الوردية برائحة الزهور الناعمة)، يمنح شعرك رائحة أنثوية رقيقة ولمعاناً مشرقاً طوال اليوم.\n• تركيبة مغذية غنية بـ ProVitamin B5 لنعومة وصحة الشعر ولمعان إضافي فوري (Ekstra Parlaklık).\n• عطر زهري ناعم يدوم طويلاً ومناسب لجميع أنواع الشعر.\n• حجم عملي ٥٠ مل سهل الحمل في الحقيبة اليومية.",
+      "usage": "أمسكي البخاخ على مسافة 20–30 سم من شعركِ ورشّي بلطف على الشعر الجاف أو الرطب، واستمتعي بالرائحة واللمعان طوال اليوم.",
+      "image": "images/bee-beauty-hair-perfume-pink.jpg",
+      "order_stored": 3,
+      "order_display": 3
     },
     {
       "id": "tenzero-heart-pad",
