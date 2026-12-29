@@ -1738,6 +1738,12 @@ img.img-fallback {
   }
 }
 
+.product-detail-media {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
 .product-detail-stage {
   background: #ffffff;
   border: 1px solid var(--border-hairline);
@@ -1750,6 +1756,37 @@ img.img-fallback {
 }
 
 .product-detail-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.detail-thumbs {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.detail-thumb {
+  width: 60px;
+  height: 60px;
+  padding: 4px;
+  border-radius: 12px;
+  border: 2px solid var(--border-hairline);
+  background: #ffffff;
+  overflow: hidden;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.detail-thumb:hover {
+  border-color: var(--accent-rose);
+}
+
+.detail-thumb.active {
+  border-color: var(--ink-primary);
+}
+
+.detail-thumb img {
   width: 100%;
   height: 100%;
   object-fit: contain;

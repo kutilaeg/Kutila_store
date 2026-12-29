@@ -1,6 +1,6 @@
 {
   "exported_at": "2026-12-29",
-  "product_count": 128,
+  "product_count": 129,
   "section_count": 28,
   "products": [
     {
@@ -1873,6 +1873,24 @@
       "order_stored": 1,
       "order_display": 1,
       "before_price_text": "310 ج.م"
+    },
+    {
+      "id": "mivolis-venen-gel",
+      "name": "Mivolis Venen Gel، جل ميفوليس للعناية بالساقين والدوالي، ١٠٠ مل",
+      "price": 400.0,
+      "price_text": "400 ج.م",
+      "section": "العناية الصحية",
+      "section_id": "health",
+      "size": "١٠٠ مل",
+      "description": "جل ألماني من ميفوليس (dm) بخلاصة كستناء الحصان (Rosskastanien) وزيت الأوكالبتوس (Eucalyptusöl)، مخصص للتدليك المنشط والعناية بالساقين المتعبة والثقيلة ومظهر الدوالي والأوردة.\n• يمنح إحساساً فورياً بالتبريد والانتعاش والراحة بعد الوقوف أو الجلوس لفترات طويلة أو المجهود الزائد.\n• يساعد مع التدليك اللطيف على تهدئة الحرقان وتخفيف ثقل وتعب الساقين ودعم راحة الأوردة وتقليل مظهر بروزها.\n• قوام جل خفيف سريع الامتصاص بتركيبة نباتية لطيفة على البشرة.\n١٠٠ مل.",
+      "usage": "توضع كمية مناسبة على الساقين وتُدلّك بلطف من أسفل لأعلى (من الكاحل باتجاه الفخذ) عدة مرات يومياً حسب الحاجة. يُستخدم خارجياً فقط على بشرة سليمة غير مجروحة.",
+      "image": "images/mivolis-venen-gel.jpg",
+      "gallery": [
+        "images/mivolis-venen-gel.jpg",
+        "images/mivolis-venen-gel-texture.jpg"
+      ],
+      "order_stored": 2,
+      "order_display": 2
     },
     {
       "id": "soft-touch-razor",

@@ -122,7 +122,7 @@
       .replace(/'/g, '&#39;');
   }
 
-  const SYN={'ارغان':'argan أرجان','ارجان':'argan أرجان','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صن بلوك':'sunscreen','واقي شمس':'sunscreen','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne zink','بثور':'acne zink','زنك':'zinc zink','بانثينول':'panthenol','باليا':'balea','احمرار':'redness zink panthenol','حلاقه':'shave shaving rasier razor','شيفنج':'shave shaving rasier razor','رغوه':'schaum foam','افوكادو':'avocado','مقشر':'peeling scrub','سكراب':'peeling scrub','تقشير':'peeling exfoliating','خوخ':'peach','واكس':'wax stick','ستيك':'wax stick','بيبي هير':'wax stick sleek','هيشان':'frizz wax repair','تصفيف':'styling wax kamm','تجاعيد':'q10 anti-falten retinol retinal collagen','شيخوخه':'q10 retinol collagen','اوميجا':'q10','كيو10':'q10','برايمر':'q10','تصبغات':'bright','قشره':'dandruff','تساقط':'fall'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
+  const SYN={'ارغان':'argan أرجان','ارجان':'argan أرجان','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صن بلوك':'sunscreen','واقي شمس':'sunscreen','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne zink','بثور':'acne zink','زنك':'zinc zink','بانثينول':'panthenol','باليا':'balea','احمرار':'redness zink panthenol','حلاقه':'shave shaving rasier razor','شيفنج':'shave shaving rasier razor','رغوه':'schaum foam','افوكادو':'avocado','مقشر':'peeling scrub','سكراب':'peeling scrub','تقشير':'peeling exfoliating','خوخ':'peach','واكس':'wax stick','ستيك':'wax stick','بيبي هير':'wax stick sleek','هيشان':'frizz wax repair','تصفيف':'styling wax kamm','تجاعيد':'q10 anti-falten retinol retinal collagen','شيخوخه':'q10 retinol collagen','اوميجا':'q10','كيو10':'q10','برايمر':'q10','دوالي':'venen','ساقين':'venen','اورده':'venen','ميفوليس':'mivolis','كستناء':'venen','اوكالبتوس':'venen','تصبغات':'bright','قشره':'dandruff','تساقط':'fall'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
   function normalizeText(text) {
     return String(text ?? '')
       .toLowerCase()
@@ -859,7 +859,9 @@
           ? ['tenzero-body-cream', 'wkl-papaya-body-oil-200']
           : p.section_id === 'hairstyling'
             ? ['livon-serum']
-            : [];
+            : p.id === 'mivolis-venen-gel'
+              ? ['balea-urea-fusscreme-10', 'bee-beauty-foot-care-cream']
+              : [];
     const companions = companionIds
       .map(cid => state.productMap.get(cid))
       .filter(x => x && x.id !== p.id);
@@ -867,6 +869,7 @@
       x => x.section_id === p.section_id && x.id !== p.id && !companionIds.includes(x.id)
     );
     const related = [...companions, ...sameSection].slice(0, 3);
+    const gallery = Array.isArray(p.gallery) && p.gallery.length > 1 ? p.gallery : [p.image];
 
     const waAskUrl = `https://wa.me/${CONFIG.waPhone}?text=${encodeURIComponent(`مرحباً كوتيلا، عايز أسأل عن: ${p.name}`)}`;
 
@@ -880,8 +883,19 @@
 
     const html = `
       <div class="product-detail-layout">
-        <div class="product-detail-stage">
-          <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.name)}">
+        <div class="product-detail-media">
+          <div class="product-detail-stage">
+            <img id="detailMainImg" src="${escapeHtml(gallery[0])}" alt="${escapeHtml(p.name)}">
+          </div>
+          ${gallery.length > 1 ? `
+            <div class="detail-thumbs" aria-label="صور إضافية للمنتج">
+              ${gallery.map((src, idx) => `
+                <button type="button" class="detail-thumb ${idx === 0 ? 'active' : ''}" data-action="switch-gallery" data-src="${escapeHtml(src)}" aria-label="عرض صورة ${idx + 1}">
+                  <img src="${escapeHtml(src)}" alt="">
+                </button>
+              `).join('')}
+            </div>
+          ` : ''}
         </div>
 
         <div class="product-detail-info">
@@ -1372,6 +1386,17 @@
       case 'copy-link':
         copyProductLink(id);
         break;
+      case 'switch-gallery': {
+        const mainImg = document.getElementById('detailMainImg');
+        const nextSrc = actionEl.dataset.src;
+        if (mainImg && nextSrc) {
+          mainImg.src = nextSrc;
+          dom.modalSheet.querySelectorAll('.detail-thumb').forEach(btn => {
+            btn.classList.toggle('active', btn === actionEl);
+          });
+        }
+        break;
+      }
       case 'add-routine': {
         const ids = (actionEl.dataset.ids || '').split(',').filter(Boolean);
         addBatchToCart(ids);
