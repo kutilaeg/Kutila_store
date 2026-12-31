@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-29",
-  "product_count": 143,
+  "exported_at": "2026-12-31",
+  "product_count": 144,
   "section_count": 28,
   "products": [
     {
@@ -252,6 +252,20 @@
       "image": "images/isana-tonikum-coffein.jpg",
       "order_stored": 3,
       "order_display": 3
+    },
+    {
+      "id": "procsin-tea-tree-tonic",
+      "name": "PROCSIN Herbal Science Tea Tree Tonic، تونيك شجرة الشاي للبشرة الدهنية والحبوب، ٢٥٠ مل",
+      "price": 450.0,
+      "price_text": "450 ج.م",
+      "section": "تونكات",
+      "section_id": "tonics",
+      "size": "٢٥٠ مل",
+      "description": "تونيك/تونر للبشرة من PROCSIN Herbal Science التركية بخلاصة زيت شجرة الشاي الطبيعي ومضادات الأكسدة، مصمّم خصيصاً للبشرة الدهنية والمختلطة والمعرضة لحب الشباب والمسام الواسعة.\n• ينظّف المسام بعمق ويزيل الشوائب وبقايا الزيوت الزائدة دون إثقال البشرة.\n• يوازن إفراز الدهون (Sebum Dengeleyici) ويقلل اللمعان ومظهر المسام الواسعة.\n• يساعد زيت شجرة الشاي في تهدئة الالتهابات وتقليل الحبوب والبثور والرؤوس السوداء، ليترك البشرة صافية ومشرقة.\n٢٥٠ مل.",
+      "usage": "بعد غسل الوجه بالغسول، تُوضع كمية مناسبة على قطعة قطن وتُمسح بها البشرة والرقبة بلطف صباحاً أو مساءً مع تجنّب محيط العينين، ثم يُتبع بسيرم ومرطب مناسب.",
+      "image": "images/procsin-tea-tree-tonic.jpg",
+      "order_stored": 4,
+      "order_display": 4
     },
     {
       "id": "farmstay-uv-defence-sun-cream",

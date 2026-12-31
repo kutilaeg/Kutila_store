@@ -32,7 +32,7 @@
   const CONCERN_RULES = {
     acne: {
       label: 'حبوب وبثور',
-      sections: ['cleansers', 'serums', 'skincreams', 'masks'],
+      sections: ['cleansers', 'serums', 'skincreams', 'masks', 'tonics'],
       keywords: ['acne', 'salicylic', 'tea tree', 'centella', 'cica', 'sebum', 'panthenol', 'charcoal', 'zinc', 'zink', 'حبوب', 'بثور', 'مسام', 'سنتيلا', 'فحم', 'بانثينول', 'زنك', 'احمرار', 'متهيج', 'دهني', 'مهدئ', 'شوائب']
     },
     darkface: {
@@ -122,7 +122,7 @@
       .replace(/'/g, '&#39;');
   }
 
-  const SYN={'ارغان':'argan أرجان','ارجان':'argan أرجان','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صابون':'soap','صابونه':'soap','صن بلوك':'sunscreen','واقي شمس':'sunscreen','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne zink','بثور':'acne zink','زنك':'zinc zink','بانثينول':'panthenol','باليا':'balea','احمرار':'redness zink panthenol','حلاقه':'shave shaving rasier razor','شيفنج':'shave shaving rasier razor','رغوه':'schaum foam','افوكادو':'avocado','مقشر':'peeling scrub','سكراب':'peeling scrub','تقشير':'peeling exfoliating','خوخ':'peach','واكس':'wax stick','ستيك':'wax stick','بيبي هير':'wax stick sleek','هيشان':'frizz wax repair haarmilch keratin bukle','تصفيف':'styling wax kamm bukle','تجاعيد':'q10 anti-falten retinol retinal collagen','شيخوخه':'q10 retinol collagen','اوميجا':'q10','كيو10':'q10','برايمر':'q10','دوالي':'venen','ساقين':'venen','اورده':'venen','ميفوليس':'mivolis','كستناء':'venen','اوكالبتوس':'venen','تشققات':'panthenol urea heel','اكواع':'panthenol urea','ركب':'panthenol urea','سودو':'zinksalbe','صودو':'zinksalbe','تسلخات':'zinksalbe panthenol','حفاضات':'zinksalbe','حكه':'zinksalbe','كافيين':'coffein caffeine','ايسانا':'isana','انبات':'coffein anagain tonikum kesh','تكثيف':'coffein anagain tonikum','تونيك':'tonikum tonic','تونك':'tonikum tonic','هير ميلك':'haarmilch','ميلك':'haarmilch milk','تشابك':'haarmilch leave-in','ليف ان':'leave-in haarmilch bukle','حراره':'haarmilch keratin','سشوار':'haarmilch keratin','بيبي ليس':'haarmilch','ليلي':'night retinal','سكوالان':'squalane night','لافندر':'night perfume','كيراتين':'keratin','كرياتين':'keratin','بي بيوتي':'bee beauty','تقصف':'keratin repair haarmilch','ديرمابلانينج':'dermaplaning','ديرما':'dermaplaning','شفرات':'razor dermaplaning','شفره':'razor dermaplaning','فلامنجو':'dermaplaning razor','شعر الوجه':'dermaplaning','كافيار':'caviar','كفيار':'caviar','طين':'clay','رؤوس سوداء':'caviar charcoal','مسام':'caviar charcoal sebum','عطر':'perfume عطور','برفان':'perfume عطور','مخمريه':'hair perfume','ميست':'hair perfume peeling mist','هير ميست':'hair perfume','معطر':'hair perfume','لوريال':'loreal retouch','شيب':'retouch صبغه','جذور':'retouch','صبغه':'retouch godrej henna','سبراي':'retouch spray','كيرلي':'bukle curls','مموج':'bukle curls','تموجات':'bukle curls','كريم شعر':'bukle haarmilch leave-in','تصبغات':'bright','قشره':'dandruff','تساقط':'fall coffein kesh'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
+  const SYN={'ارغان':'argan أرجان','ارجان':'argan أرجان','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صابون':'soap','صابونه':'soap','صن بلوك':'sunscreen','واقي شمس':'sunscreen','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne zink tea tree','بثور':'acne zink tea tree','زنك':'zinc zink','بانثينول':'panthenol','باليا':'balea','احمرار':'redness zink panthenol','حلاقه':'shave shaving rasier razor','شيفنج':'shave shaving rasier razor','رغوه':'schaum foam','افوكادو':'avocado','مقشر':'peeling scrub','سكراب':'peeling scrub','تقشير':'peeling exfoliating','خوخ':'peach','واكس':'wax stick','ستيك':'wax stick','بيبي هير':'wax stick sleek','هيشان':'frizz wax repair haarmilch keratin bukle','تصفيف':'styling wax kamm bukle','تجاعيد':'q10 anti-falten retinol retinal collagen','شيخوخه':'q10 retinol collagen','اوميجا':'q10','كيو10':'q10','برايمر':'q10','دوالي':'venen','ساقين':'venen','اورده':'venen','ميفوليس':'mivolis','كستناء':'venen','اوكالبتوس':'venen','تشققات':'panthenol urea heel','اكواع':'panthenol urea','ركب':'panthenol urea','سودو':'zinksalbe','صودو':'zinksalbe','تسلخات':'zinksalbe panthenol','حفاضات':'zinksalbe','حكه':'zinksalbe','كافيين':'coffein caffeine','ايسانا':'isana','انبات':'coffein anagain tonikum kesh','تكثيف':'coffein anagain tonikum','تونيك':'tonikum tonic','تونك':'tonikum tonic','تونر':'tonic tonik','شجره الشاي':'tea tree','بروكسين':'procsin','هير ميلك':'haarmilch','ميلك':'haarmilch milk','تشابك':'haarmilch leave-in','ليف ان':'leave-in haarmilch bukle','حراره':'haarmilch keratin','سشوار':'haarmilch keratin','بيبي ليس':'haarmilch','ليلي':'night retinal','سكوالان':'squalane night','لافندر':'night perfume','كيراتين':'keratin','كرياتين':'keratin','بي بيوتي':'bee beauty','تقصف':'keratin repair haarmilch','ديرمابلانينج':'dermaplaning','ديرما':'dermaplaning','شفرات':'razor dermaplaning','شفره':'razor dermaplaning','فلامنجو':'dermaplaning razor','شعر الوجه':'dermaplaning','كافيار':'caviar','كفيار':'caviar','طين':'clay','رؤوس سوداء':'caviar charcoal tea tree','مسام':'caviar charcoal sebum tea tree','عطر':'perfume عطور','برفان':'perfume عطور','مخمريه':'hair perfume','ميست':'hair perfume peeling mist','هير ميست':'hair perfume','معطر':'hair perfume','لوريال':'loreal retouch','شيب':'retouch صبغه','جذور':'retouch','صبغه':'retouch godrej henna','سبراي':'retouch spray','كيرلي':'bukle curls','مموج':'bukle curls','تموجات':'bukle curls','كريم شعر':'bukle haarmilch leave-in','تصبغات':'bright','قشره':'dandruff','تساقط':'fall coffein kesh'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
   function normalizeText(text) {
     return String(text ?? '')
       .toLowerCase()
@@ -883,11 +883,12 @@
     'biodegradable-dermaplaning-razor': ['skin1004-centella-cleansing-oil', 'dralthea-345-relief', 'farmstay-uv-defence-sun-cream'],
     'bee-beauty-hair-perfume-purple': ['balea-feuchtigkeit-haarmilch', 'bee-beauty-keratin-hair-oil', 'balea-wax-styling-stick'],
     'bee-beauty-hair-perfume-pink': ['balea-feuchtigkeit-haarmilch', 'bee-beauty-keratin-hair-oil', 'balea-wax-styling-stick'],
-    'bee-beauty-bukle-curl-cream': ['revive-aloe-170', 'balea-oil-repair-haarmaske', 'ebelin-stylingkamm']
+    'bee-beauty-bukle-curl-cream': ['revive-aloe-170', 'balea-oil-repair-haarmaske', 'ebelin-stylingkamm'],
+    'procsin-tea-tree-tonic': ['bee-beauty-clay-soap', 'balea-zink-creme', 'farmstay-uv-defence-sun-cream']
   };
 
   const AFFINITY_CLUSTERS = [
-    ['centella', 'cica', 'panthenol', 'zink', 'zinc', 'sebum', 'relief', 'حبوب', 'احمرار', 'مهدئ', 'حساس'],
+    ['centella', 'cica', 'panthenol', 'zink', 'zinc', 'sebum', 'relief', 'tea tree', 'حبوب', 'احمرار', 'مهدئ', 'حساس'],
     ['vitamin c', 'vita c', 'niacinamide', 'txa', 'glutathione', 'radiat', 'glow', 'فيتامين سي', 'اشراق', 'تفتيح'],
     ['retinal', 'retinol', 'q10', 'collagen', 'nad', 'spicule', 'تجاعيد', 'شد'],
     ['hyaluronic', 'ceramide', 'milk', 'snail', 'aloe', 'urea', 'ترطيب', 'جفاف'],
@@ -914,7 +915,7 @@
 
     if (picked.length >= 3) return picked;
 
-    const targetSections = p.id === 'tenzero-cica-tonic'
+    const targetSections = (p.id === 'tenzero-cica-tonic' || p.id === 'procsin-tea-tree-tonic')
       ? ['cleansers', 'serums', 'skincreams']
       : (PAIRING_MAP[p.section_id] || ['cleansers', 'serums', 'skincreams']);
 
@@ -926,7 +927,7 @@
     const scoreCandidate = (cand, targetSec) => {
       let score = 0;
       // Avoid cross-contaminating facial tonic into hair routines and vice versa
-      if (targetSec === 'tonics' && cand.id === 'tenzero-cica-tonic') score -= 20;
+      if (targetSec === 'tonics' && (cand.id === 'tenzero-cica-tonic' || cand.id === 'procsin-tea-tree-tonic')) score -= 20;
       if (targetSec === 'shampoos' && /leave-in|leave in/.test(cand._haystack)) score -= 5;
       if (targetSec === 'bodycreams' && cand.id === 'balea-aftershave' && p.section_id !== 'shaving') score -= 6;
       if (p.section_id === 'makeup' && targetSec === 'cleansers' && /cleansing oil|زيت تنظيف|غسول زيتي/.test(cand._haystack)) score += 8;
@@ -1155,7 +1156,7 @@
 
     for (const step of stepsSpec) {
       const candidates = state.products
-        .filter(p => step.sections.includes(p.section_id) && !(step.sections.includes('shampoos') && /leave-in|leave in/.test(p._haystack)) && !(step.sections.includes('tonics') && /cica cooling/.test(p._haystack)))
+        .filter(p => step.sections.includes(p.section_id) && !(step.sections.includes('shampoos') && /leave-in|leave in/.test(p._haystack)) && !(step.sections.includes('tonics') && /cica cooling|tea tree|procsin/.test(p._haystack)))
         .map(p => ({ p, score: scoreProduct(p) }))
         .sort((a, b) => b.score - a.score || a.p.price - b.p.price);
 
