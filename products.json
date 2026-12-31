@@ -16,7 +16,9 @@
       "image": "images/skin1004-centella-cleansing-oil.jpg",
       "order_stored": 2,
       "order_display": 1,
-      "before_price_text": "1050 ج.م"
+      "before_price_text": "1050 ج.م",
+      "short_ar": "زيت تنظيف خفيف بالسنتيلا لإزالة الميك أب والواقي",
+      "suitable_for": "كل أنواع البشرة وخصوصاً الحساسة"
     },
     {
       "id": "soap-glory-vitc-facial-wash",
@@ -31,7 +33,9 @@
       "image": "images/soap-glory-vitc-facial-wash.jpg",
       "order_stored": 5,
       "order_display": 2,
-      "before_price_text": "680 ج.م"
+      "before_price_text": "680 ج.م",
+      "short_ar": "غسول جل بفيتامين سي للإشراقة وتنقية البشرة",
+      "suitable_for": "كل أنواع البشرة والبشرة الباهتة"
     },
     {
       "id": "dearboo-vitac-cleansing-oil",
@@ -46,7 +50,9 @@
       "image": "images/dearboo-vitac-cleansing-oil.jpg",
       "order_stored": 6,
       "order_display": 3,
-      "before_price_text": "650 ج.م"
+      "before_price_text": "650 ج.م",
+      "short_ar": "غسول زيتي بفيتامين سي والهيالورونيك",
+      "suitable_for": "كل أنواع البشرة والبشرة الجافة"
     },
     {
       "id": "3w-clinic-snail-cleanser",
@@ -61,7 +67,9 @@
       "image": "images/3w-clinic-snail-cleanser.jpg",
       "order_stored": 1,
       "order_display": 4,
-      "before_price_text": "310 ج.م"
+      "before_price_text": "310 ج.م",
+      "short_ar": "غسول رغوي لطيف بمخاط الحلزون لتنقية المسام",
+      "suitable_for": "البشرة المختلطة والدهنية والعادية"
     },
     {
       "id": "grace-day-calamansi-lemon-cleanser",
@@ -76,7 +84,9 @@
       "image": "images/grace-day-calamansi-lemon-cleanser.jpg",
       "order_stored": 3,
       "order_display": 5,
-      "before_price_text": "250 ج.م"
+      "before_price_text": "250 ج.م",
+      "short_ar": "غسول رغوي بالليمون والكلامانسي لتفتيح وإنعاش الوجه",
+      "suitable_for": "البشرة الدهنية والمختلطة"
     },
     {
       "id": "grace-day-peach-apple-cleanser",
@@ -91,7 +101,9 @@
       "image": "images/grace-day-peach-apple-cleanser.jpg",
       "order_stored": 4,
       "order_display": 6,
-      "before_price_text": "250 ج.م"
+      "before_price_text": "250 ج.م",
+      "short_ar": "غسول رغوي لطيف بالخوخ والتفاح للنعومة",
+      "suitable_for": "البشرة العادية والمختلطة والجافة"
     },
     {
       "id": "bee-beauty-clay-soap",
@@ -105,7 +117,9 @@
       "usage": "بلّل الوجه بالماء، افرك الصابونة باليدين لعمل رغوة لطيفة ثم دلّك الوجه بحركات دائرية مع تجنّب محيط العين، واشطفه جيداً بالماء الفاتر واتبعه بمرطب مناسب.",
       "image": "images/bee-beauty-clay-soap.jpg",
       "order_stored": 7,
-      "order_display": 7
+      "order_display": 7,
+      "short_ar": "صابون طين منقّي للدهون والمسام",
+      "suitable_for": "البشرة الدهنية والمختلطة"
     },
     {
       "id": "bee-beauty-avocado-soap",
@@ -119,7 +133,9 @@
       "usage": "بلّل الوجه أو البشرة بالماء، افرك الصابونة لعمل رغوة غنية ووزّعها بالتساوي (يمكن ترك الرغوة 2–3 دقائق اختيارياً)، ثم اشطفها جيداً بالماء الفاتر.",
       "image": "images/bee-beauty-avocado-soap.jpg",
       "order_stored": 8,
-      "order_display": 8
+      "order_display": 8,
+      "short_ar": "صابون مرطب ومهدئ بزيت الأفوكادو",
+      "suitable_for": "البشرة الجافة والحساسة"
     },
     {
       "id": "tirtir-ceramic-milk-ampoule",
@@ -134,7 +150,9 @@
       "image": "images/tirtir-ceramic-milk-ampoule.jpg",
       "order_stored": 1,
       "order_display": 1,
-      "before_price_text": "1400 ج.م"
+      "before_price_text": "1400 ج.م",
+      "short_ar": "أمبول حليبي مغذي للترطيب واللمعة الصحية",
+      "suitable_for": "البشرة الجافة والمختلطة والحساسة"
     },
     {
       "id": "celimax-retinal-serum",
@@ -149,7 +167,9 @@
       "image": "images/celimax-retinal-serum.jpg",
       "order_stored": 3,
       "order_display": 2,
-      "before_price_text": "700 ج.م"
+      "before_price_text": "700 ج.م",
+      "short_ar": "سيرم ليلي بالريتينال للخطوط وشد المسام",
+      "suitable_for": "للتجاعيد والمسام (يُدخل تدريجياً)"
     },
     {
       "id": "axisy-made-for-me-essence",
@@ -164,7 +184,9 @@
       "image": "images/axisy-made-for-me-essence.jpg",
       "order_stored": 2,
       "order_display": 3,
-      "before_price_text": "650 ج.م"
+      "before_price_text": "650 ج.م",
+      "short_ar": "إيسنس لتقوية الميكروبيوم وإشراقة البشرة",
+      "suitable_for": "كل أنواع البشرة والحساسة والبهتان"
     },
     {
       "id": "graceday-marine-collagen-ampoule",
@@ -179,7 +201,9 @@
       "image": "images/graceday-marine-collagen-ampoule.jpg",
       "order_stored": 4,
       "order_display": 4,
-      "before_price_text": "600 ج.م"
+      "before_price_text": "600 ج.م",
+      "short_ar": "أمبول كولاجين بحري 30% للشد والمرونة",
+      "suitable_for": "البشرة الجافة والخطوط الدقيقة"
     },
     {
       "id": "balea-q10-anti-falten-serum",
@@ -193,7 +217,9 @@
       "usage": "توضع بضع قطرات صباحاً ومساءً على بشرة وجه ورقبة نظيفة مع تدليك لطيف حتى الامتصاص، ثم يُتبع بالمرطب اليومي (ويمكن استخدامه كبرايمر قبل الميك أب).",
       "image": "images/balea-q10-anti-falten-serum.jpg",
       "order_stored": 5,
-      "order_display": 5
+      "order_display": 5,
+      "short_ar": "سيرم Q10 وفيتامين C و E لمقاومة التجاعيد",
+      "suitable_for": "كل أنواع البشرة ولما بعد الثلاثين"
     },
     {
       "id": "isana-night-beauty-repair-serum",
@@ -207,7 +233,9 @@
       "usage": "توضع بضع قطرات مساءً قبل النوم على بشرة وجه ورقبة نظيفة وتُدلّك بلطف حتى الامتصاص الكامل، ويمكن استخدامه بمفرده أو قبل الكريم الليلي.",
       "image": "images/isana-night-beauty-repair-serum.jpg",
       "order_stored": 6,
-      "order_display": 6
+      "order_display": 6,
+      "short_ar": "سيرم زيتي ليلي بالسكوالان لتجديد البشرة",
+      "suitable_for": "كل أنواع البشرة وخصوصاً الجافة والمجهدة"
     },
     {
       "id": "balea-kopfhaut-tonikum",
@@ -222,7 +250,9 @@
       "image": "images/balea-kopfhaut-tonikum.jpg",
       "order_stored": 1,
       "order_display": 1,
-      "before_price_text": "530 ج.م"
+      "before_price_text": "530 ج.م",
+      "short_ar": "تونيك منعش لفروة الرأس بإكليل الجبل والمريمية",
+      "suitable_for": "الشعر الضعيف وفروة الرأس المجهدة"
     },
     {
       "id": "tenzero-cica-tonic",
@@ -237,7 +267,9 @@
       "image": "images/tenzero-cica-tonic.jpg",
       "order_stored": 2,
       "order_display": 2,
-      "before_price_text": "450 ج.م"
+      "before_price_text": "450 ج.م",
+      "short_ar": "تونيك مبرد ومهدئ لفروة الرأس بالسنتيلا",
+      "suitable_for": "فروة الرأس الحساسة والدهنية"
     },
     {
       "id": "isana-tonikum-coffein",
@@ -251,7 +283,9 @@
       "usage": "يُوضع مباشرة على فروة الرأس مرتين يومياً ويُدلّك برفق بأطراف الأصابع لتحفيز الامتصاص والدورة الدموية، ولا يُشطف بعد الاستخدام.",
       "image": "images/isana-tonikum-coffein.jpg",
       "order_stored": 3,
-      "order_display": 3
+      "order_display": 3,
+      "short_ar": "تونيك كافيين و AnaGain™ لمنع التساقط والتكثيف",
+      "suitable_for": "الشعر الخفيف والمتساقط (للرجال والسيدات)"
     },
     {
       "id": "procsin-tea-tree-tonic",
@@ -265,7 +299,9 @@
       "usage": "بعد غسل الوجه بالغسول، تُوضع كمية مناسبة على قطعة قطن وتُمسح بها البشرة والرقبة بلطف صباحاً أو مساءً مع تجنّب محيط العينين، ثم يُتبع بسيرم ومرطب مناسب.",
       "image": "images/procsin-tea-tree-tonic.jpg",
       "order_stored": 4,
-      "order_display": 4
+      "order_display": 4,
+      "short_ar": "تونر وجه بشجرة الشاي للحبوب والمسام",
+      "suitable_for": "البشرة الدهنية والمختلطة والمعرضة للحبوب"
     },
     {
       "id": "farmstay-uv-defence-sun-cream",
@@ -280,7 +316,9 @@
       "image": "images/farmstay-uv-defence-sun-cream.jpg",
       "order_stored": 1,
       "order_display": 1,
-      "before_price_text": "450 ج.م"
+      "before_price_text": "450 ج.م",
+      "short_ar": "واقي شمس خالٍ من الزيوت SPF50+ PA++++",
+      "suitable_for": "كل أنواع البشرة وخصوصاً الدهنية والمختلطة"
     },
     {
       "id": "sri-shivashakthi-108-herbs",
@@ -295,7 +333,9 @@
       "image": "images/sri-shivashakthi-108-herbs.jpg",
       "order_stored": 13,
       "order_display": 1,
-      "before_price_text": "1150 ج.م"
+      "before_price_text": "1150 ج.م",
+      "short_ar": "زيت أعشاب هندي لتقوية وتغذية الشعر",
+      "suitable_for": "الشعر الضعيف والمتساقط"
     },
     {
       "id": "kesh-king-gold-300",
@@ -310,7 +350,9 @@
       "image": "images/kesh-king-gold-300.jpg",
       "order_stored": 2,
       "order_display": 2,
-      "before_price_text": "500 ج.م"
+      "before_price_text": "500 ج.م",
+      "short_ar": "زيت أيورفيدي بـ 21 عشبة ضد التساقط (عبوة كبيرة)",
+      "suitable_for": "الشعر المتساقط والضعيف"
     },
     {
       "id": "tenzero-floral-essence-oil",
@@ -325,7 +367,9 @@
       "image": "images/tenzero-floral-essence-oil.jpg",
       "order_stored": 14,
       "order_display": 3,
-      "before_price_text": "450 ج.م"
+      "before_price_text": "450 ج.م",
+      "short_ar": "زيت زهور خفيف لحماية الشعر ولمعانه",
+      "suitable_for": "الشعر الجاف والهايش والمصبوغ"
     },
     {
       "id": "balea-oil-repair-intensiv",
@@ -340,7 +384,9 @@
       "image": "images/balea-oil-repair-intensiv.jpg",
       "order_stored": 11,
       "order_display": 4,
-      "before_price_text": "440 ج.م"
+      "before_price_text": "440 ج.م",
+      "short_ar": "زيت ترميم مكثف للشعر التالف والهايش",
+      "suitable_for": "الشعر شديد الجفاف والتالف"
     },
     {
       "id": "beautydept-argan-honey-oil",
@@ -355,7 +401,9 @@
       "image": "images/beautydept-argan-honey-oil.jpg",
       "order_stored": 12,
       "order_display": 5,
-      "before_price_text": "440 ج.م"
+      "before_price_text": "440 ج.م",
+      "short_ar": "زيت أرجان وعسل للتنعيم واللمعان",
+      "suitable_for": "الشعر الجاف والهايش"
     },
     {
       "id": "tibet-pumpkin-200",
@@ -370,7 +418,9 @@
       "image": "images/tibet-pumpkin-200.jpg",
       "order_stored": 6,
       "order_display": 6,
-      "before_price_text": "400 ج.م"
+      "before_price_text": "400 ج.م",
+      "short_ar": "زيت يقطين منعش بالبيوتين لتغذية الجذور",
+      "suitable_for": "الشعر الضعيف والمجهد"
     },
     {
       "id": "gondhraj-perfumed-oil-200",
@@ -385,7 +435,9 @@
       "image": "images/gondhraj-perfumed-oil-200.jpg",
       "order_stored": 10,
       "order_display": 7,
-      "before_price_text": "390 ج.م"
+      "before_price_text": "390 ج.م",
+      "short_ar": "زيت جوز هند معطر للتنعيم والحيوية",
+      "suitable_for": "الشعر الجاف والعادي"
     },
     {
       "id": "jui-haircare-oil",
@@ -400,7 +452,9 @@
       "image": "images/jui-haircare-oil.jpg",
       "order_stored": 1,
       "order_display": 8,
-      "before_price_text": "370 ج.م"
+      "before_price_text": "370 ج.م",
+      "short_ar": "مزيج 10 زيوت وفيتامينات لتغذية الشعر",
+      "suitable_for": "الشعر الباهت والجاف"
     },
     {
       "id": "parachute-onion-200",
@@ -415,7 +469,9 @@
       "image": "images/parachute-onion-200.jpg",
       "order_stored": 8,
       "order_display": 9,
-      "before_price_text": "290 ج.م"
+      "before_price_text": "290 ج.م",
+      "short_ar": "زيت جوز الهند والبصل لتقوية الشعر وتقليل التساقط",
+      "suitable_for": "الشعر المتساقط والضعيف"
     },
     {
       "id": "kesh-king-gold-100",
@@ -430,7 +486,9 @@
       "image": "images/kesh-king-gold-100.jpg",
       "order_stored": 3,
       "order_display": 10,
-      "before_price_text": "255 ج.م"
+      "before_price_text": "255 ج.م",
+      "short_ar": "زيت أيورفيدي بـ 21 عشبة ضد التساقط",
+      "suitable_for": "الشعر المتساقط والضعيف"
     },
     {
       "id": "bajaj-almond-100",
@@ -445,7 +503,9 @@
       "image": "images/bajaj-almond-100.jpg",
       "order_stored": 4,
       "order_display": 11,
-      "before_price_text": "245 ج.م"
+      "before_price_text": "245 ج.م",
+      "short_ar": "زيت لوز خفيف بفيتامين E وأوميجا",
+      "suitable_for": "كل أنواع الشعر وخصوصاً الجاف"
     },
     {
       "id": "sesa-ayurvedic-100",
@@ -460,7 +520,9 @@
       "image": "images/sesa-ayurvedic-100.jpg",
       "order_stored": 7,
       "order_display": 12,
-      "before_price_text": "240 ج.م"
+      "before_price_text": "240 ج.م",
+      "short_ar": "زيت أيورفيدي بالأعشاب وبروتين القمح",
+      "suitable_for": "الشعر المتساقط والضعيف"
     },
     {
       "id": "mahabhringaraj-oil-100",
@@ -475,7 +537,9 @@
       "image": "images/mahabhringaraj-oil-100.jpg",
       "order_stored": 5,
       "order_display": 13,
-      "before_price_text": "235 ج.م"
+      "before_price_text": "235 ج.م",
+      "short_ar": "زيت مهبهارينجاراج الهندي لتقوية البصيلات",
+      "suitable_for": "الشعر المتساقط وفروة الرأس المجهدة"
     },
     {
       "id": "parachute-coconut-175",
@@ -490,7 +554,9 @@
       "image": "images/parachute-coconut-175.jpg",
       "order_stored": 9,
       "order_display": 14,
-      "before_price_text": "210 ج.م"
+      "before_price_text": "210 ج.م",
+      "short_ar": "زيت جوز هند نقي 100% للترطيب العميق",
+      "suitable_for": "الشعر الجاف والعادي"
     },
     {
       "id": "bee-beauty-keratin-hair-oil",
@@ -504,7 +570,9 @@
       "usage": "ضعي بضع قطرات من الزيت على كفّي يديكِ ووزّعيها بالتساوي على شعر رطب أو جاف مع التركيز على الأطراف. لا يحتاج للغسل بعد الاستخدام.",
       "image": "images/bee-beauty-keratin-hair-oil.jpg",
       "order_stored": 15,
-      "order_display": 15
+      "order_display": 15,
+      "short_ar": "زيت كيراتين تركي خفيف لترميم الهيشان والتقصف",
+      "suitable_for": "الشعر التالف والهايش والمصبوغ"
     },
     {
       "id": "balea-keratin-overnight-fluid",
@@ -519,7 +587,9 @@
       "image": "images/balea-keratin-overnight-fluid.jpg",
       "order_stored": 2,
       "order_display": 1,
-      "before_price_text": "440 ج.م"
+      "before_price_text": "440 ج.م",
+      "short_ar": "سيرم ليلي بالكيراتين لإصلاح الشعر أثناء النوم",
+      "suitable_for": "الشعر التالف والمقصف"
     },
     {
       "id": "livon-serum",
@@ -534,7 +604,9 @@
       "image": "images/livon-serum.jpg",
       "order_stored": 1,
       "order_display": 2,
-      "before_price_text": "390 ج.م"
+      "before_price_text": "390 ج.م",
+      "short_ar": "سيرم مضاد للهيشان والتشابك بالأرجان وفيتامين E",
+      "suitable_for": "الشعر الهايش والمتشابك"
     },
     {
       "id": "balea-feuchtigkeit-haarmilch",
@@ -548,7 +620,9 @@
       "usage": "توضع كمية مناسبة على الشعر المبلل أو الرطب (أو الجاف عند الحاجة) مع التركيز على الأطراف وأماكن التشابك، ثم يُمشّط الشعر بلطف. لا يُشطف (Leave-In)، ويُستخدم أيضاً قبل السشوار أو البيبي ليس.",
       "image": "images/balea-feuchtigkeit-haarmilch.jpg",
       "order_stored": 3,
-      "order_display": 3
+      "order_display": 3,
+      "short_ar": "هير ميلك لفك التشابك والهيشان وحماية الحرارة",
+      "suitable_for": "الشعر الجاف والمتشابك وللأطفال"
     },
     {
       "id": "bee-beauty-bukle-curl-cream",
@@ -562,7 +636,9 @@
       "usage": "توضع كمية مناسبة على شعر رطب بعد الغسيل، وتُوزّع على خصلات الشعر مع تحديد التموجات بأطراف الأصابع (Scrunching) ويُترك ليجف طبيعياً أو باستخدام الدفيوزر. لا يُشطف.",
       "image": "images/bee-beauty-bukle-curl-cream.jpg",
       "order_stored": 4,
-      "order_display": 4
+      "order_display": 4,
+      "short_ar": "كريم ليف-إن لتحديد وترطيب الكيرلي بالعسل",
+      "suitable_for": "الشعر الكيرلي والمموج"
     },
     {
       "id": "balea-oil-repair-haarmaske",
@@ -577,7 +653,9 @@
       "image": "images/balea-oil-repair-haarmaske.jpg",
       "order_stored": 1,
       "order_display": 1,
-      "before_price_text": "500 ج.م"
+      "before_price_text": "500 ج.م",
+      "short_ar": "حمام كريم بزيوت مغذية لترميم الشعر التالف",
+      "suitable_for": "الشعر الجاف والهش والتالف"
     },
     {
       "id": "ligion-henna",
@@ -592,7 +670,9 @@
       "image": "images/ligion-henna.jpg",
       "order_stored": 4,
       "order_display": 1,
-      "before_price_text": "170 ج.م"
+      "before_price_text": "170 ج.م",
+      "short_ar": "حنة هندية طبيعية خالية من الكيماويات",
+      "suitable_for": "لتلوين وتقوية الشعر طبيعياً"
     },
     {
       "id": "godrej-rich-creme-black-100",
@@ -607,7 +687,9 @@
       "image": "images/godrej-rich-creme-black-100.jpg",
       "order_stored": 1,
       "order_display": 2,
-      "before_price_text": "115 ج.م"
+      "before_price_text": "115 ج.م",
+      "short_ar": "صبغة كريم خالية من الأمونيا — أسود طبيعي",
+      "suitable_for": "لتغطية الشيب وتلوين الشعر"
     },
     {
       "id": "godrej-rich-creme-brown-400",
@@ -622,7 +704,9 @@
       "image": "images/godrej-rich-creme-brown-400.jpg",
       "order_stored": 2,
       "order_display": 3,
-      "before_price_text": "115 ج.م"
+      "before_price_text": "115 ج.م",
+      "short_ar": "صبغة كريم خالية من الأمونيا — بني طبيعي",
+      "suitable_for": "لتغطية الشيب وتلوين الشعر"
     },
     {
       "id": "godrej-rich-creme-burgundy-416",
@@ -637,7 +721,9 @@
       "image": "images/godrej-rich-creme-burgundy-416.jpg",
       "order_stored": 3,
       "order_display": 4,
-      "before_price_text": "115 ج.م"
+      "before_price_text": "115 ج.م",
+      "short_ar": "صبغة كريم خالية من الأمونيا — برجندي",
+      "suitable_for": "لتلوين الشعر بدون أمونيا"
     },
     {
       "id": "loreal-magic-retouch-light-brown",
@@ -651,7 +737,9 @@
       "usage": "تُرج العبوة جيداً قبل الاستخدام، ثم يُرش المنتج بكمية خفيفة على الشعر الجاف والمصفّف من مسافة حوالي 15 سم على مناطق الجذور والشيب، ويُترك لمدة دقيقة حتى يجف تماماً دون لمس.",
       "image": "images/loreal-magic-retouch-light-brown.jpg",
       "order_stored": 5,
-      "order_display": 5
+      "order_display": 5,
+      "short_ar": "سبراي صبغة فورية لإخفاء الشيب والجذور",
+      "suitable_for": "لإخفاء الجذور الفوري وآمن للبروتين"
     },
     {
       "id": "ebelin-stylingkamm",
@@ -666,7 +754,9 @@
       "image": "images/ebelin-stylingkamm.jpg",
       "order_stored": 1,
       "order_display": 1,
-      "before_price_text": "320 ج.م"
+      "before_price_text": "320 ج.م",
+      "short_ar": "مشط تصفيف واسع من ألياف خشب صديقة للبيئة",
+      "suitable_for": "لفك التشابك وتحديد التموجات"
     },
     {
       "id": "balea-wax-styling-stick",
@@ -680,7 +770,9 @@
       "usage": "مرّري الستيك بلطف مباشرة على الشعر الجاف أو أماكن البيبي هير والهيشان، ثم مشّطيه بفرشاة أو مشط تصفيف للحصول على مظهر أملس وثابت (Sleek-Look).",
       "image": "images/balea-wax-styling-stick.jpg",
       "order_stored": 2,
-      "order_display": 2
+      "order_display": 2,
+      "short_ar": "ستيك واكس لتثبيت البيبي هير بدون تلزيق",
+      "suitable_for": "للـ Sleek-Look وللأطفال والعرايس"
     },
     {
       "id": "celimax-retinal-shot-cream",
@@ -695,7 +787,9 @@
       "image": "images/celimax-retinal-shot-cream.jpg",
       "order_stored": 3,
       "order_display": 1,
-      "before_price_text": "1150 ج.م"
+      "before_price_text": "1150 ج.م",
+      "short_ar": "كريم ليلي بالريتينال 0.05% والبانثينول للشد",
+      "suitable_for": "للخطوط الدقيقة والمسام (يُدخل تدريجياً)"
     },
     {
       "id": "dralthea-345-relief",
@@ -710,7 +804,9 @@
       "image": "images/dralthea-345-relief.jpg",
       "order_stored": 15,
       "order_display": 2,
-      "before_price_text": "1050 ج.م"
+      "before_price_text": "1050 ج.م",
+      "short_ar": "كريم مهدئ ومرمم لحاجز البشرة بدون عطور",
+      "suitable_for": "كل أنواع البشرة وخصوصاً الحساسة والمعرضة للحبوب"
     },
     {
       "id": "somebymi-panthenol-cream",
@@ -725,7 +821,9 @@
       "image": "images/somebymi-panthenol-cream.jpg",
       "order_stored": 9,
       "order_display": 3,
-      "before_price_text": "900 ج.م"
+      "before_price_text": "900 ج.م",
+      "short_ar": "كريم ترميم مكثف بالبيتا بانثينول لحاجز الجلد",
+      "suitable_for": "البشرة الحساسة والمتهيجة والجافة"
     },
     {
       "id": "arencia-nad-booster",
@@ -740,7 +838,9 @@
       "image": "images/arencia-nad-booster.jpg",
       "order_stored": 10,
       "order_display": 4,
-      "before_price_text": "800 ج.م"
+      "before_price_text": "800 ج.م",
+      "short_ar": "مرطب للوجه والعين بـ NAD+ للشد والمرونة",
+      "suitable_for": "الخطوط الدقيقة والبشرة المجهدة"
     },
     {
       "id": "arencia-txa-booster",
@@ -755,7 +855,9 @@
       "image": "images/arencia-txa-booster.jpg",
       "order_stored": 11,
       "order_display": 5,
-      "before_price_text": "800 ج.م"
+      "before_price_text": "800 ج.م",
+      "short_ar": "مرطب للوجه والعين بالترانيكساميك للتصبغات",
+      "suitable_for": "البقع الداكنة وتوحيد اللون"
     },
     {
       "id": "arencia-vitc-booster",
@@ -770,7 +872,9 @@
       "image": "images/arencia-vitc-booster.jpg",
       "order_stored": 12,
       "order_display": 6,
-      "before_price_text": "800 ج.م"
+      "before_price_text": "800 ج.م",
+      "short_ar": "مرطب للوجه والعين بفيتامين سي للإشراقة",
+      "suitable_for": "البشرة الباهتة والتصبغات"
     },
     {
       "id": "marymay-spicule-cream",
@@ -785,7 +889,9 @@
       "image": "images/marymay-spicule-cream.jpg",
       "order_stored": 13,
       "order_display": 7,
-      "before_price_text": "650 ج.م"
+      "before_price_text": "650 ج.م",
+      "short_ar": "كريم سبيكيول وكولاجين PDRN لشد وتجديد البشرة",
+      "suitable_for": "للمسام والخطوط (يُدخل تدريجياً)"
     },
     {
       "id": "marymay-spicule-retinol",
@@ -800,7 +906,9 @@
       "image": "images/marymay-spicule-retinol.jpg",
       "order_stored": 14,
       "order_display": 8,
-      "before_price_text": "650 ج.م"
+      "before_price_text": "650 ج.م",
+      "short_ar": "كريم سبيكيول وريتينول PDRN للتجديد المكثف",
+      "suitable_for": "للتجاعيد والمسام (يُدخل تدريجياً)"
     },
     {
       "id": "graceday-retinol-cream",
@@ -815,7 +923,9 @@
       "image": "images/graceday-retinol-cream.jpg",
       "order_stored": 4,
       "order_display": 9,
-      "before_price_text": "640 ج.م"
+      "before_price_text": "640 ج.م",
+      "short_ar": "كريم مرطب ليلي بالريتينول لنعومة وشد البشرة",
+      "suitable_for": "للخطوط وتجديد البشرة (يُدخل تدريجياً)"
     },
     {
       "id": "graceday-day-cream",
@@ -830,7 +940,9 @@
       "image": "images/graceday-day-cream.jpg",
       "order_stored": 5,
       "order_display": 10,
-      "before_price_text": "640 ج.م"
+      "before_price_text": "640 ج.م",
+      "short_ar": "كريم نهاري خفيف للترطيب والانتعاش اليومي",
+      "suitable_for": "كل أنواع البشرة"
     },
     {
       "id": "stives-renewing-collagen",
@@ -845,7 +957,9 @@
       "image": "images/stives-renewing-collagen.jpg",
       "order_stored": 16,
       "order_display": 11,
-      "before_price_text": "580 ج.م"
+      "before_price_text": "580 ج.م",
+      "short_ar": "مرطب يومي غني بالكولاجين والإيلاستين (عبوة اقتصادية)",
+      "suitable_for": "البشرة الجافة والعادية"
     },
     {
       "id": "tenzero-microbiome-cream",
@@ -860,7 +974,9 @@
       "image": "images/tenzero-microbiome-cream.jpg",
       "order_stored": 6,
       "order_display": 12,
-      "before_price_text": "430 ج.م"
+      "before_price_text": "430 ج.م",
+      "short_ar": "كريم مغذي لدعم توازن الميكروبيوم والترطيب",
+      "suitable_for": "البشرة الجافة والحساسة والمجهدة"
     },
     {
       "id": "tenzero-glutathione-cream",
@@ -875,7 +991,9 @@
       "image": "images/tenzero-glutathione-cream.jpg",
       "order_stored": 7,
       "order_display": 13,
-      "before_price_text": "430 ج.م"
+      "before_price_text": "430 ج.م",
+      "short_ar": "كريم مغذي بالجلوتاثيون للتفتيح والإشراقة",
+      "suitable_for": "البشرة الباهتة والتصبغات"
     },
     {
       "id": "vicco-classic",
@@ -890,7 +1008,9 @@
       "image": "images/vicco-classic.jpg",
       "order_stored": 2,
       "order_display": 14,
-      "before_price_text": "410 ج.م"
+      "before_price_text": "410 ج.م",
+      "short_ar": "كريم كركم وزيت صندل لتهدئة وتصفية البشرة",
+      "suitable_for": "البشرة المختلطة والدهنية وآثار الحبوب"
     },
     {
       "id": "vicco-wso",
@@ -905,7 +1025,9 @@
       "image": "images/vicco-wso.jpg",
       "order_stored": 1,
       "order_display": 15,
-      "before_price_text": "300 ج.م"
+      "before_price_text": "300 ج.م",
+      "short_ar": "كريم كركم خالٍ من الزيوت لتنقية البشرة",
+      "suitable_for": "البشرة الدهنية والمعرضة للحبوب"
     },
     {
       "id": "tenzero-eye-cream",
@@ -920,7 +1042,9 @@
       "image": "images/tenzero-eye-cream.jpg",
       "order_stored": 8,
       "order_display": 16,
-      "before_price_text": "260 ج.م"
+      "before_price_text": "260 ج.م",
+      "short_ar": "كريم لشد وترطيب منطقة محيط العين",
+      "suitable_for": "الخطوط الدقيقة وجفاف محيط العين"
     },
     {
       "id": "balea-zink-creme",
@@ -934,7 +1058,9 @@
       "usage": "توضع طبقة خفيفة على الأماكن المتهيجة أو المصابة بالاحمرار أو الحبوب بعد تنظيف البشرة. (يُفضل تجربة كمية صغيرة أولاً للبشرة شديدة الحساسية).",
       "image": "images/balea-zink-creme.jpg",
       "order_stored": 17,
-      "order_display": 17
+      "order_display": 17,
+      "short_ar": "كريم مهدئ بالزنك والبانثينول بدون عطور",
+      "suitable_for": "البشرة المتهيجة والحساسة والحبوب"
     },
     {
       "id": "mivolis-panthenol-7",
@@ -948,7 +1074,9 @@
       "usage": "نظّفي وجفّفي المنطقة المراد العناية بها، ثم ضعي كمية مناسبة ودلّكي بلطف حتى الامتصاص. يُستخدم عند الحاجة ويمكن تكراره يومياً حسب حالة البشرة.",
       "image": "images/mivolis-panthenol-7.jpg",
       "order_stored": 18,
-      "order_display": 18
+      "order_display": 18,
+      "short_ar": "كريم بانثينول 7% لترميم البشرة الجافة والمتشققة",
+      "suitable_for": "الجفاف الشديد والحساسية والأكواع والركب"
     },
     {
       "id": "mivolis-zinksalbe",
@@ -962,7 +1090,9 @@
       "usage": "توضع طبقة مناسبة على البشرة النظيفة والجافة في المنطقة المصابة بالاحمرار أو التهيج أو الحبوب أو منطقة الحفاضات مرة إلى عدة مرات يومياً حسب الحاجة.",
       "image": "images/mivolis-zinksalbe.jpg",
       "order_stored": 19,
-      "order_display": 19
+      "order_display": 19,
+      "short_ar": "مرهم زنك طبي متعدد الاستخدامات وبديل سودو كريم",
+      "suitable_for": "التهيج والاحمرار وآثار الحبوب وللأطفال"
     },
     {
       "id": "balea-urea-handcreme-5",
@@ -977,7 +1107,9 @@
       "image": "images/balea-urea-handcreme-5.jpg",
       "order_stored": 1,
       "order_display": 1,
-      "before_price_text": "310 ج.م"
+      "before_price_text": "310 ج.م",
+      "short_ar": "كريم يدين بيوريا 5% للجفاف والخشونة",
+      "suitable_for": "اليدين شديدة الجفاف"
     },
     {
       "id": "balea-creme-oel-handlotion",
@@ -992,7 +1124,9 @@
       "image": "images/balea-creme-oel-handlotion.jpg",
       "order_stored": 2,
       "order_display": 2,
-      "before_price_text": "310 ج.م"
+      "before_price_text": "310 ج.م",
+      "short_ar": "لوشن يدين كريمي بزيت اللوز ورائحة المارولا",
+      "suitable_for": "الترطيب اليومي السريع لليدين"
     },
     {
       "id": "isana-macadamia-handcreme",
@@ -1007,7 +1141,9 @@
       "image": "images/isana-macadamia-handcreme.jpg",
       "order_stored": 3,
       "order_display": 3,
-      "before_price_text": "310 ج.م"
+      "before_price_text": "310 ج.م",
+      "short_ar": "كريم يدين مغذي بزيت المكاديميا",
+      "suitable_for": "اليدين الجافة والعادية"
     },
     {
       "id": "isana-q10-vitc-handcreme",
@@ -1022,7 +1158,9 @@
       "image": "images/isana-q10-vitc-handcreme.jpg",
       "order_stored": 4,
       "order_display": 4,
-      "before_price_text": "310 ج.م"
+      "before_price_text": "310 ج.م",
+      "short_ar": "كريم يدين بـ Q10 وفيتامين سي للنضارة والشد",
+      "suitable_for": "العناية باليدين ومقاومة الجفاف"
     },
     {
       "id": "isana-urea-5-handcreme",
@@ -1037,7 +1175,9 @@
       "image": "images/isana-urea-5-handcreme.jpg",
       "order_stored": 5,
       "order_display": 5,
-      "before_price_text": "310 ج.م"
+      "before_price_text": "310 ج.م",
+      "short_ar": "كريم يدين مركز بيوريا 5% وبانثينول وشيا",
+      "suitable_for": "اليدين الجافة والمتشققة"
     },
     {
       "id": "isana-night-beauty-handcreme",
@@ -1052,7 +1192,9 @@
       "image": "images/isana-night-beauty-handcreme.jpg",
       "order_stored": 6,
       "order_display": 6,
-      "before_price_text": "310 ج.م"
+      "before_price_text": "310 ج.م",
+      "short_ar": "كريم يدين ليلي باللافندر وزيت اللوز",
+      "suitable_for": "التغذية الليلية لليدين"
     },
     {
       "id": "balea-q10-lsf15-handcreme",
@@ -1067,7 +1209,9 @@
       "image": "images/balea-q10-lsf15-handcreme.jpg",
       "order_stored": 7,
       "order_display": 7,
-      "before_price_text": "310 ج.م"
+      "before_price_text": "310 ج.م",
+      "short_ar": "كريم يدين بـ Q10 وحماية من الشمس SPF15",
+      "suitable_for": "حماية اليدين نهاراً من الشمس"
     },
     {
       "id": "isana-coral-breeze-handcreme",
@@ -1082,7 +1226,9 @@
       "image": "images/isana-coral-breeze-handcreme.jpg",
       "order_stored": 8,
       "order_display": 8,
-      "before_price_text": "310 ج.م"
+      "before_price_text": "310 ج.م",
+      "short_ar": "كريم يدين منعش برائحة الأناناس والشمام",
+      "suitable_for": "الترطيب اليومي الخفيف لليدين"
     },
     {
       "id": "isana-sensitiv-handcreme",
@@ -1097,7 +1243,9 @@
       "image": "images/isana-sensitiv-handcreme.jpg",
       "order_stored": 9,
       "order_display": 9,
-      "before_price_text": "310 ج.م"
+      "before_price_text": "310 ج.م",
+      "short_ar": "كريم يدين لطيف بالجليسرين وزيت اللوز",
+      "suitable_for": "اليدين الحساسة"
     },
     {
       "id": "balea-urea-fusscreme-10",
@@ -1112,7 +1260,9 @@
       "image": "images/balea-urea-fusscreme-10.jpg",
       "order_stored": 1,
       "order_display": 1,
-      "before_price_text": "310 ج.م"
+      "before_price_text": "310 ج.م",
+      "short_ar": "كريم قدم بيوريا 10% لتنعيم الكعب والجلد الخشن",
+      "suitable_for": "القدمين شديدة الجفاف والتشققات"
     },
     {
       "id": "lebelage-vitamin-foot-cream",
@@ -1127,7 +1277,9 @@
       "image": "images/lebelage-vitamin-foot-cream.jpg",
       "order_stored": 2,
       "order_display": 2,
-      "before_price_text": "290 ج.م"
+      "before_price_text": "290 ج.م",
+      "short_ar": "كريم قدم مرطب ومغذي بخلاصة الفيتامينات",
+      "suitable_for": "العناية اليومية بالقدمين"
     },
     {
       "id": "bee-beauty-heel-cream",
@@ -1142,7 +1294,9 @@
       "image": "images/bee-beauty-heel-cream.jpg",
       "order_stored": 3,
       "order_display": 3,
-      "before_price_text": "290 ج.م"
+      "before_price_text": "290 ج.م",
+      "short_ar": "كريم مركز لعلاج وترطيب الكعب المتشقق",
+      "suitable_for": "تشققات الكعبين والخشونة"
     },
     {
       "id": "bee-beauty-foot-care-cream",
@@ -1157,7 +1311,9 @@
       "image": "images/bee-beauty-foot-care-cream.jpg",
       "order_stored": 4,
       "order_display": 4,
-      "before_price_text": "290 ج.م"
+      "before_price_text": "290 ج.م",
+      "short_ar": "كريم قدم يومي بالألانتوين والجليسرين",
+      "suitable_for": "ترطيب وتنعيم القدمين"
     },
     {
       "id": "purederm-exfoliating-foot-mask",
@@ -1172,7 +1328,9 @@
       "image": "images/purederm-exfoliating-foot-mask.jpg",
       "order_stored": 1,
       "order_display": 1,
-      "before_price_text": "230 ج.م"
+      "before_price_text": "230 ج.م",
+      "short_ar": "جورب تقشير للقدمين لإزالة الجلد الميت",
+      "suitable_for": "تجديد وتنعيم القدمين والكعبين"
     },
     {
       "id": "balea-hornhautfeile",
@@ -1187,7 +1345,9 @@
       "image": "images/balea-hornhautfeile.jpg",
       "order_stored": 1,
       "order_display": 1,
-      "before_price_text": "210 ج.م"
+      "before_price_text": "210 ج.م",
+      "short_ar": "مبرد قدم بوجهين (خشن وناعم) لإزالة الجلد الميت",
+      "suitable_for": "العناية بالكعبين والقدمين"
     },
     {
       "id": "rose-berry-body-duo",
@@ -1202,7 +1362,9 @@
       "image": "images/rose-berry-body-duo.jpg",
       "order_stored": 3,
       "order_display": 1,
-      "before_price_text": "650 ج.م"
+      "before_price_text": "650 ج.م",
+      "short_ar": "طقم لوشن وزيت جسم للترطيب واللمعان",
+      "suitable_for": "البشرة الجافة والعادية"
     },
     {
       "id": "tenzero-body-cream",
@@ -1217,7 +1379,9 @@
       "image": "images/tenzero-body-cream.jpg",
       "order_stored": 1,
       "order_display": 2,
-      "before_price_text": "600 ج.م"
+      "before_price_text": "600 ج.م",
+      "short_ar": "كريم تفتيح فوري (Tone-Up) لتوحيد لون الجسم",
+      "suitable_for": "تفتيح وترطيب الجسم"
     },
     {
       "id": "balea-aftershave",
@@ -1232,7 +1396,9 @@
       "image": "images/balea-aftershave.jpg",
       "order_stored": 2,
       "order_display": 3,
-      "before_price_text": "400 ج.م"
+      "before_price_text": "400 ج.م",
+      "short_ar": "كريم مهدئ بعد الحلاقة بالألوفيرا والماغنوليا",
+      "suitable_for": "تهدئة البشرة الحساسة بعد الشيفنج"
     },
     {
       "id": "watsons-strawberry-cheesecake-mousse",
@@ -1247,7 +1413,9 @@
       "image": "images/watsons-strawberry-cheesecake-mousse.jpg",
       "order_stored": 4,
       "order_display": 4,
-      "before_price_text": "340 ج.م"
+      "before_price_text": "340 ج.م",
+      "short_ar": "فوم ترطيب خفيف للجسم برائحة تشيز كيك الفراولة",
+      "suitable_for": "ترطيب يومي برائحة حلوة"
     },
     {
       "id": "wkl-papaya-body-oil-200",
@@ -1262,7 +1430,9 @@
       "image": "images/wkl-papaya-body-oil-200.jpg",
       "order_stored": 1,
       "order_display": 1,
-      "before_price_text": "340 ج.م"
+      "before_price_text": "340 ج.م",
+      "short_ar": "زيت جسم مغذي بالبابايا لنعومة وإشراقة الجلد",
+      "suitable_for": "الجسم الجاف والباهت"
     },
     {
       "id": "tenzero-peach-peeling",
@@ -1277,7 +1447,9 @@
       "image": "images/tenzero-peach-peeling.jpg",
       "order_stored": 1,
       "order_display": 1,
-      "before_price_text": "500 ج.م"
+      "before_price_text": "500 ج.م",
+      "short_ar": "بخاخ تقشير سريع للجسم برائحة الخوخ",
+      "suitable_for": "إزالة الجلد الميت وتنعيم الجسم"
     },
     {
       "id": "balea-sweet-peach-duschpeeling",
@@ -1291,7 +1463,9 @@
       "usage": "يدلّك بلطف بحركات دائرية على بشرة مبللة أثناء الاستحمام مرة إلى مرتين أسبوعياً، ثم يُشطف جيداً بالماء الفاتر ويُفضّل ترطيب الجسم بعدها بكريم أو زيت جسم.",
       "image": "images/balea-sweet-peach-duschpeeling.jpg",
       "order_stored": 2,
-      "order_display": 2
+      "order_display": 2,
+      "short_ar": "مقشر استحمام لطيف للجسم بالخوخ واليوسفي",
+      "suitable_for": "تنعيم وتقشير الجسم أثناء الاستحمام"
     },
     {
       "id": "isana-deocreme-jar",
@@ -1306,7 +1480,9 @@
       "image": "images/isana-deocreme-jar.jpg",
       "order_stored": 7,
       "order_display": 1,
-      "before_price_text": "340 ج.م"
+      "before_price_text": "340 ج.م",
+      "short_ar": "كريم مزيل عرق بالناترون ورائحة منعشة",
+      "suitable_for": "حماية يومية لطيفة بدون ألمنيوم"
     },
     {
       "id": "isana-deocreme-pink",
@@ -1321,7 +1497,9 @@
       "image": "images/isana-deocreme-pink.jpg",
       "order_stored": 8,
       "order_display": 2,
-      "before_price_text": "340 ج.م"
+      "before_price_text": "340 ج.م",
+      "short_ar": "كريم مزيل عرق مرطب بزيت اللوز وزبدة الشيا",
+      "suitable_for": "البشرة الحساسة تحت الإبط"
     },
     {
       "id": "balea-deocreme-raspberry",
@@ -1336,7 +1514,9 @@
       "image": "images/balea-deocreme-raspberry.jpg",
       "order_stored": 9,
       "order_display": 3,
-      "before_price_text": "340 ج.م"
+      "before_price_text": "340 ج.م",
+      "short_ar": "كريم مزيل عرق بالناترون والزنك برائحة التوت",
+      "suitable_for": "حماية يومية لطيفة برائحة فاكهية"
     },
     {
       "id": "isana-deo-cream",
@@ -1351,7 +1531,9 @@
       "image": "images/isana-deo-cream.jpg",
       "order_stored": 6,
       "order_display": 4,
-      "before_price_text": "330 ج.م"
+      "before_price_text": "330 ج.م",
+      "short_ar": "كريم مضاد للتعرق بملمس جاف وناعم",
+      "suitable_for": "حماية قوية ضد التعرق"
     },
     {
       "id": "balea-deo-pure-elegance",
@@ -1366,7 +1548,9 @@
       "image": "images/balea-deo-pure-elegance.jpg",
       "order_stored": 1,
       "order_display": 5,
-      "before_price_text": "310 ج.م"
+      "before_price_text": "310 ج.م",
+      "short_ar": "سبراي مزيل عرق معطر برائحة زهرية ناعمة",
+      "suitable_for": "انتعاش يومي برائحة أنيقة"
     },
     {
       "id": "balea-deo-pink-blossom",
@@ -1381,7 +1565,9 @@
       "image": "images/balea-deo-pink-blossom.jpg",
       "order_stored": 2,
       "order_display": 6,
-      "before_price_text": "310 ج.م"
+      "before_price_text": "310 ج.م",
+      "short_ar": "سبراي مزيل عرق معطر برائحة زهرية أنثوية",
+      "suitable_for": "انتعاش يومي برائحة حلوة"
     },
     {
       "id": "balea-deo-glamorous-moment",
@@ -1396,7 +1582,9 @@
       "image": "images/balea-deo-glamorous-moment.jpg",
       "order_stored": 3,
       "order_display": 7,
-      "before_price_text": "310 ج.م"
+      "before_price_text": "310 ج.م",
+      "short_ar": "سبراي مزيل عرق معطر برائحة دافئة وفخمة",
+      "suitable_for": "انتعاش يومي برائحة مميزة"
     },
     {
       "id": "balea-deo-golden-moon",
@@ -1411,7 +1599,9 @@
       "image": "images/balea-deo-golden-moon.jpg",
       "order_stored": 4,
       "order_display": 8,
-      "before_price_text": "310 ج.م"
+      "before_price_text": "310 ج.م",
+      "short_ar": "سبراي مزيل عرق معطر برائحة شرقية زهرية",
+      "suitable_for": "انتعاش يومي برائحة شرقية"
     },
     {
       "id": "balea-deo-golden-blush",
@@ -1426,7 +1616,9 @@
       "image": "images/balea-deo-golden-blush.jpg",
       "order_stored": 5,
       "order_display": 9,
-      "before_price_text": "310 ج.م"
+      "before_price_text": "310 ج.م",
+      "short_ar": "سبراي مزيل عرق معطر برائحة زهرية رقيقة",
+      "suitable_for": "انتعاش يومي برائحة هادئة"
     },
     {
       "id": "balea-oil-repair-shampoo",
@@ -1441,7 +1633,9 @@
       "image": "images/balea-oil-repair-shampoo.jpg",
       "order_stored": 6,
       "order_display": 1,
-      "before_price_text": "435 ج.م"
+      "before_price_text": "435 ج.م",
+      "short_ar": "شامبو ترميم مكثف بالزيوت خالٍ من السيليكون",
+      "suitable_for": "الشعر التالف والجاف والهش"
     },
     {
       "id": "dancel-ketoconazole-120",
@@ -1456,7 +1650,9 @@
       "image": "images/dancel-ketoconazole-120.jpg",
       "order_stored": 1,
       "order_display": 2,
-      "before_price_text": "420 ج.م"
+      "before_price_text": "420 ج.م",
+      "short_ar": "شامبو طبي بالكيتوكونازول 2% ضد القشرة",
+      "suitable_for": "فروة الرأس المعرضة للقشرة والحكة"
     },
     {
       "id": "balea-oil-repair-spulung",
@@ -1471,7 +1667,9 @@
       "image": "images/balea-oil-repair-spulung.jpg",
       "order_stored": 7,
       "order_display": 3,
-      "before_price_text": "420 ج.م"
+      "before_price_text": "420 ج.م",
+      "short_ar": "بلسم ترميم مكثف بالزيوت خالٍ من السيليكون",
+      "suitable_for": "الشعر التالف والجاف بعد الشامبو"
     },
     {
       "id": "balea-leave-in",
@@ -1486,7 +1684,9 @@
       "image": "images/balea-leave-in.jpg",
       "order_stored": 8,
       "order_display": 4,
-      "before_price_text": "420 ج.م"
+      "before_price_text": "420 ج.م",
+      "short_ar": "كريم ليف-إن مرطب بدون شطف للشعر الجاف",
+      "suitable_for": "الشعر الجاف والباهت"
     },
     {
       "id": "revive-aloe-170",
@@ -1501,7 +1701,9 @@
       "image": "images/revive-aloe-170.jpg",
       "order_stored": 2,
       "order_display": 5,
-      "before_price_text": "340 ج.م"
+      "before_price_text": "340 ج.م",
+      "short_ar": "شامبو مرطب بالألوفيرا النقية لتنظيف لطيف",
+      "suitable_for": "الشعر الجاف والفروة الحساسة"
     },
     {
       "id": "kesh-king-anti-hairfall-340",
@@ -1516,7 +1718,9 @@
       "image": "images/kesh-king-anti-hairfall-340.jpg",
       "order_stored": 5,
       "order_display": 6,
-      "before_price_text": "330 ج.م"
+      "before_price_text": "330 ج.م",
+      "short_ar": "شامبو أيورفيدي بالألوفيرا و21 عشبة ضد التساقط",
+      "suitable_for": "الشعر المتساقط والضعيف"
     },
     {
       "id": "kesh-king-anti-hairfall-200",
@@ -1531,7 +1735,9 @@
       "image": "images/kesh-king-anti-hairfall-200.jpg",
       "order_stored": 4,
       "order_display": 7,
-      "before_price_text": "220 ج.م"
+      "before_price_text": "220 ج.م",
+      "short_ar": "شامبو أيورفيدي بالألوفيرا و21 عشبة ضد التساقط",
+      "suitable_for": "الشعر المتساقط والضعيف"
     },
     {
       "id": "magical-mix-set-250",
@@ -1546,7 +1752,9 @@
       "image": "images/magical-mix-set-250.jpg",
       "order_stored": 3,
       "order_display": 8,
-      "before_price_text": "205 ج.م"
+      "before_price_text": "205 ج.م",
+      "short_ar": "طقم شامبو وبلسم للنعومة والقوة واللمعان",
+      "suitable_for": "الشعر العادي والجاف"
     },
     {
       "id": "tesori-fior-di-loto",
@@ -1561,7 +1769,9 @@
       "image": "images/tesori-fior-di-loto.jpg",
       "order_stored": 1,
       "order_display": 1,
-      "before_price_text": "340 ج.م"
+      "before_price_text": "340 ج.م",
+      "short_ar": "عطر أروماتيك إيطالي بقلب زهرة اللوتس الدافئة",
+      "suitable_for": "للجسم والملابس بثبات مميز"
     },
     {
       "id": "bee-beauty-hair-perfume-purple",
@@ -1575,7 +1785,9 @@
       "usage": "أمسكي البخاخ على مسافة 20–30 سم من شعركِ ورشّي بلطف على الشعر الجاف أو الرطب، واستمتعي بالرائحة واللمعان طوال اليوم.",
       "image": "images/bee-beauty-hair-perfume-purple.jpg",
       "order_stored": 2,
-      "order_display": 2
+      "order_display": 2,
+      "short_ar": "بخاخ عطر وعناية للشعر بـ B5 (لافندر)",
+      "suitable_for": "لتعطير ولمعان كل أنواع الشعر"
     },
     {
       "id": "bee-beauty-hair-perfume-pink",
@@ -1589,7 +1801,9 @@
       "usage": "أمسكي البخاخ على مسافة 20–30 سم من شعركِ ورشّي بلطف على الشعر الجاف أو الرطب، واستمتعي بالرائحة واللمعان طوال اليوم.",
       "image": "images/bee-beauty-hair-perfume-pink.jpg",
       "order_stored": 3,
-      "order_display": 3
+      "order_display": 3,
+      "short_ar": "بخاخ عطر وعناية للشعر بـ B5 (زهور ناعمة)",
+      "suitable_for": "لتعطير ولمعان كل أنواع الشعر"
     },
     {
       "id": "tenzero-heart-pad",
@@ -1604,7 +1818,9 @@
       "image": "images/tenzero-heart-pad.jpg",
       "order_stored": 10,
       "order_display": 1,
-      "before_price_text": "600 ج.م"
+      "before_price_text": "600 ج.م",
+      "short_ar": "بادات تونر بالهيالورونيك والنياسيناميد للنضارة",
+      "suitable_for": "كل أنواع البشرة وخصوصاً الباهتة"
     },
     {
       "id": "tenzero-collagen-mask",
@@ -1619,7 +1835,9 @@
       "image": "images/tenzero-collagen-mask.jpg",
       "order_stored": 11,
       "order_display": 2,
-      "before_price_text": "600 ج.م"
+      "before_price_text": "600 ج.م",
+      "short_ar": "ماسك غلاف كولاجين للشد واللمعة الكورية",
+      "suitable_for": "البشرة الجافة وفقدان المرونة"
     },
     {
       "id": "kiss-beauty-hydrating-mask",
@@ -1634,7 +1852,9 @@
       "image": "images/kiss-beauty-hydrating-mask.jpg",
       "order_stored": 1,
       "order_display": 3,
-      "before_price_text": "75 ج.م"
+      "before_price_text": "75 ج.م",
+      "short_ar": "ماسك ورقي سريع بالهيالورونيك والنياسيناميد",
+      "suitable_for": "البشرة الجافة والمجهدة"
     },
     {
       "id": "kiss-beauty-after-sun-mask",
@@ -1649,7 +1869,9 @@
       "image": "images/kiss-beauty-after-sun-mask.jpg",
       "order_stored": 2,
       "order_display": 4,
-      "before_price_text": "75 ج.م"
+      "before_price_text": "75 ج.م",
+      "short_ar": "ماسك ورقي مهدئ ومبرد بعد التعرض للشمس",
+      "suitable_for": "البشرة المجهدة والحساسة بعد الشمس"
     },
     {
       "id": "karite-vitamin-c-mask",
@@ -1664,7 +1886,9 @@
       "image": "images/karite-vitamin-c-mask.jpg",
       "order_stored": 3,
       "order_display": 5,
-      "before_price_text": "75 ج.م"
+      "before_price_text": "75 ج.م",
+      "short_ar": "ماسك ورقي بفيتامين سي والهيالورونيك للإشراقة",
+      "suitable_for": "البشرة الباهتة والتصبغات"
     },
     {
       "id": "karite-coffee-mask",
@@ -1679,7 +1903,9 @@
       "image": "images/karite-coffee-mask.jpg",
       "order_stored": 4,
       "order_display": 6,
-      "before_price_text": "75 ج.م"
+      "before_price_text": "75 ج.م",
+      "short_ar": "ماسك ورقي بخلاصة القهوة لإنعاش البشرة المجهدة",
+      "suitable_for": "البشرة المرهقة والمنطفئة"
     },
     {
       "id": "karite-rose-mask",
@@ -1694,7 +1920,9 @@
       "image": "images/karite-rose-mask.jpg",
       "order_stored": 5,
       "order_display": 7,
-      "before_price_text": "75 ج.م"
+      "before_price_text": "75 ج.م",
+      "short_ar": "ماسك ورقي بالورد والهيالورونيك والببتيد",
+      "suitable_for": "البشرة الجافة والعادية"
     },
     {
       "id": "karite-charcoal-mask",
@@ -1709,7 +1937,9 @@
       "image": "images/karite-charcoal-mask.jpg",
       "order_stored": 6,
       "order_display": 8,
-      "before_price_text": "75 ج.م"
+      "before_price_text": "75 ج.م",
+      "short_ar": "ماسك ورقي بفحم البامبو لتنقية المسام",
+      "suitable_for": "البشرة الدهنية والمختلطة"
     },
     {
       "id": "karite-retinol-mask",
@@ -1724,7 +1954,9 @@
       "image": "images/karite-retinol-mask.jpg",
       "order_stored": 7,
       "order_display": 9,
-      "before_price_text": "75 ج.م"
+      "before_price_text": "75 ج.م",
+      "short_ar": "ماسك ورقي بالريتينول 3% لتجديد البشرة",
+      "suitable_for": "للخطوط وتجديد البشرة (يُستخدم مساءً)"
     },
     {
       "id": "karite-cucumber-mask",
@@ -1739,7 +1971,9 @@
       "image": "images/karite-cucumber-mask.jpg",
       "order_stored": 8,
       "order_display": 10,
-      "before_price_text": "75 ج.م"
+      "before_price_text": "75 ج.م",
+      "short_ar": "ماسك ورقي بالخيار لترطيب وتهدئة البشرة",
+      "suitable_for": "البشرة المختلطة والحساسة"
     },
     {
       "id": "karite-aloe-mask",
@@ -1754,7 +1988,9 @@
       "image": "images/karite-aloe-mask.jpg",
       "order_stored": 9,
       "order_display": 11,
-      "before_price_text": "75 ج.م"
+      "before_price_text": "75 ج.م",
+      "short_ar": "ماسك ورقي بالألوفيرا للترطيب وتوازن الدهون",
+      "suitable_for": "كل أنواع البشرة وخصوصاً الحساسة"
     },
     {
       "id": "bee-beauty-caviar-black-clay-mask",
@@ -1768,7 +2004,9 @@
       "usage": "توضع طبقة متساوية على بشرة نظيفة وجافة مع تجنّب محيط العينين والحاجبين وخط الشعر، يُترك حتى يجف تماماً (حوالي 15–20 دقيقة) ثم يُقشّر بلطف من الأسفل للأعلى ويُشطف الوجه بالماء الفاتر ويُتبع بمرطب مناسب.",
       "image": "images/bee-beauty-caviar-black-clay-mask.jpg",
       "order_stored": 12,
-      "order_display": 12
+      "order_display": 12,
+      "short_ar": "ماسك طين أسود بالكافيار لتنظيف المسام والرؤوس السوداء",
+      "suitable_for": "البشرة الدهنية والمختلطة وقبل المناسبات"
     },
     {
       "id": "copper-co-collagen-night-wrapping-mask",
@@ -1782,7 +2020,9 @@
       "usage": "في نهاية روتين العناية المسائي (بعد السيرم والمرطب)، ضعي طبقة متساوية على كامل الوجه مع تجنّب محيط العينين والشفاه، اتركيه 15 دقيقة حتى يجف ويشكّل طبقة رقيقة ثم اذهبي للنوم. في الصباح قشّري الطبقة بلطف أو اشطفيها بالماء الفاتر. يُستخدم مرتين أسبوعياً في أول شهر، ثم مرة أسبوعياً بعد ذلك.",
       "image": "images/copper-co-collagen-night-wrapping-mask.jpg",
       "order_stored": 13,
-      "order_display": 13
+      "order_display": 13,
+      "short_ar": "ماسك كولاجين ليلي بتقنية الغلاف للمعة الصباح",
+      "suitable_for": "البشرة الجافة وفقدان المرونة"
     },
     {
       "id": "tetesept-vitc",
@@ -1797,7 +2037,9 @@
       "image": "images/tetesept-vitc.jpg",
       "order_stored": 2,
       "order_display": 1,
-      "before_price_text": "550 ج.م"
+      "before_price_text": "550 ج.م",
+      "short_ar": "مكمل فيتامين سي 1200 + زنك + D3 للمناعة",
+      "suitable_for": "دعم المناعة والنضارة اليومية"
     },
     {
       "id": "tetesept-d3",
@@ -1812,7 +2054,9 @@
       "image": "images/tetesept-d3.jpg",
       "order_stored": 1,
       "order_display": 2,
-      "before_price_text": "470 ج.م"
+      "before_price_text": "470 ج.م",
+      "short_ar": "مكمل فيتامين D3 بتركيز 3000 وحدة دولية",
+      "suitable_for": "دعم العظام والمناعة"
     },
     {
       "id": "mivolis-sweetener-tablets",
@@ -1827,7 +2071,9 @@
       "image": "images/mivolis-sweetener-tablets.jpg",
       "order_stored": 3,
       "order_display": 3,
-      "before_price_text": "330 ج.م"
+      "before_price_text": "330 ج.م",
+      "short_ar": "أقراص تحلية دايت بدون سعرات حرارية",
+      "suitable_for": "للمشروبات والدايت"
     },
     {
       "id": "mivolis-vitc-effervescent",
@@ -1842,7 +2088,9 @@
       "image": "images/mivolis-vitc-effervescent.jpg",
       "order_stored": 4,
       "order_display": 4,
-      "before_price_text": "260 ج.م"
+      "before_price_text": "260 ج.م",
+      "short_ar": "فوار فيتامين سي بطعم البرتقال بدون سكر",
+      "suitable_for": "دعم المناعة والانتعاش اليومي"
     },
     {
       "id": "trend-it-up-bb-creme",
@@ -1857,7 +2105,9 @@
       "image": "images/trend-it-up-bb-creme.jpg",
       "order_stored": 9,
       "order_display": 1,
-      "before_price_text": "450 ج.م"
+      "before_price_text": "450 ج.م",
+      "short_ar": "كريم BB بتغطية طبيعية خفيفة وحماية SPF30",
+      "suitable_for": "توحيد لون الوجه يومياً"
     },
     {
       "id": "essence-lash-princess-mascara",
@@ -1872,7 +2122,9 @@
       "image": "images/essence-lash-princess-mascara.jpg",
       "order_stored": 6,
       "order_display": 2,
-      "before_price_text": "275 ج.م"
+      "before_price_text": "275 ج.م",
+      "short_ar": "ماسكرا لتكثيف وتطويل الرموش بتأثير الرموش الصناعية",
+      "suitable_for": "لمظهر رموش كثيفة وطويلة"
     },
     {
       "id": "rose-berry-magic-dreambeam",
@@ -1887,7 +2139,9 @@
       "image": "images/rose-berry-magic-dreambeam.jpg",
       "order_stored": 7,
       "order_display": 3,
-      "before_price_text": "195 ج.م"
+      "before_price_text": "195 ج.م",
+      "short_ar": "مورد خدود وشفايف ثابت ومقاوم للماء",
+      "suitable_for": "للون طبيعي ثابت طوال اليوم"
     },
     {
       "id": "rose-berry-glued-brows-edges",
@@ -1902,7 +2156,9 @@
       "image": "images/rose-berry-glued-brows-edges.jpg",
       "order_stored": 5,
       "order_display": 4,
-      "before_price_text": "180 ج.م"
+      "before_price_text": "180 ج.م",
+      "short_ar": "جل تثبيت قوي للحواجب والبيبي هير 2 في 1",
+      "suitable_for": "تثبيت الحواجب وحواف الشعر"
     },
     {
       "id": "rose-berry-lip-cheek-tint",
@@ -1917,7 +2173,9 @@
       "image": "images/rose-berry-lip-cheek-tint.jpg",
       "order_stored": 1,
       "order_display": 5,
-      "before_price_text": "160 ج.م"
+      "before_price_text": "160 ج.م",
+      "short_ar": "تنت خفيف وثابت للشفايف والخدود",
+      "suitable_for": "لمسة لون طبيعية ومنتعشة"
     },
     {
       "id": "rose-berry-precise-eyeliner",
@@ -1932,7 +2190,9 @@
       "image": "images/rose-berry-precise-eyeliner.jpg",
       "order_stored": 4,
       "order_display": 6,
-      "before_price_text": "160 ج.م"
+      "before_price_text": "160 ج.م",
+      "short_ar": "آيلاينر أسود دقيق وسهل التحكم",
+      "suitable_for": "رسم العين بدقة وثبات"
     },
     {
       "id": "rose-berry-match-stix",
@@ -1947,7 +2207,9 @@
       "image": "images/rose-berry-match-stix.jpg",
       "order_stored": 8,
       "order_display": 7,
-      "before_price_text": "160 ج.م"
+      "before_price_text": "160 ج.م",
+      "short_ar": "ستيك خدود وشفايف يتفاعل مع لون البشرة",
+      "suitable_for": "لون وردي طبيعي مخصص لبشرتك"
     },
     {
       "id": "rose-berry-liquid-eyebrow-pencil",
@@ -1962,7 +2224,9 @@
       "image": "images/rose-berry-liquid-eyebrow-pencil.jpg",
       "order_stored": 11,
       "order_display": 8,
-      "before_price_text": "160 ج.م"
+      "before_price_text": "160 ج.م",
+      "short_ar": "قلم حواجب سائل لرسم شعيرات طبيعية",
+      "suitable_for": "ملء وتحديد الحواجب بدقة"
     },
     {
       "id": "rose-berry-scandaleyes-brow-pencil",
@@ -1977,7 +2241,9 @@
       "image": "images/rose-berry-scandaleyes-brow-pencil.jpg",
       "order_stored": 10,
       "order_display": 9,
-      "before_price_text": "150 ج.م"
+      "before_price_text": "150 ج.م",
+      "short_ar": "قلم حواجب ثابت حتى 24 ساعة",
+      "suitable_for": "تحديد الحواجب طوال اليوم"
     },
     {
       "id": "kiss-beauty-brow-soap-vitamin-e",
@@ -1992,7 +2258,9 @@
       "image": "images/kiss-beauty-brow-soap-vitamin-e.jpg",
       "order_stored": 12,
       "order_display": 10,
-      "before_price_text": "150 ج.م"
+      "before_price_text": "150 ج.م",
+      "short_ar": "صابون تثبيت وتصفيف الحواجب بفيتامين E",
+      "suitable_for": "رفع وتثبيت الحواجب بشكل طبيعي"
     },
     {
       "id": "kiss-beauty-vitc-mascara",
@@ -2007,7 +2275,9 @@
       "image": "images/kiss-beauty-vitc-mascara.jpg",
       "order_stored": 2,
       "order_display": 11,
-      "before_price_text": "130 ج.م"
+      "before_price_text": "130 ج.م",
+      "short_ar": "ماسكرا بفيتامين سي لتكثيف وتغذية الرموش",
+      "suitable_for": "كثافة وعناية للرموش"
     },
     {
       "id": "kiss-beauty-volume-6060-mascara",
@@ -2022,7 +2292,9 @@
       "image": "images/kiss-beauty-volume-6060-mascara.jpg",
       "order_stored": 3,
       "order_display": 12,
-      "before_price_text": "130 ج.م"
+      "before_price_text": "130 ج.م",
+      "short_ar": "ماسكرا تكثيف طويلة الثبات للرموش",
+      "suitable_for": "رموش كثيفة وثابتة"
     },
     {
       "id": "rose-berry-eyeliner-pencil-028",
@@ -2037,7 +2309,9 @@
       "image": "images/rose-berry-eyeliner-pencil-028.jpg",
       "order_stored": 13,
       "order_display": 13,
-      "before_price_text": "115 ج.م"
+      "before_price_text": "115 ج.م",
+      "short_ar": "قلم كحل أسود مقاوم للماء وثابت",
+      "suitable_for": "تحديد العين بثبات عالٍ"
     },
     {
       "id": "socks-cotton",
@@ -2052,7 +2326,9 @@
       "image": "images/socks-cotton.jpg",
       "order_stored": 1,
       "order_display": 1,
-      "before_price_text": "80 ج.م"
+      "before_price_text": "80 ج.م",
+      "short_ar": "شرابات قطنية مريحة بنقشة أقدام (مقاس 35–39)",
+      "suitable_for": "الاستخدام اليومي ومع كريمات القدم"
     },
     {
       "id": "dontodent-mundspray",
@@ -2067,7 +2343,9 @@
       "image": "images/dontodent-mundspray.jpg",
       "order_stored": 1,
       "order_display": 1,
-      "before_price_text": "200 ج.م"
+      "before_price_text": "200 ج.م",
+      "short_ar": "سبراي معطر ومنعش فوري للفم",
+      "suitable_for": "انتعاش النفس طوال اليوم"
     },
     {
       "id": "mivolis-nasal-spray",
@@ -2082,7 +2360,9 @@
       "image": "images/mivolis-nasal-spray.jpg",
       "order_stored": 1,
       "order_display": 1,
-      "before_price_text": "310 ج.م"
+      "before_price_text": "310 ج.م",
+      "short_ar": "بخاخ أنف ألماني لتخفيف الاحتقان",
+      "suitable_for": "العناية الصحية اليومية"
     },
     {
       "id": "mivolis-venen-gel",
@@ -2100,7 +2380,9 @@
         "images/mivolis-venen-gel-texture.jpg"
       ],
       "order_stored": 2,
-      "order_display": 2
+      "order_display": 2,
+      "short_ar": "جل مبرد بكستناء الحصان لتخفيف ثقل الساقين والدوالي",
+      "suitable_for": "الساقين المتعبة والوقوف الطويل"
     },
     {
       "id": "soft-touch-razor",
@@ -2115,7 +2397,9 @@
       "image": "images/soft-touch-razor.jpg",
       "order_stored": 1,
       "order_display": 1,
-      "before_price_text": "500 ج.م"
+      "before_price_text": "500 ج.م",
+      "short_ar": "ماكينة حلاقة نسائية مع 21 شفرة اقتصادية",
+      "suitable_for": "حلاقة ناعمة وسريعة للجسم"
     },
     {
       "id": "balea-rasier-schaum-avocado",
@@ -2129,7 +2413,9 @@
       "usage": "رجّ العبوة جيداً قبل الاستخدام، بلّل البشرة بالماء الدافئ ووزّع كمية مناسبة من الرغوة على المنطقة المراد حلاقتها، ثم اشطف البشرة جيداً بعد الانتهاء ويفضّل استخدام مرطب بعد الحلاقة.",
       "image": "images/balea-rasier-schaum-avocado.jpg",
       "order_stored": 2,
-      "order_display": 2
+      "order_display": 2,
+      "short_ar": "رغوة حلاقة لطيفة بزيت الأفوكادو وفيتامين E",
+      "suitable_for": "البشرة الحساسة أثناء الشيفنج"
     },
     {
       "id": "biodegradable-dermaplaning-razor",
@@ -2143,7 +2429,9 @@
       "usage": "تُستخدم على بشرة نظيفة وجافة (أو مع نقطة زيت تنظيف/جل مهدئ لتقليل الاحتكاك) بحركات قصيرة ولطيفة في اتجاه نمو الشعر بزاوية مائلة 45 درجة، ثم يُوضع مرطب مهدئ ويُستخدم صن بلوك نهاراً.",
       "image": "images/biodegradable-dermaplaning-razor.jpg",
       "order_stored": 3,
-      "order_display": 3
+      "order_display": 3,
+      "short_ar": "شفرات ديرمابلانينج لإزالة وبر الوجه والجلد الميت",
+      "suitable_for": "البشرة الحساسة ولنعومة الوجه"
     },
     {
       "id": "goodday-cappuccino",
@@ -2158,7 +2446,9 @@
       "image": "images/goodday-cappuccino.jpg",
       "order_stored": 1,
       "order_display": 1,
-      "before_price_text": "50 ج.م"
+      "before_price_text": "50 ج.م",
+      "short_ar": "ساشيه كابتشينو سريع التحضير مع حبيبات الكاكاو",
+      "suitable_for": "مشروب سريع ولذيذ"
     }
   ]
 }

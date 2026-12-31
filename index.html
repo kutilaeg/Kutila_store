@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261229b">
+  <link rel="stylesheet" href="styles.css?v=20261231d">
 
   <script type="application/ld+json">
   {
@@ -105,9 +105,10 @@
           <h1 class="hero-title">البشرة بتفتكر الأيام اللي كنت لطيف معاها فيها.</h1>
           <p class="hero-subtitle">منتجات كورية وأوروبية وهندية أصلية منتقاة بعناية لروتينك اليومي — اكتشف الروتين المناسب لبشرتك أو شعرك في أقل من دقيقة.</p>
           <div class="hero-actions">
-            <button type="button" class="btn btn-primary" id="heroSkinQuizBtn">✨ اختار روتين بشرتك</button>
-            <button type="button" class="btn btn-secondary" id="heroHairQuizBtn">💇 اختار روتين شعرك</button>
-            <a class="btn btn-ghost" href="#catalog">تصفّح المنتجات</a>
+            <button type="button" class="btn btn-primary" id="heroSkinQuizBtn">✨ روتين بشرتك بميزانيتك</button>
+            <button type="button" class="btn btn-secondary" id="heroHairQuizBtn">💇 روتين شعرك</button>
+            <button type="button" class="btn btn-ghost" data-open="glossary">📖 قاموس المكوّنات</button>
+            <button type="button" class="btn btn-ghost" data-open="consult">💬 اسألي قبل ما تشتري</button>
           </div>
         </div>
         <div class="hero-emblem" aria-hidden="true">
@@ -143,15 +144,15 @@
             <span>كاش عند الاستلام أو تحويل</span>
           </div>
         </div>
-        <div class="trust-item">
+        <button type="button" class="trust-item clickable" data-open="consult" style="text-align:right">
           <span class="trust-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.3L3 20l1.2-5.3A8.4 8.4 0 1 1 21 11.5z"/></svg>
           </span>
           <div>
-            <strong>استشارة قبل الطلب</strong>
-            <span>رد سريع على واتساب</span>
+            <strong>اسألي قبل ما تشتري</strong>
+            <span>استشارة مرتبة على واتساب</span>
           </div>
-        </div>
+        </button>
       </div>
     </section>
 
@@ -242,11 +243,13 @@
     </div>
     <p class="footer-quote">Care that shows. · شحن مجاني للطلبات من 1500 ج.م</p>
     <div class="footer-links">
-      <button type="button" data-open="skin-quiz">اختبار البشرة</button>
-      <button type="button" data-open="hair-quiz">اختبار الشعر</button>
-      <button type="button" data-open="skin-guide">إزاي أعرف نوع بشرتي؟</button>
-      <button type="button" data-open="hair-guide">إزاي أعرف نوع شعري؟</button>
-      <a href="https://wa.me/201212279357" target="_blank" rel="noopener">تواصل معنا واتساب</a>
+      <button type="button" data-open="skin-quiz">روتين البشرة بميزانيتك</button>
+      <button type="button" data-open="hair-quiz">روتين الشعر</button>
+      <button type="button" data-open="glossary">قاموس المكوّنات</button>
+      <button type="button" data-open="starter-plan">خطة بداية الريتينال 14/28 يوم</button>
+      <button type="button" data-open="consult">اسألي قبل ما تشتري</button>
+      <button type="button" data-open="skin-guide">نوع بشرتك</button>
+      <button type="button" data-open="hair-guide">نوع شعرك</button>
     </div>
   </footer>
 
@@ -260,15 +263,27 @@
       <button type="button" class="close-btn" id="closeMenuBtn" aria-label="إغلاق القائمة">×</button>
     </div>
 
-    <div class="menu-group-label">ترشيح الروتين</div>
+    <div class="menu-group-label">أدوات ذكية للعناية</div>
     <div class="menu-list">
       <button type="button" class="menu-item" data-open="skin-quiz">
-        <span>✨ اختبار البشرة وترشيح روتين</span>
-        <small>3 خطوات</small>
+        <span>✨ منشئ روتين البشرة بالميزانية</span>
+        <small>مع بديل أرخص</small>
       </button>
       <button type="button" class="menu-item" data-open="hair-quiz">
-        <span>💇 اختبار الشعر وترشيح روتين</span>
+        <span>💇 منشئ روتين الشعر بالميزانية</span>
         <small>مخصص</small>
+      </button>
+      <button type="button" class="menu-item" data-open="glossary">
+        <span>📖 قاموس المكوّنات العربي</span>
+        <small>مرتبط بالمنتجات</small>
+      </button>
+      <button type="button" class="menu-item" data-open="starter-plan">
+        <span>📅 خطة بداية 14/28 يوم</span>
+        <small>للمواد القوية</small>
+      </button>
+      <button type="button" class="menu-item" data-open="consult">
+        <span>💬 اسألي قبل ما تشتري</span>
+        <small>واتساب مرتب</small>
       </button>
     </div>
 
@@ -301,7 +316,7 @@
         <span>إزاي أعرف نوع شعري؟</span>
       </button>
       <a class="menu-item" href="https://wa.me/201212279357" target="_blank" rel="noopener">
-        <span>💬 كلمنا واتساب</span>
+        <span>واتساب مباشر</span>
         <small>رد سريع</small>
       </a>
     </div>
@@ -323,7 +338,10 @@
     </div>
 
     <div class="cart-drawer-body">
+      <div id="lastOrderBanner"></div>
       <div id="shipBar"></div>
+      <div id="cartChecker"></div>
+      <div id="cartTools"></div>
       <div id="cartLines"></div>
       <div id="cartSummary"></div>
 
@@ -372,10 +390,13 @@
     </div>
   </aside>
 
-  <!-- Unified Modal for Product Detail, Routine Quizzes & Guides -->
+  <!-- Unified Modal for Product Detail, Routine Quizzes, Compare, Glossary & Guides -->
   <div id="modalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
     <div id="modalSheet" class="modal-sheet"></div>
   </div>
+
+  <!-- Floating Compare Tray -->
+  <div id="compareTray" class="compare-tray" role="region" aria-label="شريط مقارنة المنتجات" aria-hidden="true"></div>
 
   <!-- Floating WhatsApp Button -->
   <a class="wa-float" href="https://wa.me/201212279357" target="_blank" rel="noopener" aria-label="تواصل مع كوتيلا على واتساب">
@@ -394,7 +415,7 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=20261231b" defer></script>
+  <script src="app.js?v=20261231d" defer></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"8bc909d31cbe41788a628426c41de680"}'></script>
 </body>
 </html>
