@@ -29,6 +29,14 @@
     foot: {
       label: 'منتجات القدم واليدين',
       sections: ['footcreams', 'footmasks', 'foottools', 'handcreams']
+    },
+    cosmetic: {
+      label: 'المنتجات التجميلية',
+      sections: ['makeup', 'perfumes', 'hairstyling']
+    },
+    nutrition: {
+      label: 'الغذائية والفيتامينات',
+      sections: ['supplements', 'beverages']
     }
   };
 
@@ -344,6 +352,14 @@
     'الجسم والقدمين': {
       types: ['عادي', 'جاف وخشونة', 'حساس'],
       concerns: ['تفتيح وتوحيد لون', 'جفاف وتشققات الكعبين', 'تقشير ونعومة', 'عناية بعد الحلاقة']
+    },
+    'التجميلية': {
+      types: ['استخدام يومي خفيف', 'مناسبات وسهرات', 'هدية لطيفة'],
+      concerns: ['ميك أب عيون وحواجب', 'تنت وخدود وشفايف', 'تغطية خفيفة / BB', 'عطور ومعطر شعر', 'تصفيف وتثبيت الشعر']
+    },
+    'الغذائية والفيتامينات': {
+      types: ['دعم يومي', 'دايت بدون سكر', 'مجهود وإرهاق'],
+      concerns: ['تقوية المناعة', 'طاقة وتقليل الإرهاق', 'عظام وعضلات', 'بديل سكر ومشروبات']
     }
   };
 
@@ -373,6 +389,14 @@
       hairConcern: 'dry',
       hairBudget: 1200,
       hairSwaps: {}
+    },
+    cosmeticHub: {
+      filter: 'all',
+      sort: 'default',
+      query: ''
+    },
+    nutritionHub: {
+      filter: 'all'
     },
     planDays: 28,
     planType: 'retinol',
@@ -1770,6 +1794,10 @@
     } else if (state.activeModal?.type === 'compare') {
       if (state.compare.length >= 2) openCompareModal();
       else closeModal();
+    } else if (state.activeModal?.type === 'cosmetic-hub') {
+      refreshCosmeticGridOnly();
+    } else if (state.activeModal?.type === 'nutrition-hub') {
+      openNutritionHub();
     }
   }
 
@@ -2094,6 +2122,271 @@
     showModal(html, { narrow: true, modalState: { type: 'shared-routine' } });
   }
 
+  /* ========================================================================
+     Feature 9 & 10: Cosmetic Hub & Nutrition Hub
+     ======================================================================== */
+
+  function getCosmeticProducts() {
+    const cosmeticSections = new Set(QUICK_GROUPS.cosmetic.sections);
+    return state.products.filter(p => cosmeticSections.has(p.section_id));
+  }
+
+  const COSMETIC_SUBFILTERS = [
+    { id: 'all', label: 'الكل', match: () => true },
+    { id: 'eyes', label: '👁️ عيون ورموش', match: p => /mascara|eyeliner|ماسكرا|ايلاينر|كحل|رموش|عيون/.test(p._haystack) },
+    { id: 'brows', label: '✨ حواجب', match: p => /brow|حواجب/.test(p._haystack) },
+    { id: 'lips_cheeks', label: '🌸 خدود وشفايف', match: p => /tint|cheek|lip|dreambeam|stix|مورد|خدود|شفايف|شفاه|بلاشر|روج|جلوس/.test(p._haystack) },
+    { id: 'face', label: '💫 وجه وتغطية', match: p => /bb creme|foundation|concealer|powder|primer|بي بي|تغطيه|بودر|كونسيلر|فاونديشن/.test(p._haystack) },
+    { id: 'perfumes', label: '🌺 عطور وميست', match: p => p.section_id === 'perfumes' || /perfume|عطر|ميست|معطر/.test(p._haystack) },
+    { id: 'styling', label: '🎀 تصفيف وإطلالة', match: p => p.section_id === 'hairstyling' }
+  ];
+
+  function getFilteredCosmeticList() {
+    const all = getCosmeticProducts();
+    const filterObj = COSMETIC_SUBFILTERS.find(f => f.id === state.cosmeticHub.filter) || COSMETIC_SUBFILTERS[0];
+    const normQ = normalizeText(expandQ(normalizeText(state.cosmeticHub.query || '')));
+    const terms = normQ ? normQ.split(/\s+/).filter(Boolean) : [];
+
+    const list = all.filter(p => {
+      if (!filterObj.match(p)) return false;
+      if (terms.length && !terms.some(t => p._haystack.includes(t))) return false;
+      return true;
+    });
+
+    if (state.cosmeticHub.sort === 'price_asc') {
+      list.sort((a, b) => a.price - b.price || a._index - b._index);
+    } else if (state.cosmeticHub.sort === 'price_desc') {
+      list.sort((a, b) => b.price - a.price || a._index - b._index);
+    }
+    return list;
+  }
+
+  function renderCosmeticGridHtml(list) {
+    if (!list.length) {
+      return `
+        <div class="empty-state" style="padding:28px 16px;margin:10px 0">
+          <h3>مفيش منتجات تجميلية مطابقة للبحث ده</h3>
+          <p>جرّبي تمسحي كلمة البحث أو اختاري «الكل» لعرض كل المنتجات التجميلية.</p>
+          <button type="button" class="btn btn-secondary" data-action="cosmetic-filter" data-val="all">عرض كل التجميلية</button>
+        </div>
+      `;
+    }
+
+    return `
+      <div class="hub-grid">
+        ${list.map(p => {
+          const qty = state.cart[p.id] || 0;
+          const isCompared = state.compare.includes(p.id);
+          return `
+            <div class="hub-card">
+              <img class="hub-card-img" src="${escapeHtml(p.image)}" alt="${escapeHtml(p.name)}" data-action="open-product" data-id="${escapeHtml(p.id)}">
+              <div class="hub-card-body">
+                <div class="routine-step-label">${escapeHtml(p.section)}${p.size ? ` · ${escapeHtml(p.size)}` : ''}</div>
+                <div class="hub-card-name" data-action="open-product" data-id="${escapeHtml(p.id)}">${escapeHtml(p.name)}</div>
+                <div class="hub-card-sub">${escapeHtml(p.short_ar)}</div>
+                <div class="hub-card-foot">
+                  <strong style="font-size:14.5px;color:var(--accent-rose-deep)">${escapeHtml(p.price_text)}</strong>
+                  <div class="hub-card-actions">
+                    <button type="button" class="hub-mini-compare ${isCompared ? 'active' : ''}" data-action="toggle-compare" data-id="${escapeHtml(p.id)}">
+                      ${isCompared ? '✓ مقارنة' : 'قارن ⇄'}
+                    </button>
+                    <button type="button" class="mini-add" data-action="cart-add" data-id="${escapeHtml(p.id)}">
+                      ${qty > 0 ? `في السلة (${qty}) +` : 'ضيف +'}
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('')}
+      </div>
+    `;
+  }
+
+  function refreshCosmeticGridOnly() {
+    const wrap = document.getElementById('cosmeticGridWrap');
+    const countEl = document.getElementById('cosmeticCountText');
+    if (!wrap) return;
+    const list = getFilteredCosmeticList();
+    wrap.innerHTML = renderCosmeticGridHtml(list);
+    if (countEl) countEl.textContent = `المعروض حالياً: ${list.length} منتج تجميلي`;
+  }
+
+  function openCosmeticHub() {
+    closeCart();
+    const allCosmetics = getCosmeticProducts();
+    const availableFilters = COSMETIC_SUBFILTERS.filter(f => f.id === 'all' || allCosmetics.some(p => f.match(p)));
+    const list = getFilteredCosmeticList();
+
+    const html = `
+      <div class="quiz-body">
+        <h2>💄 خانة التجميلية — اختاري على ذوقك</h2>
+        <p class="quiz-lead">كل المنتجات التجميلية في كوتيلا بمكان واحد (ميك أب، عطور وميست، تصفيف وإطلالة) بكل الأنواع والأسعار — وأي منتج تجميلي جديد بيظهر هنا تلقائياً.</p>
+
+        <div class="choice-grid" style="margin-bottom:8px">
+          ${availableFilters.map(f => {
+            const cnt = f.id === 'all' ? allCosmetics.length : allCosmetics.filter(p => f.match(p)).length;
+            return `
+              <button type="button" class="choice-btn ${state.cosmeticHub.filter === f.id ? 'selected' : ''}" data-action="cosmetic-filter" data-val="${escapeHtml(f.id)}">
+                ${escapeHtml(f.label)} (${cnt})
+              </button>
+            `;
+          }).join('')}
+        </div>
+
+        <div class="hub-toolbar">
+          <input id="cosmeticSearchInput" class="hub-search" type="search" value="${escapeHtml(state.cosmeticHub.query)}" placeholder="ابحثي داخل التجميلية (ماسكرا، تنت، عطر، حواجب...)" autocomplete="off">
+          <select id="cosmeticSortSelect" class="hub-sort" aria-label="ترتيب المنتجات التجميلية">
+            <option value="default" ${state.cosmeticHub.sort === 'default' ? 'selected' : ''}>الترتيب الافتراضي</option>
+            <option value="price_asc" ${state.cosmeticHub.sort === 'price_asc' ? 'selected' : ''}>الأقل سعراً أولاً</option>
+            <option value="price_desc" ${state.cosmeticHub.sort === 'price_desc' ? 'selected' : ''}>الأعلى سعراً أولاً</option>
+          </select>
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12.5px;color:var(--ink-secondary)">
+          <span id="cosmeticCountText">المعروض حالياً: ${list.length} منتج تجميلي</span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button type="button" class="btn btn-ghost" style="padding:6px 12px;font-size:12.5px" data-action="browse-group" data-group="cosmetic">عرض في صفحة المتجر ←</button>
+            <button type="button" class="btn btn-secondary" style="padding:6px 12px;font-size:12.5px" data-action="open-consult-area" data-area="التجميلية">💬 مش عارفة تختاري؟ اسألينا</button>
+          </div>
+        </div>
+
+        <div id="cosmeticGridWrap">
+          ${renderCosmeticGridHtml(list)}
+        </div>
+      </div>
+    `;
+
+    showModal(html, { narrow: false, modalState: { type: 'cosmetic-hub' } });
+  }
+
+  function getNutritionProducts() {
+    const nutritionSections = new Set(QUICK_GROUPS.nutrition.sections);
+    return state.products.filter(p => nutritionSections.has(p.section_id));
+  }
+
+  function getNutritionInfo(p) {
+    if (p.nutrition && p.nutrition.goal) {
+      return p.nutrition;
+    }
+    const isBeverage = p.section_id === 'beverages';
+    const isDiet = /sweetener|sussstoff|دايت|تحليه/.test(p._haystack);
+    const tags = [];
+    if (isBeverage) tags.push('beverages');
+    if (isDiet) tags.push('diet');
+    if (/vitc|vitamin c|فيتامين سي|zink|زنك|مناعه|multivitamin/.test(p._haystack)) tags.push('immunity');
+    if (/b12|eisen|حديد|طاقه|ارهاق|magnesium|ماغنسيوم/.test(p._haystack)) tags.push('energy');
+    if (/calcium|كالسيوم|d3|عظام|عضلات|magnesium/.test(p._haystack)) tags.push('bones');
+
+    return {
+      goal: p.short_ar || p.suitable_for || 'دعم الاحتياج الغذائي اليومي.',
+      dosage: p.usage || 'اتبع الجرعة الموضّحة على العبوة يومياً مع كمية كافية من الماء.',
+      warning: isBeverage
+        ? 'يُحفظ في مكان جاف وبارد؛ راجعي المكوّنات لو لديكِ حساسية من الألبان أو الكافيين.'
+        : 'لا تتجاوزي الجرعة اليومية الموصى بها، ويُحفظ بعيداً عن الأطفال. يُستشار الطبيب في حالة الحمل أو الرضاعة أو الأمراض المزمنة.',
+      tags
+    };
+  }
+
+  function openNutritionHub() {
+    closeCart();
+    const allItems = getNutritionProducts();
+    const goalTabs = [
+      { id: 'all', label: 'الكل' },
+      { id: 'immunity', label: '🛡️ مناعة ونضارة' },
+      { id: 'energy', label: '⚡ طاقة وإرهاق' },
+      { id: 'bones', label: '🦴 عظام وعضلات' },
+      { id: 'diet', label: '🍬 دايت بدون سكر' },
+      { id: 'beverages', label: '☕ مشروبات' }
+    ];
+
+    const activeFilter = state.nutritionHub.filter || 'all';
+    const filtered = activeFilter === 'all'
+      ? allItems
+      : allItems.filter(p => (getNutritionInfo(p).tags || []).includes(activeFilter));
+
+    const html = `
+      <div class="quiz-body">
+        <h2>🍹 الخانة الغذائية — فيتامينات ومشروبات ودايت</h2>
+        <p class="quiz-lead">دليل واضح لكل المكملات الفوارة والفيتامينات وسكر الدايت والمشروبات في كوتيلا: <strong>الهدف</strong>، <strong>الجرعة الصحيحة</strong>، و<strong>التحذيرات</strong> في مكان واحد.</p>
+
+        <div class="nutrition-disclaimer">
+          ℹ️ <strong>ملاحظة صحية مهمة:</strong> المكملات الغذائية داعمة لنمط الحياة الصحي ولا تغني عن التغذية المتوازنة أو استشارة الطبيب خصوصاً في حالة الحمل أو الرضاعة أو تناول أدوية مزمنة.
+        </div>
+
+        <div class="choice-grid" style="margin-bottom:10px">
+          ${goalTabs.map(t => {
+            const cnt = t.id === 'all'
+              ? allItems.length
+              : allItems.filter(p => (getNutritionInfo(p).tags || []).includes(t.id)).length;
+            if (t.id !== 'all' && cnt === 0) return '';
+            return `
+              <button type="button" class="choice-btn ${activeFilter === t.id ? 'selected' : ''}" data-action="nutrition-filter" data-val="${escapeHtml(t.id)}">
+                ${escapeHtml(t.label)} (${cnt})
+              </button>
+            `;
+          }).join('')}
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12.5px;color:var(--ink-secondary)">
+          <span>المعروض حالياً: ${filtered.length} منتج غذائي</span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button type="button" class="btn btn-ghost" style="padding:6px 12px;font-size:12.5px" data-action="browse-group" data-group="nutrition">عرض في صفحة المتجر ←</button>
+            <button type="button" class="btn btn-secondary" style="padding:6px 12px;font-size:12.5px" data-action="open-consult-area" data-area="الغذائية والفيتامينات">💬 اسألي عن الأنسب ليكي</button>
+          </div>
+        </div>
+
+        <div class="nutrition-list">
+          ${filtered.map(p => {
+            const info = getNutritionInfo(p);
+            const qty = state.cart[p.id] || 0;
+            const isCompared = state.compare.includes(p.id);
+            const metric = parseSizeMetric(p);
+            return `
+              <article class="nutrition-card">
+                <div class="nutrition-card-head">
+                  <img class="hub-card-img" src="${escapeHtml(p.image)}" alt="${escapeHtml(p.name)}" data-action="open-product" data-id="${escapeHtml(p.id)}">
+                  <div class="hub-card-body">
+                    <div class="routine-step-label">${escapeHtml(p.section)}${p.size ? ` · ${escapeHtml(p.size)}` : ''}${metric ? ` · ${escapeHtml(metric.label)}` : ''}</div>
+                    <div class="hub-card-name" data-action="open-product" data-id="${escapeHtml(p.id)}">${escapeHtml(p.name)}</div>
+                    <div class="hub-card-foot" style="margin-top:4px">
+                      <strong style="font-size:15px;color:var(--accent-rose-deep)">${escapeHtml(p.price_text)}</strong>
+                      <div class="hub-card-actions">
+                        <button type="button" class="hub-mini-compare ${isCompared ? 'active' : ''}" data-action="toggle-compare" data-id="${escapeHtml(p.id)}">
+                          ${isCompared ? '✓ مقارنة' : 'قارن ⇄'}
+                        </button>
+                        <button type="button" class="mini-add" data-action="cart-add" data-id="${escapeHtml(p.id)}">
+                          ${qty > 0 ? `في السلة (${qty}) +` : 'ضيف +'}
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="nutrition-facts">
+                  <div class="nutrition-fact">
+                    <strong>🎯 الهدف</strong>
+                    ${escapeHtml(info.goal)}
+                  </div>
+                  <div class="nutrition-fact">
+                    <strong>🥤 الجرعة وطريقة الاستخدام</strong>
+                    ${escapeHtml(info.dosage)}
+                  </div>
+                  <div class="nutrition-fact warn">
+                    <strong>⚠️ التحذيرات</strong>
+                    ${escapeHtml(info.warning)}
+                  </div>
+                </div>
+              </article>
+            `;
+          }).join('')}
+        </div>
+      </div>
+    `;
+
+    showModal(html, { narrow: false, modalState: { type: 'nutrition-hub' } });
+  }
+
   function openProductModal(productId, { pushUrl = true } = {}) {
     const p = state.productMap.get(productId);
     if (!p) return;
@@ -2113,6 +2406,8 @@
     const ingredients = detectProductIngredients(p);
     const starterPlanType = detectStarterPlanType(p);
     const sizeMetric = parseSizeMetric(p);
+    const isNutritionProduct = QUICK_GROUPS.nutrition.sections.includes(p.section_id);
+    const nutritionInfo = isNutritionProduct ? getNutritionInfo(p) : null;
 
     const waAskUrl = `https://wa.me/${CONFIG.waPhone}?text=${encodeURIComponent(`أهلاً، عندي استفسار بخصوص منتج من متجر Kutila:\n${p.name}`)}`;
 
@@ -2168,12 +2463,29 @@
 
           <p class="product-desc">${escapeHtml(p.description)}</p>
 
-          <div class="usage-box">
-            <strong>يناسب مين؟</strong>
-            ${escapeHtml(p.suitable_for)}
-            <strong style="margin-top:8px">طريقة الاستخدام ونصيحة الأمان</strong>
-            ${p.usage ? escapeHtml(p.usage) : 'اتبع التعليمات المكتوبة على العبوة، وجرّب كمية صغيرة الأول لو بشرتك حساسة. لو حصل تهيج وقف الاستخدام واسألنا على واتساب.'}
-          </div>
+          ${nutritionInfo ? `
+            <div class="nutrition-facts" style="grid-template-columns:1fr;margin-bottom:14px">
+              <div class="nutrition-fact">
+                <strong>🎯 الهدف</strong>
+                ${escapeHtml(nutritionInfo.goal)}
+              </div>
+              <div class="nutrition-fact">
+                <strong>🥤 الجرعة وطريقة الاستخدام</strong>
+                ${escapeHtml(nutritionInfo.dosage)}
+              </div>
+              <div class="nutrition-fact warn">
+                <strong>⚠️ التحذيرات</strong>
+                ${escapeHtml(nutritionInfo.warning)}
+              </div>
+            </div>
+          ` : `
+            <div class="usage-box">
+              <strong>يناسب مين؟</strong>
+              ${escapeHtml(p.suitable_for)}
+              <strong style="margin-top:8px">طريقة الاستخدام ونصيحة الأمان</strong>
+              ${p.usage ? escapeHtml(p.usage) : 'اتبع التعليمات المكتوبة على العبوة، وجرّب كمية صغيرة الأول لو بشرتك حساسة. لو حصل تهيج وقف الاستخدام واسألنا على واتساب.'}
+            </div>
+          `}
 
           ${starterPlanType ? renderStarterPlanHtml(starterPlanType, state.planDays, { productId: p.id }) : ''}
 
@@ -2679,6 +2991,8 @@
       else if (target === 'glossary') openGlossaryModal(null);
       else if (target === 'starter-plan') openStarterPlanModal();
       else if (target === 'consult') openConsultModal();
+      else if (target === 'cosmetic-hub') openCosmeticHub();
+      else if (target === 'nutrition-hub') openNutritionHub();
       return;
     }
 
@@ -2733,6 +3047,21 @@
       case 'open-glossary':
         openGlossaryModal(id || null);
         break;
+      case 'cosmetic-filter':
+        state.cosmeticHub.filter = actionEl.dataset.val || 'all';
+        if (state.cosmeticHub.filter === 'all') state.cosmeticHub.query = '';
+        openCosmeticHub();
+        break;
+      case 'nutrition-filter':
+        state.nutritionHub.filter = actionEl.dataset.val || 'all';
+        openNutritionHub();
+        break;
+      case 'browse-group': {
+        const groupKey = actionEl.dataset.group;
+        closeModal();
+        applyQuickGroup(groupKey);
+        break;
+      }
       case 'filter-ingredient': {
         const query = actionEl.dataset.query || '';
         closeModal();
@@ -2771,6 +3100,17 @@
       case 'open-consult':
         openConsultModal(id || null);
         break;
+      case 'open-consult-area': {
+        const area = actionEl.dataset.area;
+        if (area && CONSULT_OPTIONS[area]) {
+          state.consult.area = area;
+          state.consult.type = CONSULT_OPTIONS[area].types[0];
+          state.consult.concern = CONSULT_OPTIONS[area].concerns[0];
+          state.consult.note = '';
+        }
+        openConsultModal();
+        break;
+      }
       case 'open-consult-cart':
         openConsultModal(null, { fromCart: true });
         break;
@@ -2801,11 +3141,15 @@
         event.stopPropagation();
         updateCart(id, 1);
         if (state.activeModal?.type === 'compare') openCompareModal();
+        else if (state.activeModal?.type === 'cosmetic-hub') refreshCosmeticGridOnly();
+        else if (state.activeModal?.type === 'nutrition-hub') openNutritionHub();
         break;
       case 'cart-dec':
         event.stopPropagation();
         updateCart(id, -1);
         if (state.activeModal?.type === 'compare') openCompareModal();
+        else if (state.activeModal?.type === 'cosmetic-hub') refreshCosmeticGridOnly();
+        else if (state.activeModal?.type === 'nutrition-hub') openNutritionHub();
         break;
       case 'set-section':
         state.filters.section = actionEl.dataset.section || 'all';
@@ -2942,10 +3286,21 @@
     document.addEventListener('click', handleDelegatedClick);
 
     dom.modalSheet.addEventListener('input', e => {
-      if (e.target && e.target.id === 'consultNoteInput') {
+      if (!e.target) return;
+      if (e.target.id === 'consultNoteInput') {
         state.consult.note = e.target.value;
         const pre = document.getElementById('consultPreview');
         if (pre) pre.textContent = buildConsultMessage();
+      } else if (e.target.id === 'cosmeticSearchInput') {
+        state.cosmeticHub.query = e.target.value;
+        refreshCosmeticGridOnly();
+      }
+    });
+
+    dom.modalSheet.addEventListener('change', e => {
+      if (e.target && e.target.id === 'cosmeticSortSelect') {
+        state.cosmeticHub.sort = e.target.value || 'default';
+        refreshCosmeticGridOnly();
       }
     });
 

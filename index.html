@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261231e">
+  <link rel="stylesheet" href="styles.css?v=20261231g">
 
   <script type="application/ld+json">
   {
@@ -107,6 +107,8 @@
           <div class="hero-actions">
             <button type="button" class="btn btn-primary" id="heroSkinQuizBtn">✨ روتين بشرتك بميزانيتك</button>
             <button type="button" class="btn btn-secondary" id="heroHairQuizBtn">💇 روتين شعرك</button>
+            <button type="button" class="btn btn-ghost" data-open="cosmetic-hub">💄 التجميلية</button>
+            <button type="button" class="btn btn-ghost" data-open="nutrition-hub">🍹 الغذائية والفيتامينات</button>
             <button type="button" class="btn btn-ghost" data-open="glossary">📖 قاموس المكوّنات</button>
             <button type="button" class="btn btn-ghost" data-open="consult">💬 اسألي قبل ما تشتري</button>
           </div>
@@ -245,6 +247,8 @@
     <div class="footer-links">
       <button type="button" data-open="skin-quiz">روتين البشرة بميزانيتك</button>
       <button type="button" data-open="hair-quiz">روتين الشعر</button>
+      <button type="button" data-open="cosmetic-hub">التجميلية</button>
+      <button type="button" data-open="nutrition-hub">الغذائية والفيتامينات</button>
       <button type="button" data-open="glossary">قاموس المكوّنات</button>
       <button type="button" data-open="starter-plan">خطة بداية الريتينال 14/28 يوم</button>
       <button type="button" data-open="consult">اسألي قبل ما تشتري</button>
@@ -263,7 +267,7 @@
       <button type="button" class="close-btn" id="closeMenuBtn" aria-label="إغلاق القائمة">×</button>
     </div>
 
-    <div class="menu-group-label">أدوات ذكية للعناية</div>
+    <div class="menu-group-label">أدوات ومميزات ذكية</div>
     <div class="menu-list">
       <button type="button" class="menu-item" data-open="skin-quiz">
         <span>✨ منشئ روتين البشرة بالميزانية</span>
@@ -272,6 +276,14 @@
       <button type="button" class="menu-item" data-open="hair-quiz">
         <span>💇 منشئ روتين الشعر بالميزانية</span>
         <small>مخصص</small>
+      </button>
+      <button type="button" class="menu-item" data-open="cosmetic-hub">
+        <span>💄 التجميلية</span>
+        <small>كل الأنواع والأسعار</small>
+      </button>
+      <button type="button" class="menu-item" data-open="nutrition-hub">
+        <span>🍹 الغذائية والفيتامينات</span>
+        <small>الهدف · الجرعة · التحذيرات</small>
       </button>
       <button type="button" class="menu-item" data-open="glossary">
         <span>📖 قاموس المكوّنات العربي</span>
@@ -296,6 +308,14 @@
       <button type="button" class="menu-item" data-quick-group="hair">
         <span>العناية بالشعر</span>
         <small>زيوت · شامبو · ماسك</small>
+      </button>
+      <button type="button" class="menu-item" data-quick-group="cosmetic">
+        <span>المنتجات التجميلية</span>
+        <small>ميك أب · عطور · تصفيف</small>
+      </button>
+      <button type="button" class="menu-item" data-quick-group="nutrition">
+        <span>الغذائية والفيتامينات</span>
+        <small>فوار · فيتامينات · دايت</small>
       </button>
       <button type="button" class="menu-item" data-quick-group="body">
         <span>منتجات الجسم</span>
@@ -415,7 +435,7 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=20261231f" defer></script>
+  <script src="app.js?v=20261231g" defer></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"8bc909d31cbe41788a628426c41de680"}'></script>
 </body>
 </html>
