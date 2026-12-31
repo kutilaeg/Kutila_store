@@ -11,6 +11,8 @@
     storageLastOrderKey: 'kutilaLastOrder'
   };
 
+  const CAL_JAN14_ICON = '<span class="cal-jan14" aria-hidden="true"><span>يناير</span><b>14</b></span>';
+
   const QUICK_GROUPS = {
     face: {
       label: 'العناية بالوجه والبشرة',
@@ -1040,7 +1042,8 @@
       const planType = retinoids.length ? 'retinol' : 'spicule';
       checks.push({
         level: 'tip',
-        text: '📅 سلتك فيها مادة فعالة قوية — شوفي جدول البداية التدريجي 14/28 يوم عشان بشرتك تتعود بأمان.',
+        iconHtml: CAL_JAN14_ICON,
+        text: 'سلتك فيها مادة فعالة قوية — شوفي جدول البداية التدريجي 14/28 يوم عشان بشرتك تتعود بأمان.',
         actionHtml: `<button type="button" class="checker-quick-add" data-action="open-starter-plan" data-type="${planType}">عرض خطة البداية 14/28 يوم</button>`
       });
     }
@@ -1066,7 +1069,7 @@
         <div class="cart-checker-title">🧪 فاحص الروتين وتعارض المكوّنات</div>
         ${checks.map(c => `
           <div class="checker-item ${c.level}">
-            <span>${escapeHtml(c.text)}</span>
+            <span>${c.iconHtml || ''}${escapeHtml(c.text)}</span>
             ${c.actionHtml || ''}
           </div>
         `).join('')}
@@ -1527,7 +1530,7 @@
     return `
       <div class="starter-plan-box" aria-label="خطة بداية تدريجية">
         <div class="starter-plan-head">
-          <strong>📅 ${escapeHtml(plan.title)}</strong>
+          <strong>${CAL_JAN14_ICON} ${escapeHtml(plan.title)}</strong>
           <div class="plan-tabs" role="tablist" aria-label="مدة خطة البداية">
             <button type="button" class="plan-tab ${days === 14 ? 'active' : ''}" data-action="set-plan-days" data-days="14" data-type="${escapeHtml(planType)}"${ctxAttr}>خطة 14 يوم</button>
             <button type="button" class="plan-tab ${days === 28 ? 'active' : ''}" data-action="set-plan-days" data-days="28" data-type="${escapeHtml(planType)}"${ctxAttr}>خطة 28 يوم</button>
@@ -1565,7 +1568,7 @@
 
     const html = `
       <div class="quiz-body">
-        <h2>📅 خطة بداية 14/28 يوم للمواد القوية</h2>
+        <h2>${CAL_JAN14_ICON} خطة بداية 14/28 يوم للمواد القوية</h2>
         <p class="quiz-lead">جدول تدريجي يخلّي بشرتك تتعوّد على المواد الفعالة القوية بأمان ومن غير تهيج أو تقشير مزعج.</p>
 
         <div class="quiz-group">
@@ -1645,7 +1648,7 @@
             ` : ''}
             ${starterType ? `
               <button type="button" class="btn btn-secondary" data-action="open-starter-plan" data-type="${starterType}">
-                📅 خطة بداية 14/28 يوم
+                ${CAL_JAN14_ICON} خطة بداية 14/28 يوم
               </button>
             ` : ''}
           </div>
