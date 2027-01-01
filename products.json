@@ -1902,6 +1902,22 @@
       "order_display": 7
     },
     {
+      "id": "arabiyat-lamsat-harir-gold-edp",
+      "name": "Arabiyat Lamsat Harir Gold Eau de Parfum، عطر لمسة حرير جولد للجنسين، ١٠٠ مل",
+      "price": 700.0,
+      "price_text": "700 ج.م",
+      "section": "عطور",
+      "section_id": "perfumes",
+      "size": "١٠٠ مل",
+      "short_ar": "عطر أو دو برفيوم فاخر للجنسين بالحمضيات وزهر البرتقال والباتشولي والتوفي وخشب الكشمير",
+      "suitable_for": "للجنسين (نسائي ورجالي)، لمحبي العطور الشرقية العصرية المتوازنة بين الانتعاش والدفء، وللمناسبات والهدايا",
+      "usage": "يُرش من مسافة 15–20 سم على أماكن النبض (الرقبة والمعصمين) وعلى الملابس لثبات وفوحان يدوم طوال اليوم.",
+      "description": "عطر لمسة حرير جولد (Lamsat Harir Gold Eau de Parfum) من مجموعة عربيات (Arabiyat by My Perfumes) للجنسين — رائحة أخاذة تمزج بين انتعاش الحمضيات ودفء التوفي وخشب الكشمير ولمسة المسك بثبات يدوم طويلاً.\n• الروائح الأولية (المقدمة): الكشمش الأسود، الكافيار، والليمون.\n• الروائح الوسطى (القلب): زهر البرتقال ونبات العبقة.\n• الروائح القاعدية: الباتشولي، التوفي، وخشب الكشمير مع لمسة مسك.\n• الحجم: 100 مل (Eau de Parfum – السعر للعبوة الواحدة).",
+      "image": "images/arabiyat-lamsat-harir-gold-edp.jpg",
+      "order_stored": 8,
+      "order_display": 8
+    },
+    {
       "id": "tenzero-heart-pad",
       "name": "TENZERO Pink Hyaluronic Acid Niacinamide Essence Heart Pad، ٥٠ بادة",
       "price": 550.0,
@@ -2711,5 +2727,5 @@
       }
     }
   ],
-  "count": 156
+  "count": 157
 }
