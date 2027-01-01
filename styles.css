@@ -209,6 +209,145 @@ a {
   color: var(--accent-rose-deep);
 }
 
+.menu-trigger-wrap {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.menu-trigger {
+  height: 42px;
+  padding: 0 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(155, 95, 88, 0.42);
+  background: var(--bg-blush);
+  color: var(--ink-primary);
+  font-size: 13.5px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  position: relative;
+  flex-shrink: 0;
+  transition: background 0.2s var(--ease), border-color 0.2s var(--ease), transform 0.2s var(--ease), box-shadow 0.2s var(--ease);
+}
+
+.menu-trigger:hover {
+  background: #f0dcd8;
+  border-color: var(--accent-rose-deep);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(155, 95, 88, 0.16);
+}
+
+.menu-trigger:active {
+  transform: scale(0.97);
+}
+
+.menu-trigger svg {
+  width: 18px;
+  height: 18px;
+  color: var(--accent-rose-deep);
+  flex-shrink: 0;
+}
+
+.menu-dot {
+  position: absolute;
+  top: -2px;
+  inset-inline-end: -2px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent-rose-deep);
+  border: 2px solid var(--bg-page);
+  animation: menuDotPulse 2.2s ease-in-out infinite;
+}
+
+.menu-trigger.hint-seen .menu-dot {
+  display: none;
+}
+
+@keyframes menuDotPulse {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(155, 95, 88, 0.45); }
+  50% { transform: scale(1.12); box-shadow: 0 0 0 5px rgba(155, 95, 88, 0); }
+}
+
+.menu-tooltip {
+  position: absolute;
+  top: calc(100% + 10px);
+  inset-inline-start: 0;
+  width: min(296px, calc(100vw - 24px));
+  background: var(--ink-primary);
+  color: #f9f3ed;
+  border-radius: 16px;
+  padding: 11px 13px;
+  box-shadow: 0 14px 32px rgba(29, 23, 20, 0.24);
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  z-index: 60;
+  opacity: 0;
+  transform: translateY(-6px) scale(0.98);
+  pointer-events: none;
+  transition: opacity 0.28s var(--ease), transform 0.28s var(--ease);
+}
+
+.menu-tooltip::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  inset-inline-start: 22px;
+  width: 12px;
+  height: 12px;
+  background: var(--ink-primary);
+  transform: rotate(45deg);
+  border-radius: 2px;
+}
+
+.menu-tooltip.visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.menu-tooltip-body {
+  flex: 1;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  color: inherit;
+  cursor: pointer;
+}
+
+.menu-tooltip-body strong {
+  font-size: 13px;
+  font-weight: 700;
+  color: #f2cbc4;
+}
+
+.menu-tooltip-body span {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #f5ede6;
+}
+
+.menu-tooltip-close {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  font-size: 15px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.menu-tooltip-close:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+
 .brand {
   display: flex;
   align-items: center;
@@ -338,44 +477,54 @@ a {
     gap: 6px;
     min-height: 60px;
   }
-  .icon-btn {
-    width: 35px;
+  .menu-trigger {
     height: 35px;
+    padding: 0 10px;
+    gap: 5px;
+    font-size: 12px;
+  }
+  .menu-trigger svg {
+    width: 15px;
+    height: 15px;
+  }
+  .icon-btn {
+    width: 34px;
+    height: 34px;
   }
   .icon-btn svg {
-    width: 17px;
-    height: 17px;
-  }
-  .brand {
-    gap: 7px;
-    flex-shrink: 0;
-  }
-  .brand-logo {
-    width: 33px;
-    height: 33px;
-  }
-  .brand-name {
-    font-size: 22px;
-  }
-  .brand-tag {
-    font-size: 11px;
-  }
-  .header-actions {
-    gap: 5px;
-  }
-  .cart-trigger {
-    height: 35px;
-    padding: 0 9px;
-    gap: 5px;
-    font-size: 12.5px;
-  }
-  .cart-trigger svg {
     width: 16px;
     height: 16px;
   }
+  .brand {
+    gap: 6px;
+    flex-shrink: 0;
+  }
+  .brand-logo {
+    width: 30px;
+    height: 30px;
+  }
+  .brand-name {
+    font-size: 20px;
+  }
+  .brand-tag {
+    font-size: 10.5px;
+  }
+  .header-actions {
+    gap: 4px;
+  }
+  .cart-trigger {
+    height: 34px;
+    padding: 0 8px;
+    gap: 4px;
+    font-size: 12px;
+  }
+  .cart-trigger svg {
+    width: 15px;
+    height: 15px;
+  }
   .cart-pill {
-    min-width: 20px;
-    height: 20px;
+    min-width: 19px;
+    height: 19px;
     font-size: 11px;
   }
   .cart-label {

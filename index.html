@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261231g">
+  <link rel="stylesheet" href="styles.css?v=20270101i">
 
   <script type="application/ld+json">
   {
@@ -52,13 +52,24 @@
 
   <header class="site-header" id="siteHeader">
     <div class="header-inner">
-      <button type="button" class="icon-btn" id="menuBtn" aria-label="فتح القائمة" aria-controls="sideMenu" aria-expanded="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-          <line x1="4" y1="7" x2="20" y2="7"></line>
-          <line x1="4" y1="12" x2="20" y2="12"></line>
-          <line x1="4" y1="17" x2="20" y2="17"></line>
-        </svg>
-      </button>
+      <div class="menu-trigger-wrap">
+        <button type="button" class="menu-trigger" id="menuBtn" aria-label="فتح قائمة المميزات" aria-controls="sideMenu" aria-expanded="false">
+          <span class="menu-dot" aria-hidden="true"></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <span class="menu-trigger-label">المميزات</span>
+        </button>
+        <div id="menuTooltip" class="menu-tooltip" role="status" aria-hidden="true">
+          <button type="button" class="menu-tooltip-body" id="menuTooltipOpen">
+            <strong>✨ مميزات كوتيلا الذكية</strong>
+            <span>هنا روتينك بميزانيتك، منتجات تجميلية وغذائية، قاموس المكوّنات، وخطة 14/28 يوم</span>
+          </button>
+          <button type="button" class="menu-tooltip-close" id="menuTooltipClose" aria-label="إغلاق التلميح">×</button>
+        </div>
+      </div>
 
       <a class="brand" href="#top" id="brandHome" aria-label="Kutila الصفحة الرئيسية">
         <img class="brand-logo" src="kutila-mark.png" alt="شعار Kutila" width="44" height="44">
@@ -435,7 +446,7 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=20270101h" defer></script>
+  <script src="app.js?v=20270101i" defer></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"8bc909d31cbe41788a628426c41de680"}'></script>
 </body>
 </html>

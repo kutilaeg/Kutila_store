@@ -420,7 +420,9 @@
       note: ''
     },
     activeModal: null,
-    toastTimer: null
+    toastTimer: null,
+    menuHintTimer: null,
+    menuHintScheduleTimer: null
   };
 
   const dom = {};
@@ -504,6 +506,9 @@
   function cacheDom() {
     dom.siteHeader = document.getElementById('siteHeader');
     dom.menuBtn = document.getElementById('menuBtn');
+    dom.menuTooltip = document.getElementById('menuTooltip');
+    dom.menuTooltipOpen = document.getElementById('menuTooltipOpen');
+    dom.menuTooltipClose = document.getElementById('menuTooltipClose');
     dom.closeMenuBtn = document.getElementById('closeMenuBtn');
     dom.sideMenu = document.getElementById('sideMenu');
     dom.brandHome = document.getElementById('brandHome');
@@ -1352,7 +1357,70 @@
      Drawers & Modals
      ======================================================================== */
 
+  function getSessionFlag(key) {
+    try {
+      return sessionStorage.getItem(key) === '1';
+    } catch {
+      return false;
+    }
+  }
+
+  function setSessionFlag(key) {
+    try {
+      sessionStorage.setItem(key, '1');
+    } catch {
+      // Ignore storage errors
+    }
+  }
+
+  function syncMenuDotState() {
+    if (!dom.menuBtn) return;
+    if (getSessionFlag('kutilaMenuOpened')) {
+      dom.menuBtn.classList.add('hint-seen');
+    }
+  }
+
+  function hideMenuTooltip({ markSeen = true } = {}) {
+    clearTimeout(state.menuHintScheduleTimer);
+    clearTimeout(state.menuHintTimer);
+    state.menuHintScheduleTimer = null;
+    state.menuHintTimer = null;
+    if (markSeen) setSessionFlag('kutilaMenuHintSeen');
+    if (!dom.menuTooltip) return;
+    dom.menuTooltip.classList.remove('visible');
+    dom.menuTooltip.setAttribute('aria-hidden', 'true');
+  }
+
+  function showMenuTooltip() {
+    if (!dom.menuTooltip) return;
+    if (getSessionFlag('kutilaMenuHintSeen') || getSessionFlag('kutilaMenuOpened')) return;
+    if (isAnyOverlayOpen()) return;
+    const params = new URLSearchParams(window.location.search);
+    if (params.has('product') || params.has('routine')) return;
+
+    setSessionFlag('kutilaMenuHintSeen');
+    dom.menuTooltip.classList.add('visible');
+    dom.menuTooltip.setAttribute('aria-hidden', 'false');
+    clearTimeout(state.menuHintTimer);
+    state.menuHintTimer = setTimeout(() => {
+      hideMenuTooltip({ markSeen: true });
+    }, 7500);
+  }
+
+  function scheduleMenuTooltip(delay = 550) {
+    if (getSessionFlag('kutilaMenuHintSeen') || getSessionFlag('kutilaMenuOpened')) return;
+    const params = new URLSearchParams(window.location.search);
+    if (params.has('product') || params.has('routine')) return;
+    clearTimeout(state.menuHintScheduleTimer);
+    state.menuHintScheduleTimer = setTimeout(() => {
+      showMenuTooltip();
+    }, delay);
+  }
+
   function openMenu() {
+    hideMenuTooltip({ markSeen: true });
+    setSessionFlag('kutilaMenuOpened');
+    if (dom.menuBtn) dom.menuBtn.classList.add('hint-seen');
     closeCart();
     dom.sideMenu.classList.add('open');
     dom.sideMenu.setAttribute('aria-hidden', 'false');
@@ -1368,6 +1436,7 @@
   }
 
   function openCart() {
+    hideMenuTooltip({ markSeen: true });
     closeMenu();
     closeModal();
     renderCartDrawer();
@@ -1383,6 +1452,7 @@
   }
 
   function showModal(html, { narrow = false, modalState = null } = {}) {
+    hideMenuTooltip({ markSeen: true });
     closeMenu();
     if (dom.toast) dom.toast.classList.remove('show');
     state.activeModal = modalState;
@@ -3368,6 +3438,18 @@
     }, true);
 
     dom.menuBtn.addEventListener('click', openMenu);
+    if (dom.menuTooltipOpen) {
+      dom.menuTooltipOpen.addEventListener('click', () => {
+        hideMenuTooltip({ markSeen: true });
+        openMenu();
+      });
+    }
+    if (dom.menuTooltipClose) {
+      dom.menuTooltipClose.addEventListener('click', e => {
+        e.stopPropagation();
+        hideMenuTooltip({ markSeen: true });
+      });
+    }
     dom.closeMenuBtn.addEventListener('click', closeMenu);
     dom.cartBtn.addEventListener('click', openCart);
     dom.closeCartBtn.addEventListener('click', closeCart);
@@ -3395,6 +3477,7 @@
         if (dom.modalBackdrop.classList.contains('open')) closeModal();
         else if (dom.cartDrawer.classList.contains('open')) closeCart();
         else if (dom.sideMenu.classList.contains('open')) closeMenu();
+        else if (dom.menuTooltip && dom.menuTooltip.classList.contains('visible')) hideMenuTooltip({ markSeen: true });
       }
     });
 
@@ -3491,19 +3574,24 @@
     const splash = document.getElementById('introSplash');
     const video = document.getElementById('introVideo');
     const skipBtn = document.getElementById('introSkipBtn');
-    if (!splash) return;
-
     const params = new URLSearchParams(window.location.search);
-    const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    let alreadyShown = false;
-    try {
-      alreadyShown = sessionStorage.getItem('kutilaIntroSeen') === '1';
-    } catch {
-      alreadyShown = false;
+
+    if (!splash) {
+      scheduleMenuTooltip(650);
+      return;
     }
 
-    if (params.has('product') || params.has('routine') || reducedMotion || alreadyShown) {
+    const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const alreadyShown = getSessionFlag('kutilaIntroSeen');
+
+    if (params.has('product') || params.has('routine')) {
       splash.remove();
+      return;
+    }
+
+    if (reducedMotion || alreadyShown) {
+      splash.remove();
+      scheduleMenuTooltip(650);
       return;
     }
 
@@ -3511,13 +3599,10 @@
     const dismiss = () => {
       if (dismissed) return;
       dismissed = true;
-      try {
-        sessionStorage.setItem('kutilaIntroSeen', '1');
-      } catch {
-        // Ignore storage errors
-      }
+      setSessionFlag('kutilaIntroSeen');
       splash.classList.add('hidden');
       setTimeout(() => splash.remove(), 600);
+      scheduleMenuTooltip(550);
     };
 
     const timer = setTimeout(dismiss, 4200);
@@ -3534,8 +3619,9 @@
   }
 
   document.addEventListener('DOMContentLoaded', () => {
-    initIntroSplash();
     cacheDom();
+    syncMenuDotState();
+    initIntroSplash();
     bindEvents();
     loadCatalog();
   });
