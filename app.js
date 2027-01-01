@@ -270,6 +270,18 @@
       suitableFor: 'من يعانون من بقع داكنة، آثار حبوب، أو اسمرار غير متجانس.',
       whenToUse: 'مساءً أو صباحاً ومساءً حسب تركيز المنتج مع مرطب خفيف.',
       warning: 'واقي الشمس اليومي ضروري جداً وإلا التصبغات هترجع مع التعرض للشمس.'
+    },
+    {
+      id: 'avocado_shea',
+      nameAr: 'زيت الأفوكادو وزبدة الشيا',
+      nameEn: 'Avocado Oil & Shea Butter',
+      emoji: '🥑',
+      searchTerm: 'افوكادو',
+      keywords: ['avocado', 'shea', 'sheabutter', 'افوكادو', 'أفوكادو', 'زبدة الشيا', 'زبده الشيا'],
+      whatItDoes: 'يرمّم الشعر الجاف والمتقصف ويغذّي البشرة بأحماض دهنية طبيعية وفيتامين E، فينعّم الخشونة والهيشان ويعطي لمعاناً صحياً.',
+      suitableFor: 'الشعر الجاف والتالف والهايش، والبشرة الجافة أو الحساسة التي تحتاج تغذية طبيعية بدون سيليكون.',
+      whenToUse: 'للشعر: نقطتين على الأطراف بعد الغسيل أو قبل التصفيف؛ للبشرة: يومياً عند التنظيف أو الترطيب.',
+      warning: 'للشعر الرفيع أو الدهني اكتفي بكمية قليلة جداً على الأطراف فقط بعيداً عن الجذور.'
     }
   ];
 
@@ -439,7 +451,7 @@
       .replace(/'/g, '&#39;');
   }
 
-  const SYN={'ارغان':'argan أرجان','ارجان':'argan أرجان','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صابون':'soap','صابونه':'soap','صن بلوك':'sunscreen','صن سكرين':'sunscreen','واقي شمس':'sunscreen','واقي':'sunscreen','spf':'sunscreen','تون اب':'tone-up tone up','توحيد':'tone-up glow bright','اكواكسيل':'aquaxyl','فارم ستاي':'farmstay farm stay','فاونديشن':'tone-up bb creme','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne zink tea tree','بثور':'acne zink tea tree','زنك':'zinc zink','بانثينول':'panthenol','باليا':'balea','احمرار':'redness zink panthenol','حلاقه':'shave shaving rasier razor','شيفنج':'shave shaving rasier razor','رغوه':'schaum foam','افوكادو':'avocado','مقشر':'peeling scrub','سكراب':'peeling scrub','تقشير':'peeling exfoliating','خوخ':'peach','واكس':'wax stick','ستيك':'wax stick','بيبي هير':'wax stick sleek','هيشان':'frizz wax repair haarmilch keratin bukle','تصفيف':'styling wax kamm bukle','تجاعيد':'q10 anti-falten retinol retinal collagen','شيخوخه':'q10 retinol collagen','اوميجا':'q10','كيو10':'q10','برايمر':'q10 tone-up','دوالي':'venen','ساقين':'venen','اورده':'venen','ميفوليس':'mivolis','كستناء':'venen','اوكالبتوس':'venen','تشققات':'panthenol urea heel','اكواع':'panthenol urea','ركب':'panthenol urea','سودو':'zinksalbe','صودو':'zinksalbe','تسلخات':'zinksalbe panthenol','حفاضات':'zinksalbe','حكه':'zinksalbe','كافيين':'coffein caffeine','ايسانا':'isana','انبات':'coffein anagain tonikum kesh','تكثيف':'coffein anagain tonikum','تونيك':'tonikum tonic','تونك':'tonikum tonic','تونر':'tonic tonik','شجره الشاي':'tea tree','بروكسين':'procsin','هير ميلك':'haarmilch','ميلك':'haarmilch milk','تشابك':'haarmilch leave-in','ليف ان':'leave-in haarmilch bukle','حراره':'haarmilch keratin','سشوار':'haarmilch keratin','بيبي ليس':'haarmilch','ليلي':'night retinal wrapping','سكوالان':'squalane night','لافندر':'night perfume','كيراتين':'keratin','كرياتين':'keratin','بي بيوتي':'bee beauty','تقصف':'keratin repair haarmilch','ديرمابلانينج':'dermaplaning','ديرما':'dermaplaning','شفرات':'razor dermaplaning','شفره':'razor dermaplaning','فلامنجو':'dermaplaning razor','شعر الوجه':'dermaplaning','كافيار':'caviar','كفيار':'caviar','طين':'clay','رؤوس سوداء':'caviar charcoal tea tree','مسام':'caviar charcoal sebum tea tree','عطر':'perfume عطور','برفان':'perfume عطور','مخمريه':'hair perfume','ميست':'hair perfume peeling mist','هير ميست':'hair perfume','معطر':'hair perfume','لوريال':'loreal retouch','شيب':'retouch صبغه','جذور':'retouch','صبغه':'retouch godrej henna','سبراي':'retouch spray','كيرلي':'bukle curls','مموج':'bukle curls','تموجات':'bukle curls','كريم شعر':'bukle haarmilch leave-in','رابنج':'wrapping','غلاف':'wrapping','كوبر':'copper','جلاس سكين':'wrapping glow','فوار':'mivolis effervescent قرص','حديد':'eisen iron','انيميا':'eisen b12','ب12':'b12','كالسيوم':'calcium','عظام':'calcium d3','ماغنسيوم':'magnesium','مغنيسيوم':'magnesium','عضلات':'magnesium calcium','اعصاب':'b12 magnesium calcium','مالتي':'multivitamin','مناعه':'vitamin c multivitamin','ارهاق':'b12 eisen magnesium','تعب':'b12 eisen magnesium','مكملات':'mivolis tetesept','تصبغات':'bright','قشره':'dandruff','تساقط':'fall coffein kesh'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
+  const SYN={'ارغان':'argan أرجان','ارجان':'argan أرجان','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صابون':'soap','صابونه':'soap','صن بلوك':'sunscreen','صن سكرين':'sunscreen','واقي شمس':'sunscreen','واقي':'sunscreen','spf':'sunscreen','تون اب':'tone-up tone up','توحيد':'tone-up glow bright','اكواكسيل':'aquaxyl','فارم ستاي':'farmstay farm stay','فاونديشن':'tone-up bb creme','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne zink tea tree','بثور':'acne zink tea tree','زنك':'zinc zink','بانثينول':'panthenol','باليا':'balea','الفيردي':'alverde','الڤيردي':'alverde','شيا':'shea sheabutter alverde','زبده الشيا':'shea sheabutter alverde','عضوي':'bio alverde','بدون سيليكون':'ohne silikone alverde haarmilch','تالف':'repair alverde keratin','احمرار':'redness zink panthenol','حلاقه':'shave shaving rasier razor','شيفنج':'shave shaving rasier razor','رغوه':'schaum foam','افوكادو':'avocado','مقشر':'peeling scrub','سكراب':'peeling scrub','تقشير':'peeling exfoliating','خوخ':'peach','واكس':'wax stick','ستيك':'wax stick','بيبي هير':'wax stick sleek','هيشان':'frizz wax repair haarmilch keratin bukle alverde','تصفيف':'styling wax kamm bukle','تجاعيد':'q10 anti-falten retinol retinal collagen','شيخوخه':'q10 retinol collagen','اوميجا':'q10','كيو10':'q10','برايمر':'q10 tone-up','دوالي':'venen','ساقين':'venen','اورده':'venen','ميفوليس':'mivolis','كستناء':'venen','اوكالبتوس':'venen','تشققات':'panthenol urea heel','اكواع':'panthenol urea','ركب':'panthenol urea','سودو':'zinksalbe','صودو':'zinksalbe','تسلخات':'zinksalbe panthenol','حفاضات':'zinksalbe','حكه':'zinksalbe','كافيين':'coffein caffeine','ايسانا':'isana','انبات':'coffein anagain tonikum kesh','تكثيف':'coffein anagain tonikum','تونيك':'tonikum tonic','تونك':'tonikum tonic','تونر':'tonic tonik','شجره الشاي':'tea tree','بروكسين':'procsin','هير ميلك':'haarmilch','ميلك':'haarmilch milk','تشابك':'haarmilch leave-in','ليف ان':'leave-in haarmilch bukle','حراره':'haarmilch keratin','سشوار':'haarmilch keratin','بيبي ليس':'haarmilch','ليلي':'night retinal wrapping','سكوالان':'squalane night','لافندر':'night perfume','كيراتين':'keratin','كرياتين':'keratin','بي بيوتي':'bee beauty','تقصف':'keratin repair haarmilch alverde','ديرمابلانينج':'dermaplaning','ديرما':'dermaplaning','شفرات':'razor dermaplaning','شفره':'razor dermaplaning','فلامنجو':'dermaplaning razor','شعر الوجه':'dermaplaning','كافيار':'caviar','كفيار':'caviar','طين':'clay','رؤوس سوداء':'caviar charcoal tea tree','مسام':'caviar charcoal sebum tea tree','عطر':'perfume عطور','برفان':'perfume عطور','مخمريه':'hair perfume','ميست':'hair perfume peeling mist','هير ميست':'hair perfume','معطر':'hair perfume','لوريال':'loreal retouch','شيب':'retouch صبغه','جذور':'retouch','صبغه':'retouch godrej henna','سبراي':'retouch spray','كيرلي':'bukle curls','مموج':'bukle curls','تموجات':'bukle curls','كريم شعر':'bukle haarmilch leave-in','رابنج':'wrapping','غلاف':'wrapping','كوبر':'copper','جلاس سكين':'wrapping glow','فوار':'mivolis effervescent قرص','حديد':'eisen iron','انيميا':'eisen b12','ب12':'b12','كالسيوم':'calcium','عظام':'calcium d3','ماغنسيوم':'magnesium','مغنيسيوم':'magnesium','عضلات':'magnesium calcium','اعصاب':'b12 magnesium calcium','مالتي':'multivitamin','مناعه':'vitamin c multivitamin','ارهاق':'b12 eisen magnesium','تعب':'b12 eisen magnesium','مكملات':'mivolis tetesept','تصبغات':'bright','قشره':'dandruff','تساقط':'fall coffein kesh'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
   function normalizeText(text) {
     return String(text ?? '')
       .toLowerCase()
@@ -1455,7 +1467,8 @@
     'mivolis-vitc-effervescent': ['mivolis-eisen-vitc-effervescent', 'mivolis-multivitamin-effervescent', 'tetesept-d3'],
     'mivolis-multivitamin-effervescent': ['mivolis-magnesium-effervescent', 'mivolis-calcium-effervescent', 'mivolis-vitc-effervescent'],
     'mivolis-magnesium-effervescent': ['mivolis-calcium-effervescent', 'mivolis-b12-effervescent', 'tetesept-d3'],
-    'farmstay-hyaluronic-toneup-sun-cream': ['skin1004-centella-cleansing-oil', 'arencia-vitc-booster', 'dralthea-345-relief']
+    'farmstay-hyaluronic-toneup-sun-cream': ['skin1004-centella-cleansing-oil', 'arencia-vitc-booster', 'dralthea-345-relief'],
+    'alverde-repair-care-hair-oil': ['balea-oil-repair-shampoo', 'balea-oil-repair-haarmaske', 'balea-feuchtigkeit-haarmilch']
   };
 
   const AFFINITY_CLUSTERS = [
@@ -1783,6 +1796,7 @@
     if (/retinal|retinol|night|wrapping|ليلي|ريتينال|ريتينول/.test(p._haystack)) return 'مساءً فقط (مع واقي شمس صباحاً)';
     if (/vitamin c|vita c|فيتامين سي/.test(p._haystack) && p.section_id !== 'cleansers') return 'صباحاً قبل واقي الشمس (أو مساءً منفصل)';
     if (p.section_id === 'shampoos' || p.section_id === 'bodyscrubs' || p.section_id === 'shaving') return 'أثناء الاستحمام';
+    if (p.section_id === 'hairoils') return 'على أطراف الشعر بعد الغسيل أو كحمام زيت قبل الشامبو';
     if (p.section_id === 'masks' || p.section_id === 'footmasks') return '1–2 مرة أسبوعياً';
     if (p.section_id === 'tonics' && p.id !== 'procsin-tea-tree-tonic') return '1–2 مرة يومياً على فروة الرأس';
     return 'صباحاً أو مساءً حسب روتينك';
@@ -2636,7 +2650,7 @@
 
   function buildHairRoutine(concern, budget, swaps = {}) {
     const concernKeywords = {
-      dry: ['oil repair', 'argan', 'keratin', 'mask', 'frizz', 'aloe', 'coconut', 'leave-in', 'spulung', 'haarmilch', 'ترطيب', 'جاف', 'هيشان', 'كيراتين', 'ارجان'],
+      dry: ['oil repair', 'repair', 'argan', 'keratin', 'avocado', 'shea', 'alverde', 'mask', 'frizz', 'aloe', 'coconut', 'leave-in', 'spulung', 'haarmilch', 'ترطيب', 'جاف', 'هيشان', 'كيراتين', 'ارجان', 'افوكادو', 'شيا', 'تالف', 'متقصف'],
       fall: ['kesh king', 'anti-hairfall', 'onion', 'bhringaraj', 'tonikum', 'tonic', 'coffein', '108', 'sesa', 'تساقط', 'فروه', 'بصل', 'تقويه', 'كافيين'],
       dandruff: ['ketoconazole', 'dancel', 'tonikum', 'cooling', 'cica', 'shampoo', 'قشره', 'فروه', 'مهدئ']
     }[concern] || [];
