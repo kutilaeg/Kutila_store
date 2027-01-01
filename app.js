@@ -48,8 +48,8 @@
     },
     darkface: {
       label: 'تصبغات وإشراقة للوجه',
-      sections: ['cleansers', 'serums', 'skincreams', 'masks'],
-      keywords: ['vitamin c', 'vita c', 'niacinamide', 'txa', 'glutathione', 'bright', 'glow', 'radiat', 'lemon', 'calamansi', 'فيتامين سي', 'نياسيناميد', 'جلوتاثيون', 'تفتيح', 'اشراق', 'نضاره', 'تصبغات', 'بقع']
+      sections: ['cleansers', 'serums', 'skincreams', 'masks', 'sunscreen'],
+      keywords: ['vitamin c', 'vita c', 'niacinamide', 'txa', 'glutathione', 'bright', 'glow', 'radiat', 'lemon', 'calamansi', 'tone-up', 'فيتامين سي', 'نياسيناميد', 'جلوتاثيون', 'تفتيح', 'اشراق', 'نضاره', 'تصبغات', 'بقع', 'توحيد']
     },
     darkbody: {
       label: 'تفتيح وتصبغات الجسم',
@@ -58,8 +58,8 @@
     },
     dryface: {
       label: 'جفاف وترطيب الوجه',
-      sections: ['cleansers', 'serums', 'skincreams', 'masks'],
-      keywords: ['hyaluronic', 'ceramide', 'moistur', 'hydra', 'panthenol', 'collagen', 'milk', 'snail', 'relief', 'aloe', 'هيالورونيك', 'سيراميد', 'بانثينول', 'كولاجين', 'ترطيب', 'مرطب', 'جفاف', 'حلزون', 'صبار', 'ناعم']
+      sections: ['cleansers', 'serums', 'skincreams', 'masks', 'sunscreen'],
+      keywords: ['hyaluronic', 'ceramide', 'moistur', 'hydra', 'panthenol', 'collagen', 'milk', 'snail', 'relief', 'aloe', 'aquaxyl', 'هيالورونيك', 'سيراميد', 'بانثينول', 'كولاجين', 'ترطيب', 'مرطب', 'جفاف', 'حلزون', 'صبار', 'ناعم']
     },
     drybody: {
       label: 'جفاف وترطيب الجسم',
@@ -439,7 +439,7 @@
       .replace(/'/g, '&#39;');
   }
 
-  const SYN={'ارغان':'argan أرجان','ارجان':'argan أرجان','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صابون':'soap','صابونه':'soap','صن بلوك':'sunscreen','واقي شمس':'sunscreen','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne zink tea tree','بثور':'acne zink tea tree','زنك':'zinc zink','بانثينول':'panthenol','باليا':'balea','احمرار':'redness zink panthenol','حلاقه':'shave shaving rasier razor','شيفنج':'shave shaving rasier razor','رغوه':'schaum foam','افوكادو':'avocado','مقشر':'peeling scrub','سكراب':'peeling scrub','تقشير':'peeling exfoliating','خوخ':'peach','واكس':'wax stick','ستيك':'wax stick','بيبي هير':'wax stick sleek','هيشان':'frizz wax repair haarmilch keratin bukle','تصفيف':'styling wax kamm bukle','تجاعيد':'q10 anti-falten retinol retinal collagen','شيخوخه':'q10 retinol collagen','اوميجا':'q10','كيو10':'q10','برايمر':'q10','دوالي':'venen','ساقين':'venen','اورده':'venen','ميفوليس':'mivolis','كستناء':'venen','اوكالبتوس':'venen','تشققات':'panthenol urea heel','اكواع':'panthenol urea','ركب':'panthenol urea','سودو':'zinksalbe','صودو':'zinksalbe','تسلخات':'zinksalbe panthenol','حفاضات':'zinksalbe','حكه':'zinksalbe','كافيين':'coffein caffeine','ايسانا':'isana','انبات':'coffein anagain tonikum kesh','تكثيف':'coffein anagain tonikum','تونيك':'tonikum tonic','تونك':'tonikum tonic','تونر':'tonic tonik','شجره الشاي':'tea tree','بروكسين':'procsin','هير ميلك':'haarmilch','ميلك':'haarmilch milk','تشابك':'haarmilch leave-in','ليف ان':'leave-in haarmilch bukle','حراره':'haarmilch keratin','سشوار':'haarmilch keratin','بيبي ليس':'haarmilch','ليلي':'night retinal wrapping','سكوالان':'squalane night','لافندر':'night perfume','كيراتين':'keratin','كرياتين':'keratin','بي بيوتي':'bee beauty','تقصف':'keratin repair haarmilch','ديرمابلانينج':'dermaplaning','ديرما':'dermaplaning','شفرات':'razor dermaplaning','شفره':'razor dermaplaning','فلامنجو':'dermaplaning razor','شعر الوجه':'dermaplaning','كافيار':'caviar','كفيار':'caviar','طين':'clay','رؤوس سوداء':'caviar charcoal tea tree','مسام':'caviar charcoal sebum tea tree','عطر':'perfume عطور','برفان':'perfume عطور','مخمريه':'hair perfume','ميست':'hair perfume peeling mist','هير ميست':'hair perfume','معطر':'hair perfume','لوريال':'loreal retouch','شيب':'retouch صبغه','جذور':'retouch','صبغه':'retouch godrej henna','سبراي':'retouch spray','كيرلي':'bukle curls','مموج':'bukle curls','تموجات':'bukle curls','كريم شعر':'bukle haarmilch leave-in','رابنج':'wrapping','غلاف':'wrapping','كوبر':'copper','جلاس سكين':'wrapping glow','فوار':'mivolis effervescent قرص','حديد':'eisen iron','انيميا':'eisen b12','ب12':'b12','كالسيوم':'calcium','عظام':'calcium d3','ماغنسيوم':'magnesium','مغنيسيوم':'magnesium','عضلات':'magnesium calcium','اعصاب':'b12 magnesium calcium','مالتي':'multivitamin','مناعه':'vitamin c multivitamin','ارهاق':'b12 eisen magnesium','تعب':'b12 eisen magnesium','مكملات':'mivolis tetesept','تصبغات':'bright','قشره':'dandruff','تساقط':'fall coffein kesh'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
+  const SYN={'ارغان':'argan أرجان','ارجان':'argan أرجان','أرغان':'argan','سنتيلا':'centella','فيتامين سي':'vitamin c','نياسيناميد':'niacinamide','هيالورونيك':'hyaluronic','سيراميد':'ceramide','ريتينول':'retinol','كولاجين':'collagen','شامبو':'shampoo','بلسم':'conditioner','سيروم':'serum','كريم':'cream','غسول':'cleanser','صابون':'soap','صابونه':'soap','صن بلوك':'sunscreen','صن سكرين':'sunscreen','واقي شمس':'sunscreen','واقي':'sunscreen','spf':'sunscreen','تون اب':'tone-up tone up','توحيد':'tone-up glow bright','اكواكسيل':'aquaxyl','فارم ستاي':'farmstay farm stay','فاونديشن':'tone-up bb creme','زيت':'oil','ماسك':'mask','قناع':'mask','حبوب':'acne zink tea tree','بثور':'acne zink tea tree','زنك':'zinc zink','بانثينول':'panthenol','باليا':'balea','احمرار':'redness zink panthenol','حلاقه':'shave shaving rasier razor','شيفنج':'shave shaving rasier razor','رغوه':'schaum foam','افوكادو':'avocado','مقشر':'peeling scrub','سكراب':'peeling scrub','تقشير':'peeling exfoliating','خوخ':'peach','واكس':'wax stick','ستيك':'wax stick','بيبي هير':'wax stick sleek','هيشان':'frizz wax repair haarmilch keratin bukle','تصفيف':'styling wax kamm bukle','تجاعيد':'q10 anti-falten retinol retinal collagen','شيخوخه':'q10 retinol collagen','اوميجا':'q10','كيو10':'q10','برايمر':'q10 tone-up','دوالي':'venen','ساقين':'venen','اورده':'venen','ميفوليس':'mivolis','كستناء':'venen','اوكالبتوس':'venen','تشققات':'panthenol urea heel','اكواع':'panthenol urea','ركب':'panthenol urea','سودو':'zinksalbe','صودو':'zinksalbe','تسلخات':'zinksalbe panthenol','حفاضات':'zinksalbe','حكه':'zinksalbe','كافيين':'coffein caffeine','ايسانا':'isana','انبات':'coffein anagain tonikum kesh','تكثيف':'coffein anagain tonikum','تونيك':'tonikum tonic','تونك':'tonikum tonic','تونر':'tonic tonik','شجره الشاي':'tea tree','بروكسين':'procsin','هير ميلك':'haarmilch','ميلك':'haarmilch milk','تشابك':'haarmilch leave-in','ليف ان':'leave-in haarmilch bukle','حراره':'haarmilch keratin','سشوار':'haarmilch keratin','بيبي ليس':'haarmilch','ليلي':'night retinal wrapping','سكوالان':'squalane night','لافندر':'night perfume','كيراتين':'keratin','كرياتين':'keratin','بي بيوتي':'bee beauty','تقصف':'keratin repair haarmilch','ديرمابلانينج':'dermaplaning','ديرما':'dermaplaning','شفرات':'razor dermaplaning','شفره':'razor dermaplaning','فلامنجو':'dermaplaning razor','شعر الوجه':'dermaplaning','كافيار':'caviar','كفيار':'caviar','طين':'clay','رؤوس سوداء':'caviar charcoal tea tree','مسام':'caviar charcoal sebum tea tree','عطر':'perfume عطور','برفان':'perfume عطور','مخمريه':'hair perfume','ميست':'hair perfume peeling mist','هير ميست':'hair perfume','معطر':'hair perfume','لوريال':'loreal retouch','شيب':'retouch صبغه','جذور':'retouch','صبغه':'retouch godrej henna','سبراي':'retouch spray','كيرلي':'bukle curls','مموج':'bukle curls','تموجات':'bukle curls','كريم شعر':'bukle haarmilch leave-in','رابنج':'wrapping','غلاف':'wrapping','كوبر':'copper','جلاس سكين':'wrapping glow','فوار':'mivolis effervescent قرص','حديد':'eisen iron','انيميا':'eisen b12','ب12':'b12','كالسيوم':'calcium','عظام':'calcium d3','ماغنسيوم':'magnesium','مغنيسيوم':'magnesium','عضلات':'magnesium calcium','اعصاب':'b12 magnesium calcium','مالتي':'multivitamin','مناعه':'vitamin c multivitamin','ارهاق':'b12 eisen magnesium','تعب':'b12 eisen magnesium','مكملات':'mivolis tetesept','تصبغات':'bright','قشره':'dandruff','تساقط':'fall coffein kesh'};function expandQ(q){let out=q;for(const k in SYN)if(q.includes(k))out+=' '+SYN[k];return out}
   function normalizeText(text) {
     return String(text ?? '')
       .toLowerCase()
@@ -984,7 +984,8 @@
     const vitCLeaveOn = faceItems.filter(p => p.section_id !== 'cleansers' && /vitamin c|vita c|فيتامين سي/.test(p._haystack));
     const spicules = faceItems.filter(p => /spicule|سبيكيول|dermaplaning|ديرمابلانينج/.test(p._haystack));
     const exfoliants = faceItems.filter(p => p.id === 'procsin-tea-tree-tonic' || (p.section_id === 'masks' && /charcoal|peel|فحم|كافيار/.test(p._haystack)) || p.id === 'bee-beauty-clay-soap');
-    const hasSunscreen = items.some(x => x.product.section_id === 'sunscreen');
+    const sunscreens = items.map(x => x.product).filter(p => p.section_id === 'sunscreen');
+    const hasSunscreen = sunscreens.length > 0;
     const hasBarrierCream = faceItems.some(p =>
       p.section_id === 'skincreams' &&
       !/retinal|retinol|spicule|ريتينال|ريتينول|سبيكيول/.test(p._haystack)
@@ -1002,6 +1003,16 @@
         text: `⚠️ عندك ${retinoids.length} منتجات ريتينول/ريتينال في السلة — اختاري منتج واحد بس عشان متجهديش بشرتك.`,
         actionHtml: retinoids.length <= 3
           ? `<button type="button" class="checker-quick-add" data-action="compare-ids" data-ids="${escapeHtml(retinoids.map(r => r.id).join(','))}">قارني بينهم دلوقتي ⇄</button>`
+          : ''
+      });
+    }
+
+    if (sunscreens.length >= 2) {
+      checks.push({
+        level: 'tip',
+        text: `☀️ عندك ${sunscreens.length} واقيات شمس في السلة — حابة تقارني بينهم وتختاري الأنسب لبشرتك؟`,
+        actionHtml: sunscreens.length <= 3
+          ? `<button type="button" class="checker-quick-add" data-action="compare-ids" data-ids="${escapeHtml(sunscreens.map(s => s.id).join(','))}">قارني بينهم دلوقتي ⇄</button>`
           : ''
       });
     }
@@ -1028,15 +1039,22 @@
       });
     }
 
-    const sunProduct = state.productMap.get('farmstay-uv-defence-sun-cream') || state.products.find(p => p.section_id === 'sunscreen');
-    if (faceItems.length > 0 && !hasSunscreen && sunProduct) {
+    const sunOilFree = state.productMap.get('farmstay-uv-defence-sun-cream') || state.products.find(p => p.section_id === 'sunscreen');
+    const sunToneUp = state.productMap.get('farmstay-hyaluronic-toneup-sun-cream');
+    if (faceItems.length > 0 && !hasSunscreen && sunOilFree) {
       if (hasStrongActives) hasWarning = true;
+      const sunBtns = [
+        `<button type="button" class="checker-quick-add" data-action="cart-add" data-id="${escapeHtml(sunOilFree.id)}">+ واقي شمس Oil-Free (${escapeHtml(sunOilFree.price_text)})</button>`,
+        sunToneUp && sunToneUp.id !== sunOilFree.id
+          ? `<button type="button" class="checker-quick-add" data-action="cart-add" data-id="${escapeHtml(sunToneUp.id)}">+ واقي شمس تون أب هيالورونيك (${escapeHtml(sunToneUp.price_text)})</button>`
+          : ''
+      ].filter(Boolean).join('');
       checks.push({
         level: hasStrongActives ? 'warn' : 'tip',
         text: hasStrongActives
           ? '☀️ روتينك فيه مواد فعالة ومحتاج واقي شمس إلزامي الصبح لحماية بشرتك من التصبغات.'
           : '☀️ ناقص روتين بشرتك واقي شمس يومي عشان تحافظي على نضارة بشرتك.',
-        actionHtml: `<button type="button" class="checker-quick-add" data-action="cart-add" data-id="${escapeHtml(sunProduct.id)}">+ ضيفي واقي شمس (${escapeHtml(sunProduct.price_text)})</button>`
+        actionHtml: `<div style="display:flex;flex-wrap:wrap;gap:6px">${sunBtns}</div>`
       });
     }
 
@@ -1436,7 +1454,8 @@
     'mivolis-calcium-effervescent': ['tetesept-d3', 'mivolis-magnesium-effervescent', 'mivolis-multivitamin-effervescent'],
     'mivolis-vitc-effervescent': ['mivolis-eisen-vitc-effervescent', 'mivolis-multivitamin-effervescent', 'tetesept-d3'],
     'mivolis-multivitamin-effervescent': ['mivolis-magnesium-effervescent', 'mivolis-calcium-effervescent', 'mivolis-vitc-effervescent'],
-    'mivolis-magnesium-effervescent': ['mivolis-calcium-effervescent', 'mivolis-b12-effervescent', 'tetesept-d3']
+    'mivolis-magnesium-effervescent': ['mivolis-calcium-effervescent', 'mivolis-b12-effervescent', 'tetesept-d3'],
+    'farmstay-hyaluronic-toneup-sun-cream': ['skin1004-centella-cleansing-oil', 'arencia-vitc-booster', 'dralthea-345-relief']
   };
 
   const AFFINITY_CLUSTERS = [
@@ -2128,7 +2147,10 @@
 
   function getCosmeticProducts() {
     const cosmeticSections = new Set(QUICK_GROUPS.cosmetic.sections);
-    return state.products.filter(p => cosmeticSections.has(p.section_id));
+    return state.products.filter(p =>
+      cosmeticSections.has(p.section_id) ||
+      /tone-up|بديل للفاونديشن|بديل فاونديشن/.test(p._haystack)
+    );
   }
 
   const COSMETIC_SUBFILTERS = [
@@ -2136,7 +2158,7 @@
     { id: 'eyes', label: '👁️ عيون ورموش', match: p => /mascara|eyeliner|ماسكرا|ايلاينر|كحل|رموش|عيون/.test(p._haystack) },
     { id: 'brows', label: '✨ حواجب', match: p => /brow|حواجب/.test(p._haystack) },
     { id: 'lips_cheeks', label: '🌸 خدود وشفايف', match: p => /tint|cheek|lip|dreambeam|stix|مورد|خدود|شفايف|شفاه|بلاشر|روج|جلوس/.test(p._haystack) },
-    { id: 'face', label: '💫 وجه وتغطية', match: p => /bb creme|foundation|concealer|powder|primer|بي بي|تغطيه|بودر|كونسيلر|فاونديشن/.test(p._haystack) },
+    { id: 'face', label: '💫 وجه وتغطية', match: p => /bb creme|tone-up|foundation|concealer|powder|primer|بي بي|تون اب|تغطيه|فاونديشن|بودر|كونسيلر/.test(p._haystack) },
     { id: 'perfumes', label: '🌺 عطور وميست', match: p => p.section_id === 'perfumes' || /perfume|عطر|ميست|معطر/.test(p._haystack) },
     { id: 'styling', label: '🎀 تصفيف وإطلالة', match: p => p.section_id === 'hairstyling' }
   ];

@@ -321,6 +321,22 @@
       "suitable_for": "كل أنواع البشرة وخصوصاً الدهنية والمختلطة"
     },
     {
+      "id": "farmstay-hyaluronic-toneup-sun-cream",
+      "name": "Farm Stay Hyaluronic Acid Water Tox Tone-Up Sun Cream SPF50+ PA++++، ٦٠ جم",
+      "price": 550.0,
+      "price_text": "550 ج.م",
+      "section": "صن بلوك",
+      "section_id": "sunscreen",
+      "size": "٦٠ جم",
+      "short_ar": "واقي شمس كوري مرطب بالهيالورونيك مع تون أب نضارة وتوحيد لون SPF50+ PA++++",
+      "suitable_for": "البشرة العادية والجافة والمختلطة والحساسة، ومن تبحث عن إشراقة وتوحيد لون طبيعي كبديل خفيف للميك أب أو برايمر",
+      "usage": "توضع كمية مناسبة (مقدار إصبعين) على الوجه والرقبة كآخر خطوة في روتين الصباح قبل التعرض للشمس بـ 15 دقيقة. مثالي قبل الميك أب كبرايمر مرطب، ويُجدد كل 2–3 ساعات عند التعرض المباشر للشمس.",
+      "description": "واقي شمس وتوحيد بشرة متكامل من Farm Stay الكورية (Hyaluronic Acid Water Tox Tone-Up Sun Cream) بتركيبة تجمع الحماية القوية والترطيب العميق والنضارة الطبيعية في خطوة واحدة.\n• حماية فائقة SPF 50+ / PA++++ ضد أشعة UVA وUVB لمنع التصبغات والخطوط والتجاعيد المبكرة.\n• ترطيب عميق بفضل دمج حمض الهيالورونيك (Hyaluronic Acid) مع مركب AQUAXYL لحبس الرطوبة داخل البشرة طوال اليوم بدون جفاف.\n• تأثير Tone-Up طبيعي (Dewy Glow): ينوّر ويوحّد لون البشرة بلمعة نضارة كورية زجاجية بدون طبقة جيرية (No White Cast).\n• Prime & Protect: ممتاز كبديل خفيف للفاونديشن اليومي أو كبرايمر مرطب وموحّد قبل الميك أب.\n• تركيبة لطيفة خفيفة وسريعة الامتصاص ومختبرة جلدياً ضد التهيج (Dermatologically Tested).\n• الحجم: 60 جرام (2.11 fl.oz.) – صنع في كوريا الجنوبية.",
+      "image": "images/farmstay-hyaluronic-toneup-sun-cream.jpg",
+      "order_stored": 2,
+      "order_display": 2
+    },
+    {
       "id": "sri-shivashakthi-108-herbs",
       "name": "Sri Shivashakthi Brungamalaka Hair Oil، ٥٠٠ مل",
       "price": 1100.0,
@@ -2615,5 +2631,5 @@
       }
     }
   ],
-  "count": 150
+  "count": 151
 }
